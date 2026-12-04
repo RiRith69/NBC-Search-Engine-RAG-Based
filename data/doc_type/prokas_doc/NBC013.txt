@@ -1,0 +1,186 @@
+
+
+===== Page 1 =====
+
+
+1 no. b5-00-150 pro kor prakas on us dollars denominated check clearing house chapter 1 general provisions
+
+article 1: 1. to create the clearing house in us dollars denominated checks (hereinafter called clearing house) in order to provide improved service to clients of the banking system in the country for the daily exchange of checks denominated in us dollars, among participating banks, and for settlement of accounts on the books of the national bank of cambodia to pay for those exchanges. 2. to set up the clearing house regulation (hereinafter called regulation) which establishes the terms and conditions applicable to this service as following articles.
+
+article 2: participants: 1. banks who have intention to be participants of the clearing house may submit applications for participation (annex i). such banks if qualified, will be approved for participation by the national bank of cambodia on the first business day of the next month. the clearing house participants are listed in annex ii. 2. banks who are not participants may be represented in the clearing house on their behalf by approved participants for purposes of clearing and settlement of us dollar checks. this relationship shall be announced and approved by letter of the national bank of cambodia.
+
+article 3: qualifications for participation 1. a company licensed by the national bank of cambodia as a commercial bank may apply for application. the application form includes: a formal request signed by bank manager or an authorized official, a certified copy of the license issued by the national bank of cambodia, a designation letter and specimen of signatures. additionally, participating banks must:
+
+
+
+===== Page 2 =====
+
+
+2 maintain a current account and a required reserve account denominated in us dollars at the national bank of cambodia, and pay a fee for the service as determined by the national bank of cambodia. 2. the bank submitting an application shall operate at least one licensed office within phnom penh.
+
+article 4: departure from participation 1. a bank whose license to conduct the banking business is withdrawn by the national bank cannot participate in the clearing house. 2. a bank may voluntarily withdraw from the clearing house, provided it has made suitable arrangements with another bank to handle checks on its behalf in an acceptable manner approved by letter of the national bank of cambodia.
+
+article 5: settlement bank the national bank of cambodia is responsible for preparing a daily report of the total amounts in us dollars for payments brought to, and received from, the clearing house for exchange and determining the net amounts to be debited or credited to the individual accounts of the participating banks.
+
+article 6: management 1. the national bank of cambodia shall designate the chairman of the clearing house who will be in charge of its operations. the chairman may delegate the supervision and control of the daily function to a clearing house leader. both the chairman and the leader will be employees of the national bank of cambodia. 2. in the even of any dispute arising between representatives of participating banks, when delivering or accepting payments or in connection with settlement amounts due to or from participants, the decision of the clearing house leader shall be accepted temporarily, subject to ratification by the chairman. in the event the dispute continues after settlement, it shall be resolved directly between the banks concerned.
+
+article 7: the operations committee 1. the business of the clearing house may be augmented by an operations committee consisting of one representative of each participating bank, and presided over by a chair selected by the participants. the chair shall serve a term of one year. subsequent leaders will be nominated and elected by the participants in the clearing house.
+
+
+
+===== Page 3 =====
+
+
+3 2. the operations committee functions are to assist the clearing house leader by: suggesting improvements in operations, disciplining the behavior of their representatives if required, and performing such other duties as may be assigned to it by either the national bank of cambodia or the committee. 3. the operations committee shall meet at least four times each year. additional meeting may be called at any time or upon written request of at least two participants. the request must specify the business to be discussed.
+
+article 8: modifications to regulation the terms and conditions of clearing house regulation may be modified from time to time as determined by the national bank of cambodia or in agreement with the operations committee. additionally, the bank may extend the clearing house operation to other cities of the country, add other services, and conduct additional sessions, as it deems necessary to improve the payment system of the country. chapter 2 definitions
+
+article 9: the terms used in regulation have the following meanings: 1. business day means monday through friday or any additional day which the bank has designated to be open for business. business days exclude all public holidays. 2. clearing house means the facility maintained by the bank at its office in phnom penh. 3. payment or item means a check drawn on a current account in a financial institution. a check is an order by an account holder of a bank to pay funds from that account to a beneficiary. 4. returned or unpaid item means a check dishonored by the receiving participant for any of the reasons listed in annex iii. checks are not deemed to be finally paid with funds disbursed in cash to a beneficiary until the applicable returned item session is closed. 5. eligible items which may be presented to the clearing house include: a. bank checks and drafts drawn by third parties payable to third parties, in us dollars on phnom penh offices of licensed banks, b. such checks drawn on the national bank of cambodia, c. other debit items designated by the national bank of cambodia as eligible.
+
+
+
+===== Page 4 =====
+
+
+4 checks must be drawn on the approved forms supplied by the banks, which comply with any applicable standards set by the national bank of cambodia. checks may be drawn in khmer, english, or french. 6. participant means a bank that has agreed to participate in the clearing house under the terms and conditions of regulation. 7. participation means attending the daily clearing house meeting. participants are expected to attend sessions whether or not they have checks to present to other participants. 8. receiving participant means, with respect to any check, the participant that receives that payment through the clearing house. this participant also may be referred to as the paying bank. 9. sending participant means, with respect to any payment, the participant that sends an item through the clearing house. 10. books means the accounting records maintained by a bank for its clients and current accounts of the national bank of cambodia maintained for such banks. 11. posting means the debiting of a customer account for a check by the receiving bank. 12. settlement means the entry of a net debit or credit to the clearing account of a participating bank for the daily clearings. all settlements shall be provisional and may be revoked with respect to any payment that has been dishonored by a receiving participant and returned as provided for in regulation. 13. routing number means the identification number of the participant as listed in the directory of bank routing numbers maintained by the national bank of cambodia. the routing number is used to sort payments among the participants in the clearing house. the routing number must be printed in the proper location on a check in accordance with national bank of cambodia standards. 14. session means a meeting of the clearing house participants to exchange checks with each other. the principal session will occur at 10:00 a.m., and a secondary session for returned checks at 3:00 p.m. however, the chairman may decide to hold additional sessions in a given day if deemed necessary. 15. clearing account means the account maintained by each participant at the national bank of cambodia for settlement of its daily obligation at the clearing house. it is used for settlement of clearing house obligations by any participant. 16. reserve requirements account means the account maintained by each participant at the national bank of cambodia to comply with prakas on the reserve requirements elaborated by the national bank of cambodia. it cannot be used for settlement of clearing house obligations by any participant.
+
+
+
+===== Page 5 =====
+
+
+5 17. deposit guaranty account means the account maintained by each participant at the national bank of cambodia a capital guaranty deposit of 10 percent of their registered capital. it cannot be used for settlement of clearing house obligations by any participant. chapter 3 sending bank's responsibilities
+
+article 10: banks are expected to utilize the clearing house to send payments to other participants. any bilateral exchanges of payments other than at established clearing house meeting times is permitted only upon mutual and specific agreement between the appropriate clearing house participants.
+
+article 11: sending participants must: 1. authorize and identify sendings all checks must bear the stamp of the sending participant, and the date of sending on the reverse side of each item. 2. prepare sendings properly each sending participant shall prepare list of checks in duplicate (form ppc001) on which shall be shown the individual check amounts and the total value of checks drawn on the other participants. example of all forms appears in annex iv. one list shall be prepared for each other participant showing the total value and number of checks presented to them; i. drawn on the phnom penh offices of each other participant, and ii. returned unpaid and ineligible items. each sending participant may deliver a computer file (diskette) in the prescribed format containing the worksheet of form ppc001. 3. attend regular clearing house meetings checks are to be brought to the clearing house at or before the prescribed hour on each business day. a participant whose representative arrives more than five minutes after the prescribed clearing house session may be excluded from that session by the clearing leader. a participant who is excluded from a clearing session shall not present his items to the other participants. he shall however, be compelled to accept and his account be debited for the checks which other participants deliver to him. 4. authorize debit to account for payments returned each sending participant, by its act of sending payments to the clearing house, authorizes the bank to debit its current account for the subsequent return of dishonored payments by a receiving participant.
+
+
+
+===== Page 6 =====
+
+
+6 5. retain records sending participants must retain all pertinent records necessary to reconstruct any shipment or individual payment for one year beyond the date of original presentment. this does not imply, however, an obligation to research, provide customer contact, or resolve any adjustment for a particular payment later than this time. chapter 4 receiving banks' responsibilities
+
+article 12: receiving banks are expected to pick up any checks made available to them at the clearing house each day, including any dishonored checks as noted in article 11. checks made available to a receiving participant which are not picked up by such participant because he has failed to attend the clearing house session or has been excluded because of tardy arrival on that day are deemed to have been delivered on that day for purposes of settlement and timely return of any dishonored checks.
+
+article 13: receiving participants must: 1. certify acceptance the receiving participant shall sign the copy of the list on ppc 001 to acknowledge receipt of the checks at the clearing house. each receiving participant shall sign a copy of ppc 002, prepared by the national bank of cambodia or a printout containing all forms 002 as an acknowledgment of his agreement with the amount to be debited or credited to his clearing account as result of the clearing session. 2. settle for or return payments payments remain the property of sending participants until they have been settled for or returned. receiving participants hold payments in trust until they have received credit from the drawer of the payment by charging that client account on its books. receiving participants are expected to keep adequate funds in their national bank of cambodia clearing accounts to pay for their obligation in daily settlements. 3. return unpaid or dishonored payments i. general provision unpaid or dishonored checks are to be returned by sending through the clearing house. receiving participants must note conspicuously on each returned check, the cause for return using an approved reason as listed at annex iii, and the name of the receiving participant. ii. timely return
+
+
+
+===== Page 7 =====
+
+
+7 any check presented through the clearing house shall be deemed to be returned timely, and the receiving participant shall not be held accountable for such payment, if it is returned no later than the 3:00 p.m. clearing session on the same day of settlement. checks are not to be considered as finally paid, with disbursement in cash, until after the close of the applicable return item session. iii. settlement for returns receiving participants must return the unpaid payment clearly marked as a return item in the prescribed format. the amount will be deducted in the net settlement amount for the receiving participant (form ppc 001). iv. expiration of return privilege checks may be dishonored and returned on two occasions only. checks remaining unpaid after the second dishonor must be handled outside of clearing house channels by collection directly between the banks involved. 4. retain records receiving participants must retain computer file (diskette) or paper listings, and any other associated evidence necessary to reconstruct records for any clearing house transaction for one calendar year beyond the date of receipt. receiving participants are under no obligation however, and may as a courtesy, assist sending participants in resolving inquiries about transactions which occur after the mandatory records retention period has expired. 5. return all unposted checks in event of default in the event a participant is unable to provide adequate funds in its current account with the national bank of cambodia for the daily settlement and is declared insolvent by the banking supervision department, the national bank of cambodia will so inform other participants and request the defaulting participant to immediately return all unposted payments in its possession to the national bank of cambodia. the national bank of cambodia will then return such payments to the participant that originally sent them to the clearing house for payment. 6. assure customers mandate members are reminded that: i. debit to customer's account requires the customer's mandate. a check bearing a forged signature is lacking such mandate and cannot normally be debited to a customer's account; and ii. a holder or endorser of a check may not be able to acquire good title to an instrument bearing a forged endorsement. participants
+
+
+
+===== Page 8 =====
+
+
+8 should therefore only accept checks from persons who are known to them or have been properly identified. chapter 5 national bank of cambodia responsibilities
+
+article 14: the national bank of cambodia is a participant of the clearing house and can receive and send checks to the same extent as any other participant for drawn or payable to the national bank of cambodia. in addition, the bank provides facilities for the clearing house meeting and settles accounts on its books for the participants.
+
+article 15: preparation of forms the clearing leader shall electronically prepare form ppc 002, and ppc 003, as shown in the annexes by incorporating participant's computer worksheets (ppc001) from the diskette brought to the clearing session.
+
+article 16: settlement 1. settlement will be completed each business day by debiting and crediting current accounts maintained by participant with national bank of cambodia. when the total amount of the checks presented exceeds the total amount received, the participant' s account will be credited. when the total amount of checks received exceeds the total amount presented, the participant' s account will be debited. when the clearing leader is satisfied that the clearing settlement form is balanced he shall sign a copy or a print-out of each participant's form pp002 as an advice of debit or credit to that participant's clearing account. he shall then announce that the session is closed. no participant shall leave the session before the announcement of the closure. 2. in the case that the receiving participant has insufficient funds in its clearing account for settlement, it will have 2 hours to arrange for funds from another bank to be deposited into its clearing account at the national bank of cambodia. this will be the primary and expected source of funds for settlement.
+
+article 17: balances maintained at national bank of cambodia participants authorize the bank to charge to their accounts at the national bank of cambodia any debit amounts that they may occur as a result of clearing checks, and must maintain funds in these accounts adequate to cover such debits. as a prudential measure, the national bank of cambodia may require banks to maintain adequate unencumbered deposits of foreign currencies in accounts abroad to
+
+
+
+===== Page 9 =====
+
+
+9 cover their largest net debit exposure incurred during the previous calendar quarter.
+
+article 18: failure to settle 1. if the participant does not provide for its net debit obligation in the clearing house within the 2 hours allowed, the clearing house leader will inform the chairman of the circumstances, who will determine corrective measures. if the participant is declared in default by the national bank of cambodia, the chairman will so inform the other participants. the session will not be declared closed until the all accounts have been successfully debited on the day of clearing. 2. in the case default is announced during the session, the national bank of cambodia shall unwind the settlement, i.e. reverse the credit given that paying bank for its payments brought to the clearing house and the debit against it for payments brought by other banks, and recalculate the net positions of all participants accordingly. new forms shall be prepared by the clearing leader to reflect the new positions of the participants. the defaulting bank will not be permitted further access to the clearing house.
+
+article 19: limit of liability the national bank of cambodia shall not any way be responsible or liable in the event a participant incurs a loss in connection with participant in the clearing house, except in case of the bank's own negligence or misconduct. it is understood and agreed that all claims on account of missorting, untimely return, failure to return, default by a participant, etc. shall be resolved directly between the participants except insofar as they agree to use the national bank of cambodia books to post the transactions. the bank shall, however be accountable pursuant to the terms and conditions of regulation for its own items entered for clearing and settlement in the same manner as any other participant. chapter 6 miscellaneous provisions
+
+article 20: address for notices 1. any written notice to the clearing house as required by regulation shall be addressed as follows:
+
+
+
+===== Page 10 =====
+
+
+10 chairman us dollars net settlement clearing house national bank of cambodia 22-24 norodom blvd. p.o. box 25 phnom penh, cambodia 2. any written notice between and among participants required under regulation should be addressed to designated locations specified from time to time by the participants. properly addressed notices shall be effective when received or at the expiration of a fixed schedule in such cases where advance knowledge is necessary.
+
+article 21: authorized representatives participants shall provide a list of authorized representatives together with specimen of their signatures to the address above in article 20.
+
+article 22: governing law the transactions covered by regulation shall be subject in all respects to the laws of and all other applicable published regulations of the national bank of cambodia.
+
+article 23: emergency conditions conduct of daily clearing operations may be delayed within a business day or deferred to a later day in the event that participants are unable to attend due to adverse conditions as may be attributable to weather, loss of power or communications, or other major disruption in the city or country. in such circumstances, the national bank of cambodia will provide explicit instructions to the participants regarding to the procedures to be followed for entries applicable to the clearings or returns. however, individual participants should prepare for disruptions in their own facilities and are responsible for maintaining contingency plans and alternate processing sites with necessary equipment to continue operations for the duration of the emergency.
+
+article 24: statistics the national bank of cambodia shall compile and publish monthly statistics of the number and value of checks exchanged on daily basis throughout the month, including information on returned checks (unpaid checks). the statistical series shall compare monthly averages for the current and past years. information on an individual bank's clearing shall not be published, except to that bank.
+
+
+
+===== Page 11 =====
+
+
+11
+
+article 25: all former regulations that contradict with this prakas shall be abrogated.
+
+article 26: the general direction, the general secretariat, the general cashier, the general inspection, all department of the national bank of cambodia and commercial banks members of the us dollars net settlement clearing house shall strictly implement this prakas.
+
+article 27: this prakas shall have effect from this signing date. phnom penh, november 14, 2000 the governor, signed: chea chanto
+
+
+
+===== Page 12 =====
+
+
+12 annex i-a application for participant of the clearing house name: position: address: postal address: telephone: to: the chairman of the us dollars net settlement clearing house according to what the prakas no of / / 2000 on us dollars net settlement clearing house has been understood, and in order to facilitate the use of checks denominated in us dollars among our bank and other commercial banks in phnom penh, we respect for elders to you to allow our bank attending as participant of the us dollars net settlement clearing house. attached documents: a copy of banking license 1 copy designation letter and specimen of signatures 3 copies we strictly intend to comply with the above prakas. very truly yours, phnom penh, signature
+
+
+
+===== Page 13 =====
+
+
+13 annex i-b bank designates the names and specimen of signatures of our bank liaison officers who have been authorized to sign on our formally written proof and other clearing evidence at the national bank of cambodia to complete the net settlement clearing house service. a./ clearing house committee: bank manager name: authorized person position: name: b./ representative participant in the clearing session: representative position: name: authorized person position: this specimen of signatures is valid from to phnom penh, chairman of the clearing house
+
+
+
+===== Page 14 =====
+
+
+14 annex ii (1) list of us dollars net settlement clearing house participants no. banks' name abbrev. routin g no. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 (1) this list of banks will be only recorded to reflect banks that are approved for participation in the clearing house by the nbc.
+
+
+
+===== Page 15 =====
+
+
+15 annex iii agreed reasons for return of checks by member banks i. insufficient or no funds ii. funds not cleared iii. payment stopped iv. post dated and improperly-dated v. out-of-date ( more than six months old) vi. words and figures differ vii. amount in words required viii. drawer's signature differs- from sample signature ix. drawer's signature required x. drawer's signature required from alteration xi. not drawn on bank's form xii. mutilated check xiii. account closed xiv. no account xv. drawer deceased xvi. drawer bankrupt / in liquidation xvii. seal required ( in case has mentioned in the specimen ) xviii. freeze account
+
+
+
+===== Page 16 =====
+
+
+16 annex iv form ppc001: listing of individual checks brought to the clearing house us dollars net settlement clearing house items presented by to date / / cheque no. amount in us dollars cheque no. amount in us dollars 1 36 2 37 3 38 4 39 5 40 6 41 7 42 8 43 9 44 10 45 11 46 12 47 13 48 14 49 15 50 16 51 17 52 18 53 19 54 20 55 21 22 total new items 23 24 returned items 25 26 cheque no. amount in us dollars 27 1 29 2 30 3 31 4 32 5 33 6 34 7 35 8 sub total: total returned items total new and returned items for clearing house use signature
+
+
+
+===== Page 17 =====
+
+
+17 us dollars net settlement clearing house us dollars unpaid cheques statement cheques from clearing of: (date) from to date: no. cheque no. amount in us dollars total: this cheque shall be listed in the session of form ppc001 date: reserved for returned / unpaid items signed for presented bank signed for receiving bank
+
+
+
+===== Page 18 =====
+
+
+-18- form ppc002: summary listing, by bank, of checks brought to the clearing house us dollars net settlement clearing house items presented by bank' name debit acct: at time session date: / / credit acct: amount n o bank no. bank cheques presented to funds due to sending bank no. cheques received from funds due to other banks no. receivable payable 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 total signed (for presented or receiving bank) signed (for national bank of cambodia)
+
+
+
+===== Page 19 =====
+
+
+-19- form ppc003: settlement listing of checks brought, and checks received, by bank us dollars net settlement clearing house at time session date: / / amount n o bank no. bank cheques presented to funds due from no. cheques received from funds due to no. receivable payable 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 total signed (for national bank of cambodia)

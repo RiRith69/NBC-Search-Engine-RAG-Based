@@ -1,0 +1,47 @@
+
+
+===== Page 1 =====
+
+
+1 prakas on the establishment of bank identification number 3 the governor of the national bank of cambodia with reference to the constitution of the; with reference to the royal kram ns/rkm/0196/27, dated january 26, 1996 promulgating the law on the organization and conduct of the national bank of cambodia; with reference to the royal kram ns/rkm/1199/13, dated november 18, 1999 promulgating the law on banking and financial institutions; with reference to the royal degree ns/0508/526, dated may 13, 2008 on the reappointment of his excellency chea chanto as governor of the national bank of cambodia, as equivalent to senior minister; with reference to the royal kram ns/rkm/1005/030, dated october 24, 2005 promulgating the law on negotiable instruments and payment transactions; pursuant to the request of the general directorate; pursuant to the agreement reached at the meeting of the senior officials of the national bank of cambodia on september 04, 2008 decides
+
+article 1. to establish bank identification number (bin) for the banking institutions in order to encode the bin on the check which is readable by reader machine in line with check standardized. all checks shall include the following in the bank identification number: a) the code of the bank issued the check, b) the code of the bank branch issued the check, and c) the verification number (check digit). unofficial translate p.o box 25, 22-24 preah norodom blvd., phnom penh, cambodia phone: 855 23 722563 fax/phone: 855 23 426117 national bank of cambodia number: b 9-08-187 pro kor
+
+
+
+===== Page 2 =====
+
+
+2 bank code branch code check digit
+
+article 2. the codes for the national bank of cambodia and banking institutions in cambodia are as follows: bank's name code national bank of cambodia 100 foreign trade bank of cambodia 001 cambodian commercial bank ltd. 003 cambodian public bank 004 canadia bank plc. 005 krung thai bank public co.ltd. p.p branch 009 cambodia asia bank ltd. 016 singapore banking corporation 018 may bank phnom penh branch 020 union commercial bank plc. 026 cambodia mekong bank public ltd. 032 advanced bank of asia ltd. 036 rural development bank 038 first commercial bank p.p branch 040 acleda bank plc. 041 specialized bank peng heng s.m.e. ltd. 042 vattanac bank 043 anz royal bank cambodia 044 first investment specialized bank 047 camko bank 052 shinhan khmer bank 053 v.i.p bank 054 prosperity investment bank 055 maruhan japan bank plc 056 booyoung khmer bank 061 d
+
+
+
+===== Page 3 =====
+
+
+3 phnom penh commercial bank 058 khmer union bank 059 best specialized bank 060
+
+article 3. the codes for the national bank of cambodia and its branches are as follows: nbc's head office and branches code national bank of cambodia (head office) 001 kandal branch 002 kampong cham branch 003 battambang branch 004 prey veng branch 005 siem reap branch 006 kampong thom branch 007 takeo branch 008 svay rieng branch 009 pursat branch 010 kampong chhnang branch 011 kampong speu branch 012 kampot branch 013 sihanouk ville branch 014 koh kong branch 015 phreah vihear branch 016 kratie branch 017 rattanakiri branch 018 mondulkiri branch 019 stung treng branch 020 banteay meanchey branch 021 phnom penh branch 023 the codes for branches of banking institutions shall be assigned by individual institution and the respective institution shall send those codes to the national bank of cambodia.
+
+
+
+===== Page 4 =====
+
+
+4
+
+article 4. the code numbers for banking institutions, and the branches of the national bank of cambodia which are not stated in this prakas or are newly established will be assigned by the notice of the national bank of cambodia.
+
+article 5. check digit shall be used to verify the accuracy of bank identification number as stated in article 1. the method for calculating this check digit shall be defined by the national bank of cambodia.
+
+article 6. in case there is any change of the branch location or the establishment of a new branch, the respective bank shall inform the national bank of cambodia within 10 business days before the change. in the event that any branch of the bank ceases its operation, that ceased branch code is not allowed to be reused to identify a new branch. the new branch shall have a new branch code.
+
+article 7. the banks identification number as stated above shall be in effect as and when with the prakas on checks standard is implemented.
+
+article 8. any legal documents or regulations related to banks identification number is hereby repealed from the implementing date of the check standard.
+
+article 9. the general directorate, the general secretariat, the general inspection, the general cashier, all departments of the national bank of cambodia, and all banking and financial institutions under the national bank of cambodia's supervisory authority shall strictly implement this prakas.
+
+article 10. this prakas shall have effect from the signing date. phnom penh, september 10, 2008 the governor signed and sealed: chea chanto cc: the member of the board of directors the parties concerned as stated in article 9 file cm for info administration department of cm for publication in the national gazette

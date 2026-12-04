@@ -1,0 +1,177 @@
+
+
+===== Page 1 =====
+
+
+4-002.34. pro kor unofficial translation prakas on regulatory capital in deposit-taking banks and financial institutions the governor of the national bank of cambodia with reference to the constitution of the kingdom of cambodia; with reference to the royal decree ns/rkt/0519/642 of may 21, 2019 on the reappointment of his excellency chea chanto as governor general of the national bank of cambodia, equivalent to senior minister, with reference to the royal kram ns/rkm/0196/27 of january 26, 1996 promulgating the law on organization and conduct of the national bank of cambodia; with reference to the royal kram ns/rkm/1206/036 of december 29, 2006 promulgating the law on the amendment of article 14 and 57 of the law on organization and conduct of the national bank of cambodia; with reference to the royal kram ns/rkm/1199/13 of november 18, 1999 promulgation the law on banking and financial institutions; pursuant to the recommendation made by the national bank of cambodia management meeting on june 21, 2023. decides chapter general provisions
+
+article 1. purpose the purpose of this prakas is to lay down the structure, components, and method of calculating regulatory capital of deposit-taking banks and financial institutions with the aim of strengthening the quality and quantity of capital held by institution to absorb losses both on a going-concern basis and to meet claims on a gone-concern basis.
+
+article 2. scope this prakas is applicable to deposit-taking banks and financial institutions under the national bank of cambodia (nbc)'s supervisory authority hereinafter referred to as institution. the institution shall calculate regulatory capital both on solo basis and on a consolidated basis where relevant. 1 phone: 855 23 722563 p.o box 25, 88 street 102 corner street 19, sangkat wat phnom, khan daun penh, phnom penh, cambodia fax/phone 855 23 426117
+
+
+
+===== Page 2 =====
+
+
+2
+
+article 3. definitions for the purpose of this prakas, the following terms are defined as follow: tier 1 capital refers to capital for absorbing losses while still allowing the institution to continue to operate as a going-concern. tier 1 capital consists of common equity tier 1 and additional tier 1. common equity tier 1 capital (cet1) refers to the highest quality of regulatory capital (after deduction of regulatory adjustments), as it absorbs losses immediately, on a going-concern basis, when they occur. additional tier 1 capital (at1) refers to the capital (after deduction of regulatory adjustments) that provides loss absorption after cet1 on a going-concern basis. tier 2 capital refers to capital (after deduction of regulatory adjustments) that has the capacity to absorb losses after at1, but only in liquidation/gone-concern basis. total regulatory capital refers to the sum of tier 1 capital and tier 2 capital. the term total regulatory capital used in this prakas shall be equivalent to net worth or total capital defined in other prakas of the nbc. share premium refers to the excess amount received by the institution over the par value of its shares. this amount is not allowed to be distributed as dividends or to make any future payment/withdrawal for any purpose. retained earnings refer to the accumulated amount of audited net profit/loss from prior years after dividends and reserves, if any. retained earnings is to be reported after taking into account regulatory reserve. entities refer to banks and financial institutions under the nbc's supervisory authority or under other local or foreign supervisory authorities. related party transactions refer to loans, advances, or credit-like transactions (as stated in separate prakas) in accordance with relevant laws and prakas on related parties. accumulated other comprehensive income (aoci) refers to the accumulated income and expense (audited) that are not recognized as profit or loss in the statement of profit and loss as permitted by cifrs. disclosed reserves refer to reserves, except for revaluation reserve, created from an allocation of the institution's profits after the deduction of taxes and dividends. these reserves are also known as undistributed or non-distributable reserves that are created upon the decision of shareholders or upon the decision (as authorized by shareholders or stipulated in the memorandum and article of association of the institution) of board of directors. once the board of directors or shareholders approved an increase in such reserves, the institution shall notify the nbc with sufficient supporting documents. these reserves are not allowed to be distributed as dividends or make any future payment/withdrawal, except for capital increase purpose. reciprocal cross holding of capital refers to a holding by the institution of the regulatory capital instruments issued by entities where those entities also hold regulatory capital instruments issued by the institution. reciprocal holdings are subject to regulatory adjustments. special purpose vehicle spv refers to a subsidiary company that is formed by the institution to undertake a specific business purpose or activity. call option refers to a financial contract that gives the option buyer the right, but not the obligation, to buy a financial instrument at a specified price within a specific time period.
+
+
+
+===== Page 3 =====
+
+
+3 corresponding deduction approach refers to the deduction of the institution's investment in the entities, where the deduction applies to the same components of capital (i.e. cet1, at1, and tier 2). if, under the corresponding deduction approach, an institution is required to make a deduction from a particular tier of capital and it does not have enough of that tier of capital to satisfy that deduction, the shortfall will be deducted from the next higher tier of capital. chapter ii governance requirements
+
+article 4. principles of regulatory capital regulatory capital requirements seek to ensure that the risk exposures of the institution are backed by an adequate amount of high-quality capital in order to strengthen the soundness and stability of individual institution and the banking sector more generally, thereby maintaining the confidence of customers, depositors, creditors and all other stakeholders.
+
+article 5. internal control policies as capital is not a substitute for poor corporate governance or weak internal controls, the institution shall establish policies, procedures and processes aimed at ensuring that they comply fully and at all times with the regulatory requirements set out in the applicable prakas related to internal control and corporate governance. the institution shall include the potential impact of strategic business development plans when considering their future capital requirements and, where necessary, make appropriate adjustments to mitigate the possibility of a regulatory capital shortage or potential solvency issues.
+
+article 6. regulatory capital restoration plan the institution's regulatory capital shall be equal to or greater than the minimum registered capital requirement applying under the applicable regulations. should there be shortfall of regulatory capital, the institution shall immediately restore regulatory capital position. if the institution cannot restore its regulatory capital position immediately, the institution shall prepare a regulatory capital restoration plan approved by its board of directors and submit to the nbc for approval in accordance with the applicable regulation related to prompt corrective action. the obligation related to prompt corrective action is stipulated in separate prakas.
+
+article 7. criteria for earnings distribution prior to making an earnings distribution such as dividends, share buyback, discretionary bonus payment to staff, and so on, the institution shall ensure that all prudential regulatory requirements are fully complied. any dividend distribution is subject to the nbc's prior approval. chapter iii components of regulatory capital
+
+article 8. structure of regulatory capital total regulatory capital tier 1 tier 2 where: tier 1 cet1 (after deduction of regulatory adjustments) at1 (after deduction of regulatory adjustments) tier 2 (after deduction of regulatory adjustments) limits on cet1 capital ratio, tier 1 capital ratio, and total capital ratio are stated in the prakas on capital adequacy ratios in deposit-taking banks and financial institutions.
+
+
+
+===== Page 4 =====
+
+
+4
+
+article 9. cet1 cet1 shall consist of the following components: (a) paid in capital for locally incorporated institutions or endowment for branch of a foreign bank and other qualifying common shares in compliance with criteria as stated in article 15 of this prakas; (b) share premium arising from cet1; (c) retained earnings; (d) audited accumulated other comprehensive income; (e) disclosed reserves; and (f) common shares issued by consolidated subsidiaries of the institution and held by third parties (minority interest, as given in attached guideline) that meet the criteria for inclusion in cet1 as given in article 15 of this prakas.
+
+article 10. regulatory adjustments applied in calculation of cet1 the following items shall be deducted from cet1: i. goodwill (net of related deferred tax liabilities); ii. other intangible assets (net of related deferred tax liabilities and amortization) except software for core banking system which shall be risk weighted in accordance with prakas on credit risk for capital adequacy ratios in deposit-taking banks and financial institutions; iii. deferred tax assets (net of related deferred tax liabilities); iv. related party transactions (gross balance before ecl deduction for those classified as stage 1 and stage 2, and net balance after ecl deduction including partial write-offs for those classified as stage 3); v. losses determined on date including losses from oci; vi. investments in own cet1 instruments (treasury stock) or share buyback; vii. reciprocal cross holdings in the common shares; viii. investments outside of the scope of regulatory consolidation in the cet1 instruments of entities (attached guideline); ix. adjustments for audited oci: property revaluation gains; and 50% of cumulative unrealized gains of financial instruments measured at fair value through other comprehensive income fvoci or equity investments designated at fvoci; and x. other items to be deducted from cet1 (including full deduction of common equity participations in the institution that is inside the scope of regulatory consolidation, where the regulatory capital is calculated on solo basis).
+
+article 11. at1 at1 shall consist of the following components: (a) qualifying capital instruments in compliance with criteria stated in article 16 of this prakas; (b) share premium arising from at1; and
+
+
+
+===== Page 5 =====
+
+
+5 (c) qualifying at1 instruments issued by consolidated subsidiaries of the institution held by third parties (minority interest, as given in attached guideline) that meet the criteria for inclusion in at1 stated in article 16 of this prakas and which are not included in cet1.
+
+article 12. regulatory adjustments applied in calculation of at1 the following items shall be deducted from at1: i. investments in own at1 instruments; ii. reciprocal cross-holdings in at1 instruments; iii. investments outside of the scope of regulatory consolidation in the at1 instruments of entities (attached guideline); and iv. other items to be deducted from at1 (including full deduction of at1 instrument participations in the institution that is inside the scope of regulatory consolidation, where the regulatory capital is calculated on solo basis).
+
+article 13. tier 2 tier 2 shall consist of the following components: (a) qualifying tier 2 instruments including subordinated debt in compliance with criteria stated in article 17 of this prakas; (b) impairment provisions (stage 1 and 2 expected credit loss under cifrs9, subject to a maximum of 1.25% of total credit risk weighted assets); (c) share premium arising from tier 2; (d) qualifying tier 2 instruments issued by consolidated subsidiaries of the institution held by third parties (minority interest, as given in attached guideline) that meet the criteria for inclusion in tier 2 as stated in article 17 of this prakas and which are not included in tier 1; and (e) 50% of audited property revaluation gains subjected to the nbc's approval.
+
+article 14. regulatory adjustments applied in calculation of tier 2 the following items shall be deducted from tier 2: i. investments in own tier 2 instruments; ii. reciprocal cross-holdings in tier 2 instruments (including subordinated debt); iii. investments outside of the scope of regulatory consolidation in tier 2 instruments of entities (in attached guideline); and iv. other items to be deducted from tier 2 (including full deduction of tier 2 instrument participations in the institution that is inside the scope of regulatory consolidation, where regulatory capital ips calculated on solo basis). chapter iv eligible criteria for inclusion in regulatory capital
+
+article 15. criteria for inclusion in cet1 the institution shall include common shares stated in item (a) and (f) of article 9 above as capital instruments in cet1 only if all of the following conditions are met: 1. represents the most subordinated claim in liquidation of the institution; 2. entitled to a claim on the residual assets that is proportional with its share of issued capital, after all senior claims have been repaid in liquidation (i.e. has an unlimited and variable claim, not a fixed or capped claim);
+
+
+
+===== Page 6 =====
+
+
+6 3. principal is perpetual and never repaid outside of liquidation (except for discretionary repurchases approved by bod or shareholders, or other means of capital reduction arrangements allowable under relevant law and regulations). repayment of principal shall also be subject to the prior written approval of the nbc; 4. the institution does nothing to create an expectation at issuance that the instruments will be bought back, redeemed or cancelled or do the statutory or contractual terms that provide any feature to give rise to such an expectation; 5. distributions are paid out of distributable items (retained earnings included). the level of distributions is not in any way tied or linked to the amount paid in at issuance and is not subject to a contractual cap (except to the extent that the institution is unable to pay distributions that exceed the level of distributable items); 6. there are no circumstances under which the distributions are obligatory. non- payment is therefore not an event of default; 7. distributions are paid only after all legal and contractual obligations have been met and payments on more senior capital instruments have been made. this means that there are no preferential distributions, including in respect of other elements classified as the highest quality issued capital; 8. it is the issued capital that takes the first and proportionately greatest share of any losses as they occur. within the highest quality capital, each instrument absorbs losses on a going concern basis proportionately and pari passu with all the others; 9. the paid in amount is recognized as equity capital (i.e. not recognized as a liability) for determining balance sheet insolvency; 10. the paid in amount is classified as equity under the relevant accounting standards; 11. it is directly issued and paid-in and the institution cannot directly or indirectly fund the purchase of the instruments; 12. the paid in amount is neither secured nor covered by a guarantee of the issuer or related entity or subject to any other arrangement that legally or economically enhances the seniority of the claim; 13. it is only issued with the approval of the owners of the issuing institution, either given directly by the owners or, if permitted by applicable law, given by the board of directors or by other persons duly authorized by the owners; and 14. it is clearly and separately disclosed on the institution's statement of financial position.
+
+article 16. criteria for inclusion in at1 the institution shall include capital instruments stated in item (a) and (c) of article 11 above in at1 only if all of the following conditions are met: 1. issued and paid-in. the instruments should be issued directly by the institution (i.e. not by any spv set up by the institution for this purpose); 2. subordinated to depositors, general creditors and subordinated debts of the institution; 3. is neither secured nor covered by a guarantee of the issuer or related entity or other arrangement that legally or economically enhances the seniority of the claim vis- -vis the institution creditors; 4. is perpetual, i.e there is no maturity date and there are no step-ups or other incentives to redeem;
+
+
+
+===== Page 7 =====
+
+
+7 5. may be callable at the initiative of the issuer only after a minimum of 7 (seven) years: a. to exercise a call option, the institution must receive prior approval from the nbc; b. the institution must not do anything which creates an expectation that the call will be exercised; and c. the institution must not exercise a call unless: i. it replaces the called instruments with capital of the same or better quality and the replacement of this capital is done at conditions which are sustainable for the income capacity of the institution; or ii. the institution demonstrates that its capital position is well above the minimum capital requirements after the call option is exercised; 6. any repayment of principal (e.g. through repurchase or redemption) must be with prior approval from the nbc and the institution should not assume or create market expectations that the institution will be given approval by the nbc; 7. dividend/coupon discretion: a. the institution must have full discretion at all times to cancel distributions/payments; b. cancellation of discretionary payments must not be an event of default; c. the institution must have full access to cancelled payments to meet obligations as they fall due; and d. cancellation of distributions/payments must not impose restrictions on the institution except in relation to distributions to common stockholders; 8. dividends/coupons must be paid out of distributable items; 9. the instrument cannot have a credit sensitive dividend feature, i.e., a dividend/coupon that is reset periodically based in whole or in part on the institution's credit standing; 10. instruments classified as liabilities for accounting purposes must have principal loss absorption through either (i) conversion to common shares at an objective pre-specified trigger point or (ii) a write-down mechanism which allocates losses to the instrument at a pre-specified trigger point. the write-down will have the following effects: a. reduce the claim of the instrument in liquidation; b. reduce the amount re-paid when a call is exercised; and c. partially or fully reduce coupon/dividend payments on the at1 instrument; 11. neither the institution nor a related party over which the institution exercises control or significant influence can have purchased the instrument, nor can the institution directly or indirectly have funded the purchase of the at1 instrument; and 12. the instrument cannot have any features that hinder recapitalization, such as provisions that require the issuer to compensate investors if a new instrument is issued at a lower price during a specified time frame.
+
+article 17. criteria for inclusion in tier 2 the institution shall include capital instruments stated in item (a) and (d) of article 13 above in tier 2 only if all of the following conditions are met: 1. issued and paid-in. the instruments should be issued directly by the institution (i.e. not by any spv set up by the institution for this purpose); 2. subordinated to depositors and general creditors of the institution;
+
+
+
+===== Page 8 =====
+
+
+8 3. is neither secured nor covered by a guarantee of the issuer or related entity or other arrangement that legally or economically enhances the seniority of the claim vis- -vis depositors and general institution creditors; 4. tier 2 instruments which: a. minimum original maturity of at least 5 (five) years; b. recognition in regulatory capital in the remaining 5 (five) years before maturity will be amortized on a straight-line basis; and c. there are no step-ups or other incentives to redeem; 5. may be callable at the initiative of the issuer only after a minimum of 5 (five) years: a. to exercise a call option, the institution must receive prior approval from the nbc; b. the institution must not do anything that creates an expectation that the call will be exercised; and c. the institution must not exercise a call unless: i. it replaces the called instruments with capital of the same or better quality and the replacement of this capital is done at conditions which are sustainable for the income capacity of the institution; or ii. the institution demonstrates that its capital position is well above the minimum capital requirements after the call option is exercised. 6. the investors must have no rights to accelerate the repayment of future scheduled payments (coupon or principal), except in bankruptcy and liquidation; 7. the instruments cannot have a credit sensitive dividend feature, that is a dividend/coupon that is reset periodically based in whole or in part on the institution's credit standing; and 8. neither the institution nor a related party over which the institution exercises control or significant influence can purchase the instruments, nor can the institution directly or indirectly fund the purchase of the tier 2 instruments.
+
+article 18. subordinated debt approval process subordinated debt approval should follow the following processes: 1. the institution shall assess and ensure that the subordinated debt to be requested for the nbc's approval meets all the criteria for inclusion in tier 2 in accordance with article 17 of this prakas. all supporting documents along with this assessment have to be completed and submitted to the nbc; 2. provided that all necessary documents have been submitted, the nbc will approve or reject subordinated debt request for inclusion in tier 2 within 30 (thirty) working days; 3. for subordinated debt instruments recognized to be included in tier 2, the institution is required to amortize the corresponding subordinated debt by 1/5 (one fifth) starting over 5 (five) years preceding the contractual maturity. such amortizations shall be performed in a cumulative manner time going so that the amount of subordinated debt equals zero at contractual maturity; and 4. in case the repayment is made in accordance with the contract and does not affect the capital requirement, the institution may make repayment but need to inform the nbc 30 (thirty) days in advance with sufficient supporting documents on capital position.
+
+
+
+===== Page 9 =====
+
+
+9 chapter v other provisions
+
+article 19. additional provision on interim profit audited or unaudited interim profit is not allowed to be included in regulatory capital.
+
+article 20. debt conversion prohibition the nbc shall not consider application to convert any existing debt to be subordinated debt or to be any form of capital instrument for the inclusion in the regulatory capital.
+
+article 21. reporting requirements the institution shall submit monthly report on regulatory capital in deposit-taking banks and financial institutions on solo basis to the nbc no later than the 10th day of the next month and shall submit quarterly report on a consolidated basis, if any, no later than the 15th day of the first month of the next reporting period by using the templates provided in appendix 1 and 2. chapter vi sanctions and fines
+
+article 22. disciplinary sanctions any institution failing to comply with this prakas shall be penalized according to article 52 of law on banking and financial institutions.
+
+article 23. transactional fines in addition to the above disciplinary sanctions, the nbc may impose transactional fines as follow: 1. any institution failing to comply with the provision of article 6 (regulatory capital restoration plan) of this prakas shall be liable to transactional fine of khr 1,000,000 (one million riels) per day of the delay in submission of restoration plan; 2. any institution failing to execute their regulatory capital restoration plan as approved by the nbc shall be liable to transactional fine of 2% (two percent) of the insufficient amount starting from the due date as determined in capital restoration plan. the institution shall be subject to penalty of 4% (four percent) if the deficit repeats after the second approved restoration plan cannot be complied. if the institution is still unable to implement the restoration plan, the nbc shall take additional actions in accordance with the applicable laws and regulations; 3. any institution failing to comply with the provision of article 21 (reporting requirements) of this prakas shall be liable to transactional fine of khr 1,000,000 (one million riels) per day; and 4. any institution failing to comply with this prakas except item 1, 2, and 3 of this article shall be subject to transactional fine of khr 3,000,000 (three million riels) per day counting from the date the nbc requires the institution to take corrective action. chapter vii transitional provisions
+
+article 24. validity of existing subordinated debts subordinated debts which have been approved as tier 2 by the nbc before this prakas shall remain valid until the end of their maturities.
+
+
+
+===== Page 10 =====
+
+
+10 chapter viii final provisions
+
+article 25. repeal prakas no. b7-010-182 prokor dated october 15, 2010 on the calculation of bank's net worth, and circular no. b7-011-001 cl dated february 23, 2011 on the implementation of prakas on the calculation on bank's net worth shall be repealed.
+
+article 26. implementation the general secretary, the general director of banking supervision, the general director of central banking, the general cashier, the general inspector, directors of all relevant departments in the national bank of cambodia and all deposit-taking banks and financial institutions under the national bank of cambodia's supervisory authority shall strictly implement this prakas from january 01, 2024 onward. phnom penh, june 23, 2023 the governor signed and sealed: chea chanto to: as stated in article 26 for implementation files-archives cc: all members of the board of directors council of minister for information administrative department of cm for publication in the national gazette
+
+
+
+===== Page 11 =====
+
+
+11 monthly report on regulatory capital in deposit-taking banks and financial institutions report id report version as at institution's name x exchange rate 1 usd x riel in million riels items tier 1 capital common equity tier 1 capital (cet1). 1. paid in capital or endowment and other qualifying common shares. 2. share premium arising from cet1. 3. retained earnings. 4. audited accumulated other comprehensive income. 5. disclosed reserve. 6. minority interest. 7. total cet1 before regulatory adjustments (7) (1) (2) (3) (4) (5) (6)
+
+
+
+===== Page 12 =====
+
+
+12 regulatory adjustments applied in calculation of cet1. ( ) 8. goodwill (net of related deferred tax liabilities). ( ) 9. other intangible assets (net of related deferred tax liabilities and amortization) except software for core banking system. ( ) 10. deferred tax assets (net of related deferred tax liabilities). 11. related party transactions. 12. loss determined on date including losses from oci. 13. investments in own cet1 instruments (treasury stock) or share buyback. 14. reciprocal cross holdings in the common shares. 15. investments outside of the scope of regulatory consolidation in the cet1 instruments of entities. 16. adjustments for audited oci:. 17. property revaluation gains. % 18. 50% of cumulative unrealized gains of financial instruments measured at fair value through other comprehensive income-fvoci or equity investments designated at fvoci. ( ) 19. other items to be deducted from cet1 (including full deduction of common equity participations in the institution that is inside the scope of regulatory consolidation, where the regulatory capital is calculated on solo basis). 20. total regulatory adjustments applied to cet1 (20) (8) (9) (10) (11) (12) (13) (14) (15) (16) (19). 21. cet1 after deduction of regulatory adjustments (21) (7) (20)
+
+
+
+===== Page 13 =====
+
+
+13 additional tier 1 capital (at1). 22. qualifying capital instruments. 23. share premium arising from at1. 24. minority interest. 25. total at1 before regulatory adjustments (25) (22) (23) (24) regulatory adjustments applied in the calculation of at1. 26. investments in own at1 instruments. 27. reciprocal cross holdings in at1 instruments. 28. investments outside of the scope of regulatory consolidation in the at1 instruments of entities. ( ) 29. other items to be deducted from at1 (including full deduction of at1 instrument participations in the institution that is inside the scope of regulatory consolidation, where the regulatory capital is calculated on solo basis). 30. total regulatory adjustments applied to at1 (30) (26) (27) (28) (29). 31. total at1 after deduction of regulatory adjustments (31) (25) (30). 32. total tier 1 capital (32) (21) (31) tier 2 capital. 33. qualifying tier 2 instruments including subordinated debt. 34. impairment provisions
+
+
+
+===== Page 14 =====
+
+
+14. 35. share premium arising from tier 2. 36. minority interest. % 37. 50% of audited property revaluation gains subjected to the nbc's approval. 38. total tier 2 before regulatory adjustments (38) (33) (34) (35) (36) (37) regulatory adjustments applied in calculation of tier 2 capital. 39. investments in own tier 2 instruments. 40. reciprocal cross holdings in tier 2 instruments. 41. investments outside of the scope of regulatory consolidation in tier 2 instruments of entities. ( ) 42. other items to be deducted from tier 2 (including full deduction of tier 2 instrument participations in the institution that is inside the scope of regulatory consolidation, where regulatory capital is calculated on solo basis). 43. total regulatory adjustments applied in the calculation of tier 2 (43) (39) (40) (41) (42). 44. total tier 2 after deduction of regulatory adjustments (44) (38) (43). 45. total regulatory capital (45) (32) (44) applicable for report on regulatory capital in deposit-taking banks and financial institutions at consolidated level only
+
+
+
+===== Page 15 =====
+
+
+15 quarterly report on regulatory capital in deposit-taking banks and financial institutions report id report version as at institution's name x exchange rate 1 usd x riel in million riels items tier 1 capital common equity tier 1 capital (cet1). 1. paid in capital or endowment and other qualifying common shares. 2. share premium arising from cet1. 3. retained earnings. 4. audited accumulated other comprehensive income. 5. disclosed reserve. 6. minority interest. 7. total cet1 before regulatory adjustments (7) (1) (2) (3) (4) (5) (6)
+
+
+
+===== Page 16 =====
+
+
+16 regulatory adjustments applied in calculation of cet1. ( ) 8. goodwill (net of related deferred tax liabilities). ( ) 9. other intangible assets (net of related deferred tax liabilities and amortization) except software for core banking system. ( ) 10. deferred tax assets (net of related deferred tax liabilities). 11. related party transactions. 12. loss determined on date including losses from oci. 13. investments in own cet1 instruments (treasury stock) or share buyback. 14. reciprocal cross holdings in the common shares. 15. investments outside of the scope of regulatory consolidation in the cet1 instruments of entities. 16. adjustments for audited oci:. 17. property revaluation gains. % 18. 50% of cumulative unrealized gains of financial instruments measured at fair value through other comprehensive income-fvoci or equity investments designated at fvoci. ( ) 19. other items to be deducted from cet1 (including full deduction of common equity participations in the institution that is inside the scope of regulatory consolidation, where the regulatory capital is calculated on solo basis). 20. total regulatory adjustments applied to cet1 (20) (8) (9) (10) (11) (12) (13) (14) (15) (16) (19). 21. cet1 after deduction of regulatory adjustments (21) (7) (20)
+
+
+
+===== Page 17 =====
+
+
+17 additional tier 1 capital (at1). 22. qualifying capital instruments. 23. share premium arising from at1. 24. minority interest. 25. total at1 before regulatory adjustments (25) (22) (23) (24) regulatory adjustments applied in the calculation of at1. 26. investments in own at1 instruments. 27. reciprocal cross holdings in at1 instruments. 28. investments outside of the scope of regulatory consolidation in the at1 instruments of entities. ( ) 29. other items to be deducted from at1 (including full deduction of at1 instrument participations in the institution that is inside the scope of regulatory consolidation, where the regulatory capital is calculated on solo basis). 30. total regulatory adjustments applied to at1 (30) (26) (27) (28) (29). 31. total at1 after deduction of regulatory adjustments (31) (25) (30). 32. total tier 1 capital (32) (21) (31) tier 2 capital. 33. qualifying tier 2 instruments including subordinated debt. 34. impairment provisions. 35. share premium arising from tier 2
+
+
+
+===== Page 18 =====
+
+
+18. 36. minority interest. % 37. 50% of audited property revaluation gains subjected to the nbc's approval. 38. total tier 2 before regulatory adjustments (38) (33) (34) (35) (36) (37) regulatory adjustments applied in calculation of tier 2 capital. 39. investments in own tier 2 instruments. 40. reciprocal cross holdings in tier 2 instruments. 41. investments outside of the scope of regulatory consolidation in tier 2 instruments of entities. ( ) 42. other items to be deducted from tier 2 (including full deduction of tier 2 instrument participations in the institution that is inside the scope of regulatory consolidation, where regulatory capital is calculated on solo basis). 43. total regulatory adjustments applied in the calculation of tier 2 (43) (39) (40) (41) (42). 44. total tier 2 after deduction of regulatory adjustments (44) (38) (43). 45. total regulatory capital (45) (32) (44)

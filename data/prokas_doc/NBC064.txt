@@ -1,0 +1,230 @@
+
+
+===== Page 1 =====
+
+
+number'.o..0x9 00,5 pr kor prakas on the maintenance of minimum reserve requirement in banks and financial institutions ete the governor of the national bank of cambodia with reference to the constitution of the; with reference to the royal decree ns/rkt/0723/1675 of july 29, 2023, on the appointment of her excellency chea serey as governor general of the national bank of cambodia, equivalent to senior minister; with reference to the royal kram ns/rkm/0196/27 of january 26, 1996, promulgating the law on organization and conduct of the national bank of cambodia; with reference to the royal kram ns/rkm/1206/036 of december 29, 2006, promulgating the law on the amendment of articles 14 and 57 of the law on organization and conduct of the national bank of cambodia; with reference to the royal kram ns/rkm/1199/13 of november 18, 1999 promulgating the law on banking and financial institutions; pursuant to the necessity of the national bank of cambodia decides chapter 1 general provisions
+
+article 1. the purpose of this prakas is to set the reserve requirements for both khmer riel (khr) and foreign currencies of banks and financial institutions to hold sufficient over the maintenance period, with the national bank of cambodia (nbc), to effectively support safe and sound operational liquidity management.
+
+article 2. this prakas is applicable to banks and financial institutions under the nbc's supervisory authority, hereinafter referred to as institution.
+
+article 3. for the purposes of this prakas, the following terms are defined as follows: base period refers to a consecutive 14-day calendar period during which deposits and other borrowings subject to reserve requirements shall be reported to the nbc in order to determine the reserve requirements. maintenance period refers to a consecutive 14-day calendar period during which the institution subject to the present regulation shall hold the required reserve assets to comply, on average, with their minimum reserve requirements. 1 phone: 855 23 722563 p.o box 25, 88 street 102 corner street 19, sangkat wat phnom, khan daun penh, phnom penh, cambodia fax/phone: 855 23 426117
+
+
+
+===== Page 2 =====
+
+
+e average deposits and other borrowings base refers to the total of the 14 amounts reported during the base periods, divided by 14. this average will be used to determine the minimum reserve requirements to be held during the corresponding maintenance period. the average deposits and other borrowings base shall be calculated separately for khr and for other foreign currencies (usd, etc.) in which a financial institution transacts. e reserve requirement rate refers to a rate that applies to the average deposits and other borrowings base and that determines the amount of minimum reserves to be held, in average, over the corresponding maintenance period. reserve requirement rates are determined by the nbc, for khr and for foreign currencies, and are provided in a separate regulation. e average minimum reserve holdings refer to the amount of reserves that shall be maintained in the form of eligible assets with the nbc in order to comply with the requirements set forth in this regulation. this amount is calculated by adding the amounts held in eligible assets during the 14 days of the maintenance period, the total being then divided by 14. average minimum reserve holdings shall be calculated separately for khr and for other foreign currencies in which an institution transacts. e minimum reserve requirements refer to amounts determined by multiplying the applicable reserve requirement rate by the average deposits and other borrowings base. these amounts shall be determined before the maintenance period and reported to the nbc in a timely manner. minimum reserve requirements are recalculated separately every 14 days for both khr liabilities subject to minimum reserves and foreign currency liabilities. e daily compulsory threshold refers to a minimum of 30% of the reference minimum reserve requirements in khr and a minimum of 80% of the reference minimum reserve requirements for other foreign currencies that shall be maintained every day over the maintenance period on the institutions' reserve requirement accounts with the nbc. e eligible assets held refers to amounts of reserve assets held, over the 14-day maintenance period, with the nbc and that are used to determine the average minimum reserve holdings and to assess compliance with the requirements of this regulation. eligible assets held included: e riel: balances held with nbc for both the reserve requirement account and clearing account denominated in khr over the 14-day maintenance period, e foreign currencies: balances held with the nbc on the corresponding foreign currencies reserve requirement accounts over the 14-day maintenance period. chapter 2 reserve requirements
+
+article 4. reserve requirements serve as both a tool for monetary policy implementation and a banking supervision requirement. reserve requirement rates are subject to changes based on policy needs and global economic circumstances. reserve requirement rates are determined by the nbc and provided in a separate regulation.
+
+article 5. institution shall establish and implement appropriate and prudent liquidity risk management policies to ensure compliance with the requirements set forth in this prakas. chapter 3 eligible assets that can be held against minimum reserve requirements
+
+article 6. to comply with their minimum reserve requirements, institution shall maintain, on average, sufficient balances of eligible assets with the nbc.
+
+
+
+===== Page 3 =====
+
+
+article 7. cash on hands is not considered as an eligible reserve asset to ensure compliance with minimum reserve requirement holdings. eligible assets for maintaining required reserves are limited to: e daily balances held at the nbc in the institution's reserve requirement and clearing accounts for khr required average reserve holdings, and e daily balances held at the nbc in the institution's reserve requirement accounts, denominated in foreign currencies for required reserve holdings in foreign currencies. chapter 4 base period and maintenance period
+
+article 8. the reserve requirement system relies on two distinct periods of 14-day calendar each: the base period and the maintenance period'.
+
+article 9. the base period is a 14-day calendar period during which calculated daily average deposits and other borrowings subject to daily average reserve requirements and daily compulsory thresholds shall be reported to the nbc to determine the reserve requirements. the amounts of average reserves required during the following maintenance period are determined by multiplying the current applicable reserve requirement rates to the average deposits and other borrowings observed during the base period.
+
+article 10. the maintenance period starts on the fourth day after the last day of the base period. the maintenance period lasts for two weeks, during which the institution subject to this regulation shall hold the required and eligible assets to comply with, on average, their minimum reserve requirements over the 14-day period, as determined over the base period. chapter 5 average minimum reserve holdings
+
+article 11. since the eligible asset holdings with the nbc are averaged over the maintenance period, the reserve requirement system allows for some flexibility. however, institution shall take adequate measures to ensure continuous compliance with the minimum threshold set forth in article 14 of this prakas. average minimum reserve asset holdings, except clearing accounts balances, are determined based on the corresponding maintenance period. institution is considered in compliance with this prakas on reserves when the average amount held in eligible asset holdings over the maintenance period is at a minimum equal to or superior to 100% (one hundred percent) of the minimum reserve requirement amount established based on the figures reported for the preceding base period.
+
+article 12. positive balances held by institutions on their clearing accounts denominated in khr are eligible assets for compliance with minimum reserve requirements in khr. these balances will be added up daily, over the maintenance period, to the reserve requirement account balances. the average amount of balances is calculated by dividing the aforementioned total by 14 and shall be compared to the minimum reserve requirement amount to be complied with.
+
+article 13. balances held in clearing accounts opened in foreign currencies are not eligible assets for meeting minimum reserve requirements denominated in foreign currencies.
+
+
+
+===== Page 4 =====
+
+
+chapter 6 minimum threshold of reserve holdings and reserve deficiencies
+
+article 14. although the averaging process over the 14-day period allows for some flexibility, institution shall maintain permanently, over the 14-day maintenance period, a minimum of 30% in khr and 80% in foreign currencies of the minimum reserve requirements as determined during the corresponding base period. this 30% compulsory threshold shall be complied with on a daily basis for reserve requirement in khr and 80% for reserve requirement in foreign currencies, throughout the maintenance period, by maintaining at least an equivalent amount in the reserve accounts denominated in khr and foreign currencies at the nbc. although balances held on the clearing account are eligible reserve assets for khr, the institution shall not add the amount in clearing account to the reserve account balances for the purposes of complying with the daily compulsory threshold of 30%.
+
+article 15. breaches of the daily 30% minimum thresholds in khr and 80% in foreign currencies and insufficient average minimum eligible holdings over a given maintenance period shall be considered reserve deficiencies and will be liable to sanctions and supervisory actions by the nbc against the contravening institution. chapter 7 the implementation and reporting of minimum reserve requirement maintenance
+
+article 16. the institution shall implement maintenance period reporting in khr and other foreign currencies as detailed in appendix 2 of this prakas.
+
+article 17. the institution shall submit both base period and maintenance period reports as follows: e base period report: the institution shall submit the base period report to the nbc within three (3) days after the end of the base period. this report shall reflect daily balances held in liabilities subject to reserve requirements, the minimum reserve requirements, the minimum threshold 30% in khr and 80% in foreign currencies and shall be established separately for khr and for each foreign currency. a table for base period report is provided in appendix 1 of this prakas; e maintenance period report: the institution shall submit the maintenance period report to the nbc within three (3) days after the end of the maintenance period. this report shall reflect daily balances held in eligible assets with the nbc. it shall be established separately for khr and for each foreign currency and shall evidence permanent compliance with the minimum threshold of 30% in khr and 80% in foreign currencies. a table of maintenance period report is provided in appendix 1 of this prakas. chapter 8 sanctions and fines
+
+article 18. breaches of the daily compulsory thresholds of 30% in khr and of 80% in foreign currencies for the reserve requirement holding incur a fine of 2% of the insufficiency observed (30% and 80% of reference requirement minus effective holdings in the corresponding reserve requirement account) for the first breach within a given maintenance period. in case of repeated deficiencies over several consecutive maintenance periods, the penalty rate shall increase to 4%.
+
+
+
+===== Page 5 =====
+
+
+article 19. deficiencies due to insufficient average reserve asset holdings over a given maintenance period shall incur to a penalty equal to 2% of the insufficiency observed, determined by the difference between the minimum average reserve requirement for the maintenance period and the corresponding average reserve asset holdings. the penalty rate shall increase to 4% in the consecutive period.
+
+article 20. since breaching daily compulsory thresholds and reserve insufficiencies implies managerial issues and/or potential liquidity issues, the nbc shall consider all appropriate supervisory actions to address the situation and, if necessary, exercise its sanctioning powers as outlined in article 52 of the law on banking and financial institutions. chapter 9 final provisions
+
+article 21. prakas dated may 8, 2024 on the maintenance of minimum reserve requirement in banks and financial institutions is hereby repealed.
+
+article 22. the secretary general, the director general of banking supervision, the director general of regulation and financial inclusion, the director general of policy and international cooperation, the director general of central banking operations, the cashier general, the director general of cash management, the general inspector, directors of all relevant departments and units in the national bank of cambodia and all banks and financial institutions under the national bank of cambodia's supervisory authority shall strictly implement this prakas.
+
+article 23. this prakas shall have effect from the signing date. phnom penh, doruory 3, 2025 the governor signed and sealed: chea serey recipients: as stated in article 22 for implementation archives ce: all members of the board of directors of the national bank of cambodia council of minister for information administrative department of council of minister for publication in the royal gazette
+
+
+
+===== Page 6 =====
+
+
+appendix 1 the maintenance of minimum reserve requirement in banks and financial institution reports 1- reporting related to the base period this report details, by currency, daily customer deposits balances and other liabilities held over the base period, which is subject to minimum reserve requirements for the maintenance period and corresponding 30% in khr and 80% in foreign currencies (usd, etc) thresholds. this base period regulatory reporting shall be made available to the national bank of cambodia no later than 3 days after the end of the base period: table 1a: base period for reserve requirement in khr table 1b: base period for reserve requirement in usd and other foreign currencies converted into usd. this table is used to sum up by day, and by currency, the liabilities on which reserve requirements are required. this summary report shall be supplemented by as many detailed tables as required by the number of foreign currencies in which the reporting institutions actually operate: e table 1b-01: e table 1b-02: e table 1b-03: e table 1b-04: e table 1b-05: e table 1b-06: e table 1b-07: e table 1b-08: e table 1b-09: e table 1b-10: e table 1b-11: e table 1b-12: e table 1b-13: e table 1b-14: e table 1b-15: base period on reserve requirements in usd; base period on reserve requirement in thb converted into usd using exchange rate, published by the nbc; base period on reserve requirement in aud converted into usd using exchange rate, published by the nbc; base period on reserve requirement in eur converted into usd using exchange rate, published by the nbc; base period on reserve requirement in gbp converted into usd using exchange rate, published by the nbc; base period on reserve requirement in sgd converted into usd using exchange rate, published by the nbc; base period on reserve requirement in jpy converted into usd using exchange rate, published by the nbc; base period on reserve requirement in hkd converted into usd using exchange rate, published by the nbc; base period on reserve requirement in cad converted into usd using exchange rate, published by the nbc; base period on reserve requirement in php converted into usd using exchange rate, published by the nbc; base period on reserve requirement in vnd converted into usd using exchange rate, published by the nbc; base period on reserve requirement in cny converted into usd using exchange rate, published by the nbc; base period on reserve requirement in gold converted into usd using exchange rate, published by the nbc; base period on reserve requirement in cnh converted into usd using exchange rate, published by the nbc; base period on reserve requirement in different currencies converted into usd is an additional table that can be used for reporting other liabilities held in different currencies in which the reporting institution transacts.
+
+
+
+===== Page 7 =====
+
+
+2- reporting related to the maintenance period this report provides daily balances held in eligible assets with the nbc, and the possible breaches of daily compulsory thresholds through the averaging of the daily reserve holdings. the institution subjects to reserve requirements shall report to the nbc within 3 days starting from the end of maintenance period. table 2a: maintenance period report for reserve requirement in khr. this report is used to calculate daily minimum reserve requirement and the compulsory threshold 30% as copied out from the report (table 1a); table 2b: maintenance period from reserve requirement in usd.
+
+
+
+===== Page 8 =====
+
+
+seviras erate conus ni sbe svias iso maqagl greg wv report of base period on reserve requirement in khr boi fiz 4 b/name of institution: mn: 97 ts:5n ay asif 8/base period: table: 1a ttif: 1m fut a/maintenance period: tu: fa npfiin usmisin/reporting period: (in million riels) sgrasaesegyjee iqnsassgeadjerjezcs)as he d; h in khr m nsuitg gis eposits and other borrowings base in kh iis sinnsyrts jmauiggig imaurg ins maui iah gapnseyarg)a nuts date of demand deposit meu anti other deposits other liabilities total 'base period term deposit ss gt3s585 585 s5ioig gig hs 5 bhi bgg ls ho 585-6625 4ishigns reserve requirement for maintenance period: seaignasissmagag (t3%) reserve requirement rate (7%) sgasssomraqjrgessjsiner 5) 5 minimum reserve requirements in khr po ieee hipshannmncjag ssus (0%) daily compulsory threshold (30%) anm sginmig fe gi reporting date: ris rash) hegennes manager verified by prepared by
+
+
+
+===== Page 9 =====
+
+
+gcsiors etsi ses senses nsit hs or sivt hss diigo iy ndga dhs css ines ion) mac iia gnss report of base period on reserve requirement in usd and other currencies converted into usd boi fis anb/name of institution: mn: 92 iws: 5m ane s/base period: table: 1b tus: fa aim n/maintenance period: (aa mi aiea wit) 1tis:tn ni en ul menia/reporting period: (in usd) maui daymang maui saynang imaavig) barman maurg suymand ssyeqeneseseqy se 44 ayn iyas end rns miso bpd mn gqnnesssgsejer) mates mmyanienwia anchiqninwin fiacniqgiawin anmaqniniwin aacranssncwies meth a fe deposits and other deposits and other deposits and other deposits and other date of base period el ot (sheptitg x al%) minimum reserve average 7%) masifomagag ms msn psses:iawq oays reserve requirement for maintenance period: gnabif omaha sus jssmmerggnisncwin (f i: 9809 920b 980m 9800. 9898) minimum reserve requirements in usd (form: 1b01 1b02 1b03 1b04 1b15) fpaannbmbagagissus (go%) daily compulsory threshold (80% ) aanaaleanote: nim gimnmig? fe gi dignsnesmg lunn sues alent owe rniga iigime uaurmhua scans reporting date: there will be additional columns as needed for each of the foreign currencies transaction of the institutions piss prn eegenns manager verified by prepared by
+
+
+
+===== Page 10 =====
+
+
+gears pairs gong ve hg ei iss maqa gact anunisin report of base period on reserve requirement in usd baas s fis an 8/name of institution: mnt: 98-09 tis fa huy mf b/base period: table: 1b-01 1tt: 191 nat ny/maintenance period: (aacn an eaeta) pia pa yy) cuppin wsamtnin/reporting period: (in usd) sgambeghsojenmngesjener.. deposits and other borrowings base in mosuirgels issnnyings, a auis ite; are z mauigiorg tmauig rite en mavpiagat gana a ast saving deposit other deposits other liabilities total term deposit daily average a) stienignssesgeenegeg ( i%) reserve requirement rate (7%) sans ifomaqhhhnsjsinc2 839522967 9595962695589 minimum reserve requirements converted into usd s35 eihsanvhigciigissiws (0%) daily compulsory threshold (80%) aig smg ynu ral ulo word iaa iig/aiftm ed au rmu ata cas nimgsginmig te gi there will be additional tables as needed for each of the foreign currencies transaction of the institutions reporting date: piss haas hacgenne manager verified by prepared by 10
+
+
+
+===== Page 11 =====
+
+
+geis hera cons vii sgeienasisomaqvagousmna ahci aninesin report of base period on reserve requirement in thb converted into usd beg) s fis a b/name of institution: mani: 92-0ly tus:5a mut ni 8/base period: table: 1b-02 tus: 5a net y n1/maintenance period: (anti aen ia) tes tant fin lma ain/reporting period: (in usd) gnhsogehss naagisje jer deposits and other borrowings base in i; ee cs hem yama imag fhe jmavigh jmauig) (mauig) (maui? opm imngiun euyufinen iw inp sut ss poity i met rape) a ants aaa arian hagen ein be nf other total a eaaios total converted base period t r tatars ng ae rate /usd sub bissues daily average sguastes gg ps vna cies gs hs gh ies bsh pis $65 -662255hishbns reserve requirement for maintenance period: saqenjensesgs ene 7ag (ci%) reserve requirement rate (7%) sgahs i fommqasus sne incor 89892226) 59550269989 minimum reserve requirements converted into usd gi hisrhrnamnnagabissis (go%) daily compulsory threshold (80%) finnfnsgn nt / note: aum sginig tg fe made seng late rate tio worn ig ta ig aigtm eu aub miura cans reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions ees gesesey gasssgennne manager verified by prepared by 11
+
+
+
+===== Page 12 =====
+
+
+stc fieres co bevens hgeinagigomagago iy ragan aai aninsig report of base period on reserve requirement in aud converted into usd fa s fis 441 b/name of institution: mit: 98-0m tus fahy ms if s/base period: table: 1b-03 tus: 581 fue aun/maintenance period: (amn npien sia) tus 3a cuppin tsminin/reporting period: (in usd) sgnabegyss mnanfisjo jr. deposits and other borrowings base in taps rygarg) a nsyuaincn hopienisin total converted into usd myt peity aq apag pans daily exchange rate /aud a a a sc a le ie een $0.00 sguastes ag hviunt tag hs 5g ig 1 ghose: 6612548 ghibns reserve requirement for maintenance period: hiprienhbigsmagas (c %) reserve requirement rate (7%) exo hrci qrssagsiss minimum reserve requirements converted into usd spaarnambgaeisss (60%) daily compulsory threshold (80%) go.00 filo fase a / note: nam sgimmig fe gi mmi b smg yu ral odorniea ig) aifim eluau a muuala cans reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions his brak rbgenns manager verified by prepared by
+
+
+
+===== Page 13 =====
+
+
+geis piislsviles cons nelis shca soma ago shot anish it report of base period on reserve requirement in eur converted into usd snip s fis an 8/name of institution: mmnd: 98-04 it: 1h hot b/base period: table: 1b-04 $uif:501 neff ni/maintenance period: (hama ana ia) tes-fa tain twsminin/reporting period: (in usd) gamsighseignangesyejer deposits and other borrowings base in tmaurg) pavig) avid) ymauii dann hum yt poy apare) a ab daily exchange rate /eur mruuitgets iwin aus cuyuancn qanuawin total converted into usd $0.00 enhbifsmaga shs gs hbas ho 15-6095 ej signs reserve requirement for maintenance period: sega igih5 45 2925674 (ci% ) reserve requirement rate (7%) inas emapaghe;ssne. bas 12)9515nese minimum reserve requirements converted into usd hibprarnamagabissws (go% ) daily compulsory threshold (80%) ann fast ns / note: namsginm igs te gh manag sgu art uowe rd fa ig aigtm 8 luau br mtuai scans reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions piss eee st bd segenne manager verified by prepared by
+
+
+
+===== Page 14 =====
+
+
+seis aura guus vmn hgca so mavagoumnhoigs saci anas report of base period on reserve requirement in gbp converted into usd bh 5 fis an b/name of institution: mini: 92-08 tt: insu su en 8/base period: table: 1b-05 tus: baa mey mu/maintenance period: (aacn ann wt) tmf kut an tusmiisin/reporting period: (in usd) sfanseghso nan gegjejer moruuig ets deposits and other borrowings base in iw inayns ns aut tan hum y gig asquann rypare) a fut a sharan hapnrein total daily exchange total converted into rate /gbp $0.00 $0.00 eaabipomaqaghs ns hgs sis scn hsabl reserve requirement for maintenance period: $64 sih 45 oninieing (c1% ) reserve requirement rate (7%) ee shiseaneeneigjasigsores (0%) daily compulsory threshold (80%) flanteutn nl / note: nam sdinmig fe wg mag seng eus aat tio worn igta ing aigtm 8 aub minute ais reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions russ ggesiseegs gegennne manager verified by
+
+
+
+===== Page 15 =====
+
+
+severe consul it heist so msaqagoitiians ngs aacn report of base period on reserve requirement in sgd converted into usd bots fis an b/name of institution: mnt: 98-08 tus 21m su ni if 8/base period: table: 1b-06 tus: fa uat n/maintenance period: (aaitn yan ia) pieapa ty) cuppin wmi fin/reporting period: (in usd) sghboghss jensngegjejer deposits and other borrowings base in mosutgels mg ane nas ial ae 7 sutarene ut unui wneud pmacig sap hmyi eig nqufian eh cl j raging) a qaiamin qapseawin other daily exchange total converted a a pe into usd liabilities rate /usd $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 $0.00 0 5 a srjsjssue sang daily average sees ib oha ges gres aagns pees -corersqagesesygns reserve requirement for maintenance period: sipuaanamagabibssns (go% ) daily compulsory threshold (80%) sgy.00. fianteugnnit / note: nimsginmy ge fe gi aaa yg seng liu rate bowe rd gia ing aiftm elv au bmi aia cats reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions sejangenseesigsomeaggag: (ci%) reserve requirement rate (7%) 50 ris 6956159895 brgenns manager verified by prepared by
+
+
+
+===== Page 16 =====
+
+
+ses mnas ivs vis hpa j nasjsfomagassuclogr rac anuasin report of base period on reserve requirement in jpy converted into usd big) fis an b/name of institution: mani: 92-040 tt: if puy asif b/base period: table: 1b-07 thi: 681 puff f/maintenance period: (amma win) 1k an fin lemaain/reporting period: (in usd) jgnmbegheeinasgege jer. deposits and other borrowings base in abt ah imauig ymauih tmaauig) jmauig) dapw hem yeg its muy ins.. rang) a aaa sia: i j other a daily exchange i i liabilities rate /usd sams soma bes nsay as hq ses: scii shg reserve requirement for maintenance period: seqenignsesbeeenegjag (c2%) reserve requirement rate (7%) ' ' 8% mini $0.00 mpaalnambgaeissns (go%) daily compulsory threshold (80%) gn.00 im aaien ni / note: naimsginig ig? te gi maesteg yu r any od ord iain ig aigtm eval rmnu alla canis reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions piss brash; hagens manager verified by prepared by
+
+
+
+===== Page 17 =====
+
+
+geis hirst coivs uli ganas s omaqaglitaniyohs sacu anni report of base period on reserve requirement in hkd converted into usd baus fis ap 8/name of institution: mn: 98-06 1u6: 101 nie ai b/base period: table: 1b-08 sti: a ue a/maintenance period: (aai ia) tus ffu tain usmpin/reporting period: (in usd) aa 3 fd nhbeghl sma esjejes deposits and other borrowings base in. ee; scree sung) snes semyrpsoitg nua pia lo te rape a puts araaisia qapinrein; other total daily exchange total converted i liabilities rate /usd loam aabriegnssncsses minimum reserve requirements converted into usd $0.00 hpraknsragabissus (go%) daily compulsory threshold (80%) $0.00 aanmasgnat / note: nimsginm ig te gi aimee sing liu aai oio wie rn aft ig aigimeuaub miu ait caiis reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions piss brash; sugennis manager verified by prepared by 17
+
+
+
+===== Page 18 =====
+
+
+geis iirivieas: gouvbb null hh eih siva is omnia asot haumnns aai nunis ig report of base period on reserve requirement in cad converted into us dollar sll 2 fis apis/name of institution: mnt: 92-08 it: msy ns if b/base period: table: 1b-09 sti be1 perf a/maintenance period: (aan janie wit) pieted yy fufpin tsmnin/reporting period: (in usd) fanbeghss enanfiajo her deposits and other borrowings base in muting sts se soe a res -tnnuyraine mauig) ee imavid imauma tapas myo i soyuanch cues big 1 ayare)a iapiaisin qapsawin base pariod demand other daily exchange total converted deposit i liabilities rate /usd into usd a a 2 rss total rss total oe ee daily average s eacaaiaieaupe ( 3%) reserve requirement rate (7%) mpahlnamaqabis sus (go0%) daily compulsory threshold (80%) $0.00 aimnfinsen ni / note: nim sgingige ie gm mad eshg yuma ailn tow ord iaa iig/aipim elv aub miu ails cans reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions rush brash; hngheans manager verified by prepared by
+
+
+
+===== Page 19 =====
+
+
+sers piers coves veit pains somagaglughh hoa sacianunisen report of base period on reserve requirement in php converted into usd bf) sf: 1 s/name of institution: mini: 98-90 tls-5n pues mit b/base period: table: 1b-10 thi: 1m auf a/maintenance period: (fam aana) tts:ia ouppin tirmnin/reporting period: (in usd) gnhsehss naa gesjeyer. deposits and other borrowings base in mouvingets rtustneuyeusne pmauig ynturg) maui tmavig) tana aimyporty nsquaam raparg)a gapienieia qapeawin other ae daily exchange total converted liabilities rate /usd 0 sa: lita daily average 5gi2s985 565 tibi e hss as gd hfg ns ho sehs-669n5447sabns reserve requirement for maintenance period: seqgraigiassss gg 29918907 (c%) reserve requirement rate (7%) sermsiso rings js send heie 2270451980ig! 489 minimum reserve requirements converted into usd aipahanammagaeissns (go%) daily compulsory threshold (80%) fineladen nt / note: anmsginmig fe gw aad g sing lto a ail ho ord ig i iig/aigin es daur miu cans reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions piss brass egenns manager verified by prepared by
+
+
+
+===== Page 20 =====
+
+
+seis rcs ovs ue kgaenns s omaqagous srmnsls ghciutanung ig report of base period on reserve requirement in vnd converted into usd ta) 3 fis an b/name of institution: u5: 1a nt cus tf 8/base period: tls: 5a nue fhey au4/maintenance period: 1ts:5a1 aun fifn tes meain/reporting period: eambighss maa fcgjeyer. deposits and other borrowings base in pinseineta mau (mauig) (mauig) (maui dap il in my aens i raps) a date of ee other base period. liabilities mn: 98-99 table: 1b-11 (aa me ane wt) (in usd) hum yaoilg sae tt daily exchange rate /usd a 9892 26)952550265589 minimum reserve requirements converted into usd phpahkngmna asissus (go% ) daily compulsory threshold (80%) amg sato nul ratio rn ig ig astm evar minus ans there will be additional tables as needed for each of the foreign currencies transaction of the institutions piss ggss01e aaj manager verified by 20 nam sdinm ig fe wi reporting date: gsgenns prepared by
+
+
+
+===== Page 21 =====
+
+
+sein aaas: couvs vais hhonenag somavsgouisrsr sacra report of base period on reserve requirement in cny converted into us dollar fall) sf: 1 8/name of institution: mnt: 928-90 tus: 60 my af 8/base period: table: 1b-12 tl: 561 sufi a/maintenance period: (at g ane ta) tus:ba rut fin le mian/reporting period: (in usd) eaqabghss enhafsjoyed deposits and other borrowings base in mruvingels; teap srily we 7: tmavia maig) maui) imaui) topo hem yipoiky auquaincn a se gig pag a fu ar agaea sin qqnunwein ie demand i total daily exchange total converted deposit deposit iabiliti rate /usd into usd 6 14 24 34445 ae (c3%) reserve requirement rate (7%) aa $0.00 sp aahinnmigagissves (go%) daily compulsory threshold (80%) $0.00 fong ay / note: nimsginm igs te gi amg seng yiu ig aas lto word igia tg aigime uaub mtu aia cas reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions ris sh qgssdisseyy hrgmne manager verified by prepared by 21
+
+
+
+===== Page 22 =====
+
+
+geis tris conus uci sheng somaqag mas ascites report of base period on reserve requirement in gold converted into usd bhi s fis an 8/name of institution: mini: 928-9m iu: if huey au 8/base period: table: 1b-13 tls: 1n fuet hy n/maintenance period: (am aana ia) tes uted usminin/reporting period: (in usd) sfambeghsoimangcais s? deposits and other borrowings base in ymaui? tmauig) imaui maui sop apm aaty rape) ai saree other daily exchange liabilities rate /usd mouuitgets ib incuy ns s65 ritrhgigomvgiag (61%) reserve requirement rate (7%) loot bacregnssncsis minimum reserve requirements converted into usd sajsbaasirnsie81g7hgjsseies (go% ) daily compulsory threshold (80%) fmnhasenny / note: nimsqinm ig fe gi ang sing lum aa nto ord igio iig/aigime luau rmuu ais ans reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions piss qgsneisseyy sstgenne manager verified by prepared by 22
+
+
+
+===== Page 23 =====
+
+
+sera ainats guus vla she enns s omapagcig lsm vioas bact rnmcsin report of base period on reserve requirement in cnh converted into usd bald) $ fis 4f18/name of institution: mn: 98-90 15:16) cu asif1 b/base period: table: 1b-14 $ti: 1 puffy a/maintenance period: (at hana ta) 1:6 autfi n le minn/reporting period: (in usd) senmbighss ngg isje yer deposits and other borrowings base in mruuligels a 4 sol jes 3 a gare maung maui jmawg inv tapes hm ytpoitg tu i lah ns j are a ar ase eta other daily exchange base period rate /usd huprblngenngagigssi (60% ) daily compulsory threshold (80%) finnfesgs of / note: nimsainmig fe gi mmayg sing ios hail owe rd iga ig aigime pau muu atlantis reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions piss aals qsegenne manager verified by prepared by 23
+
+
+
+===== Page 24 =====
+
+
+seniors usvdicns conv nli sssi h iis gs omagago? 0. enn. aacn anas ess report of base period on reserve requirement in converted into usd thi: fis 8/name of institution: mini: 92-9 us: 50 fue mu 1 8/base period: table: 1b-15 1tis:1m fue /maintenance period: (amaa ea wiia) tus: fn sutpien lem tfin/reporting period: (in usd) sgntsecqeerenangesje ne: deposits and other borrowings base in meuuiige if l yma maui) maui) maw top hm tppoikg ee a gig asta yg) a agata ); other daily exchange liabilities rate /usd base period he scs: coins sts ebgns reserve requirement for maintenance period: sein ignssesigeemeiqghy (c1%) reserve requirement rate (7%) seambigsmaqabugisinl 838922265 4595586 989 minimum reserve requirements converted into usd go.00 shbaaangmivaghsissins (go% ) daily compulsory threshold (80%) iamsifomaqa ba sages fiananstn ny / note: nimsginmig te gi ming sing laio iaat oso wean gi ig aigtm blau rmuualla cans reporting date: there will be additional tables as needed for each of the foreign currencies transaction of the institutions his gasser egy rgnne manager verified by prepared by 24
+
+
+
+===== Page 25 =====
+
+
+geis vis rivissgeinsrtggns ob etsi bo miuivagl jorss6g xs report of maintenance period on reserve requirement in khr balan) fis an1b/name of institution: mn: a us: fue nip b/base period: table: 2a 1uif:5f1 fue f/maintenance period: (aat anse) a) plated yy) fufpin wsminin/reporting period: (in million riels) mouvigels atsaaana finn puaaans re an anns male cus anns ma imsautpayas wisamagage magigwelly mmaupamaghg mammal magfg soannsmanna date of maintenance mfid eu rs (m0%) traitg isismmicnfngen pollgisiasminatsnyen period ameimnats fyi minimum threshold daily compulsory settlement account daily reserve requirement reserve requirement of reserve balance in khr at and settlement account account balance in balances at nbc khr at nbc 548 total sasso daily average mauyshmagagayyueen (eysh: 9m) minimum reserve requirement (form: 1a) (eo: a aarintnaeppomnag aig reserve requirement surplus: samamauppamaqag reserve requirement deficit: namsdinmise fe gi reporting date: ics $9 haas hreheins manager verified by prepared by 25
+
+
+
+===== Page 26 =====
+
+
+gevoas piven cs: gcirsstgga hs oi sits 55 sista go is avis report of maintenance period on reserve requirement in usd bouts ffs an b/name of institution: mann: be tus: ta nue nt s/base period: table: 2b tts: 5a ua a/maintenance period: (ama ania wia) ths: en ai fin um an/reporting period: (in usd) mosuigelsawssansipinyns puruanns mal eea mad ag atsaaanamaagig sifitmn / (28mn) date of maintenance period mmaknenwin islasminalsnyen patty (40%) mauyhmaag oly reserve requirement account balance minimum threshold of daily compulsory in usd at nbc reserve maintenance (80%) threshold surplus/(deficit) gatyurtn (eqs: 98) afinynauhmagag reserve requirement surplus: fsmaynioipamngig reserve requirement deficit: nimsamaig fe wg reporting date: ris gue haeheans manager verified by prepared by 26
+
+
+
+===== Page 27 =====
+
+
+1- appendix 2 guideline on the implementation of prakas on minimum reserve requirement for banks and financial institutions base period reporting the first base period will cover 14-day calendar from monday, 13 january 2025 to sunday, 26 january 2025. the first reporting set related to the base period to be considered under the new reserve requirement system will be due to the nbc on wednesday, 29 january 2025 at the latest. the second base period will cover 14-day calendar from monday, 27 january 2025 to sunday, 9 february 2025. the second reporting set related to the corresponding base period will be due latest wednesday, 12 february 2025. for the next reports and base periods, all dates will be rolled automatically over from 14 calendar days starting from the previous period and reporting deadline. maintenance period reporting the first maintenance period will cover 14-day calendar from thursday, 30 january 2025 to wednesday, 12 february 2025. the first reporting set related to the maintenance period corresponding to the first base period will be due to the nbc on 15 february 2025. the second maintenance period will cover 14-day calendar from thursday, 13 january 2025 to wednesday, 26 february 2025. the second reporting set related to the maintenance period corresponding to the first base period will be due to the nbc on 1 march 2025. for the next reports and maintenance periods, all dates will be rolled automatically over from 14 days starting from the previous period and reporting deadline. public holiday should the regular reporting deadlines correspond to a weekend or public holiday, institution shall send their reports to the nbc at the latest the next working day following such public holiday. 27

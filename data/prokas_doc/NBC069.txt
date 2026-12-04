@@ -1,0 +1,200 @@
+
+
+===== Page 1 =====
+
+
+to sx mn st ah ad) yy sas national bank of cambodia number.2.f 0.4.4 u444 prokoy prakas on operational risk for capital adequacy ratios in deposit-taking banks and financial institutions sete osp haus the governor of the national bank of cambodia with reference to the constitution of the; with reference to the royal decree ns/rkt/0723/1675 of july 29, 2023 on the appointment of her excellency chea serey as governor general of the national bank of cambodia, equivalent to senior minister, with reference to the royal kram ns/rkm/0196/27 of january 26, 1996 promulgating the law on organization and conduct of the national bank of cambodia; with reference to the royal kram ns/rkm/1206/036 of december 29, 2006 promulgating the law on the amendment of article 14 and 57 of the law on organization and conduct of the national bank of cambodia; with reference to the royal kram ns/rkm/1199/13 of november 18, 1999 promulgating the law on banking and financial institutions; pursuant to the necessity of the national bank of cambodia decides chapter general provision
+
+article 1. purpose the purpose of this prakas is to provide a measure of operational risk of the implementation of capital adequacy framework.
+
+article 2. scope this prakas is applicable to deposit-taking banks and financial institutions, hereinafter collectively referred to as institutions or singularly as institution, under the national bank of cambodia (nbc)'s supervisory authority. the institution shall calculate risk-weighted assets (rwa) for operational risk on both solo and consolidated basis when relevant. the templates of report on risk-weighted assets (rwa) for operational risk is provided in appendix 1 of this prakas. 1 phone: 855 23 722563 p.o box 25, 88 street 102 corner street 19, sangkat wat phnom, khan daun penh, phnom penh, cambodia fax/phone: 855 23 426117
+
+
+
+===== Page 2 =====
+
+
+chapter il governance
+
+article 3. operational risk management operational risk refers to the risk of loss resulting from inadequate or failed internal processes, people, and systems or from external events; this includes legal risk but excludes strategic and reputational risk. the institution shall have in place an operational risk management framework fully integrated in their overall risk management policies and processes that is commensurate with the nature, complexity, and size of their business activities.
+
+article 4. board of directors' responsibilities board of directors shall establish, approve, and regularly review the operational risk management framework. the board of directors is responsible for ensuring that policies, processes and systems are effectively implemented to continuously identify, assess, monitor, control, and address operational risks under the direct responsibility of the senior management. board of directors shall identify and approve risk appetite that the institution is willing to assume for operational risk that specifies the nature, types, and levels of operational risk.
+
+article 5. senior management responsibilities senior management is responsible for implementing and maintaining throughout the institution policies, processes and systems for managing the operational risk consistently with the board of directors approved framework. senior management shall ensure that there is an approval process for all new products, services, activities, processes, and systems that fully assesses operational risk.
+
+article 6. information and communication technology-ict the institutions shall have in place a robust information and communication technology (ict) risk management mechanism and its implementation in alignment with their operational risk management framework. ict risk management mechanism includes security management, system development and change management, information processing, communications network and management of technology service providers.
+
+article 7. reporting line an appropriate reporting mechanism shall be in place throughout the institution at the board of directors, senior management and business lines levels enabling an overall proactive management of the operational risk.
+
+article 8. business continuity plan business continuity plan (bcp) refers to an action plan that sets out the necessary measurements and procedures to continue or restore the operation of an institution in the event when the system does not work and/or in an emergency including disasters, natural disasters or cyber-attacks. the institution shall have bcp in place to ensure an ability to operate on an ongoing basis whatever the circumstances are and limit losses in the event of severe business disruptions.
+
+
+
+===== Page 3 =====
+
+
+chapter iii the method of calculation risk-weighted assets (rwa) for operational risk
+
+article 9. risk-weighted assets (rwa) for operational risk the institution shall calculate the rwa for operational risk with the following formula: rwa for operational risk operational risk capital requirement x 12.50
+
+article 10. the calculation of operational risk capital requirement the institution shall calculate operational risk capital requirement (orc) by multiplying business indicator component (bic) and internal loss multiplier (ilm). orc bic x ilm bic business indicator (bl) x marginal coefficients as stated in article 11 and 12 of this prakas and formula: where: ilm internal loss multiplier as stated in article 13 of this prakas.
+
+article 11. bic calculation the institution shall calculate bic by multiplying the b/ and marginal coefficients. the institution shall calculate bic on a tiered basis based on the increment with the size of bi and marginal coefficients as shown in the table below: bucket bi range (in khr million) marginal coefficients 1 300,000 18% the nbc may revise bi range and marginal coefficients in the above table when deemed necessary and according to the development of banking system and economic situation.
+
+article 12. bi calculation bi comprise the sum of: interest, leases, and dividend component (ildc); services component (sc); and financial component (fc). bl ildc sc fc formula:
+
+
+
+===== Page 4 =====
+
+
+where: ildc min (abs(interest income interest expense), 2.25%x interest earning assets ) dividend income means minimum between the average of absolute value of (interest income interest expense) and 2.25% x the average of interest earning assets the average of dividend income sc max (other operating income, other operating expense) max (fee income, fee expense) means maximum between the average of other operating income and the average of other operating expense maximum between the average of fee income and the average of fee expense fc abs (net p l trading book) abs (net p l banking book) means (the average of absolute value of net p l trading book) (the average of absolute value of net p l banking book) and (i) each component of bi is explained in detail in appendix 2 of this prakas and (ii) ildc, sc and fc are calculated following the formula above, where a bar above a term indicates that it is calculated as average over three consecutive years, based on audited year-end financial statements, if any. the example of bi calculation is provided in appendix 3 of this prakas.
+
+article 13. ilm calculation for current situation, the nbc set ilm equals to 1. ilm level may be applied differently based on institution's level of operational risk and may be set greater than 1 for the institution with high operational risk. the institution shall compile data on the history and loss component for future ilm calculation purposes and shall present it to the nbc when deemed necessary. chapter iv other provisions
+
+article 14. bl calculation with less than three year available data for institutions which do not have full three-year data, ildc, sc and fc shall be annualized as a proxy for bi for any year that does not have full year data following the same formula as stated in article 12 of this prakas. an example of bi annualization in case the institution does not have full three-year data is provided in appendix 3 of this prakas.
+
+article 15. acquisition or divestiture when an institution acquires or divests business (partial or the whole), the institution shall consult with the nbc in advance on operational risk capital requirement.
+
+article 16. reporting requirements the institution shall submit monthly report on risk-weighted assets (rwa) for operational risk in deposit-taking banks and financial institutions on solo basis no later than the 10 day of the next month and shall submit quarterly report on a consolidated basis, if any, no later than the 15 day of the first month of the next reporting period to the nbc.
+
+
+
+===== Page 5 =====
+
+
+chapter v sanctions and fines
+
+article 17. disciplinary sanctions any institution failing to comply with this prakas shall be penalized according to article 52 of law on banking and financial institutions.
+
+article 18. transactional fines in addition to the above disciplinary sanctions, the nbc may impose transactional fines as follows: 1. any institution failing to comply with reporting requirements as stated in article 16 of this prakas shall be liable to transactional fine of khr 1,000,000 (one million riels) per day; and 2. any institution failing to comply with this prakas except item 1 of this article shall be subject to transactional fine of khr 3,000,000 (three million riels) per day counting from the deadline the nbc requires the institution to take corrective action. chapter vi final provisions
+
+article 19. implementation the general secretary, the general director of banking supervision, the general director of policy and international cooperation, the general director of central banking operations, the general cashier, the general inspector, directors of all relevant departments in the national bank of cambodia and all deposit-taking banks and financial institutions under the national bank of cambodia's supervisory authority shall strictly implement this prakas.
+
+article 20. effect this prakas shall have effect from the signing date. phnom penh, august 16, 2024 the governor signed and sealed: chea serey to: as stated in article 19 for implementation files-archives cc: all members of the board of directors council of ministers for information administrative department of cm for publication in the national gazette
+
+
+
+===== Page 6 =====
+
+
+luodu! puspiaig biull sjesse bulusee sele u yuu utua sium au ny lh 3) (asuedxe seja u swodu! sese u ) sq (yusiiwm we yu) syulbs ua esusedxe sdja u uus mwy s so1o uj yur uuu (od) ueuodwed puepiajq pue sesee' ' seje u vinuuwog ubnsgu yulrubleslany -g s 9!y uot u f(s wu ue luo lal x gsn aley ebueyoxy cult x warueah 6 ybuulausles awwen s, uonnyysu suysgl:utus ye sy sdiurncw udisjaa yodey uuilumuois lsb q wodey uum loi lan bn suonniasu efoubui4 pue syubg gupjye -sodeq ul siy euohbied jo) (yaay) slessy peiyblem -ysiy uo lodey ajeyendo/ajyuow) piawevbsiichncanmanscessl mamuladlionsas accom see tones amesraltoeh cogs craccnescrcac becescescrattas xipueddy
+
+
+
+===== Page 7 =====
+
+
+'jaquinu eajebeu ou pue (9) o198z jo joquunu aue jeuye 'pal aq 0 psau unos pue mol:s on ogg x (2) (8) siy euohbiedd 40) yah '8 on'ag x (ru) () seasibcresssloraes cress messiowcmasscrttsss rorates le meescwltoss (9) x ( ) (z) (oho) juewe.nbey jeyded ys;euohbiedo / (g) x (d) (qs) seasthereacshovacscseescaeesl oe csds ce oo sescesces i (wi) se1drinw sso7 feueyu 9 swelo jeco jeulgsew x (7) (g) (o1g) weuodwucd jo eo pu sseusng s suo ibuubai x (d) (9) busguubuns iar 9 ( ) (2) (tl) (y) (1a) s0ye01puy sseursng y (w) (q) (6) (p) busgusuiu -p yoog burjueq 78d jon twigs wu aos $h9ue/t ug yood bulpe. 78d jen ati aww nos s oy ure buvig (04) jeucdwueg jeoubul hbrpbusryvans -w asuedxe 904 unidhumuua bwodui 864 uovidluuuua es asuedxe bulyeiado jeulo cufbiwenummuua ewooul bulesedo 4810 cofhrwinudluuvua (9s) weuodwon exes zz yribwn.an q
+
+
+
+===== Page 8 =====
+
+
+appendix 2 component of bl table 1: ildc items description examples interest income (statement of profit or loss item) interest income from all financial assets and other interest income (includes interest income from financial and operating leases and profits from leased assets). interest income from loans and advances, investment and trading securities, financial leases and operating leases interest income from hedge accounting derivatives other interest income profits from leased assets interest expense (statement of profit or loss item) interest expenses from all financial liabilities and other interest expenses (includes interest expense from financial and operating leases, depreciation and impairment of, and losses from, operating leased assets). interest expenses from deposits, debt securities issued, financial leases, and operating leases interest expenses from hedge accounting derivatives other interest expenses losses from leased assets depreciation and impairment of operating leased assets interest earning assets (statement of financial position item or report on interest sensitivity gap) each financial year. total gross outstanding loans, advances, interest bearing securities (including government bonds), and lease assets measured at the end of dividend income (statement of profit or loss item) a dividend income from investments in stocks and funds not consolidated in the institution's financial statements, including dividend income from non- consolidated subsidiaries and associates, and joint ventures.
+
+
+
+===== Page 9 =====
+
+
+table 2: sc items description examples fee income (statement of profit or loss item) income received from providing advice, services including income received by the institution as an outsourcer of financial services and bancassurance business. fee expense (statement of profit or loss item) expenses paid for receiving advice and services including outsourcing fees but not outsourcing fees paid for the supply of non-financial services such as logistical, t and human resources. other operating income (statement of profit or loss item) income from ordinary banking operations but not included in table 1: ildc and items of table 2: sc above but of similar nature (income from operating leases shall be excluded because it is already included in table 1: ildc). other operating expenses (statement of profit or loss item) fee and commission income from: securities (issuance, execution of orders on behalf of customers); clearing and settlement, asset management, custody, trust transactions, payment services, securitizations, loan commitments and guarantees given and foreign transactions fee and commission expenses from clearing and settlement, custody, servicing of securitizations, loan commitments and guarantees received, and foreign transactions rental income from investment properties gains from non-current assets and disposal groups classified as held for sale not qualifying as discontinued operations (cifrs 5.37) expenses and losses from ordinary banking operations but not included in table 1: ildc and items of table 2: sc above but of similar nature and from operational loss events (expenses from operating leases shall be excluded because it is already included in table 1: ildc). losses from non-current assets and disposal groups classified as held for sale not qualifying as discontinued operations (cifrs 5.37) losses incurred as a consequence of operational loss events (e.g. penalties, settlements, replacement cost of damaged assets), which have not been provisioned/reserved for in previous years expenses related to establishing provisions/reserves for operational loss events
+
+
+
+===== Page 10 =====
+
+
+table 3: fc items examples net profit/loss on the trading book net profit/loss on trading assets and trading liabilities (statement of profit or loss item) (derivatives, debt securities, equity securities, loans and advances, short positions, other assets and liabilities) net profit/loss from hedge accounting net profit/loss from exchange differences net profit/loss on the banking book net profit/loss on financial assets and liabilities (statement of profit or loss item) measured at fair value through profit and loss realized gains/losses on financial assets and liabilities not measured at fair value through profit and loss (loans and advances, investment and trading securities, and financial liabilities measured at amortized cost) net profit/loss from hedge accounting l- net profit/loss from exchange differences the institution shall not include the following items in the bi calculation: (a) (b) (c) (d) (e) (f) (g) (h) (i) administrative expenses, including staff expenses, outsourcing fees paid for the supply of non-financial services (e.g. logistical, human resources, information technology it), and other administrative expenses (e.g. it, utilities, telephone, travel, office supplies, postage). recovery of administrative expenses including recovery of payments on behalf of customers (e.g. taxes debited to customers); expenses of premises and fixed assets (except when these expenses result from operational loss events); depreciation/amortization of tangible and intangible assets (except depreciation related to operating lease assets, which shall be included in financial and operating lease expenses); provisions/reversal of provisions (e.g. on pensions, commitments and guarantees given) except for provisions related to operational loss events: expenses due to share capital repayable on demand; impairment/reversal of impairment (e.g. on financial assets, non-financial assets, investments in subsidiaries, joint ventures and associates); changes in goodwill recognized in profit or loss; and corporate income tax (tax based on profits including current and deferred tax). 10
+
+
+
+===== Page 11 =====
+
+
+appendix 3 the calculation of rwa for operational risk a- the calculation of rwa for operational risk in case institution has three years available data to calculate rwa for operational risk, the institution shall follow the steps below: step 1: calculate bl step 2: calculate bic step 3: calculate orc and step 4: calculate rwa. example: institution has data extract from statement of profit or loss as shown below:. interest income. interest expense 3. net interest income 4 non-interest income (after deduction of non-interest expense) l 4.1 dividend income 4. 2 profit/loss from financial operation 4.2.1 monthly valuation and disposal securities 4.2.1.1 gains 4.2.1.2 expense incurred 4.2.3 transactions in derivative instruments 4.2.4 others 4.3 commissions and fees 4.3.1 income earned 4.3.2 expense incurred 4.4 non-operating banking income in million riels 300,000 180,000 120,000 2023 500,000 160,000 340,000 700,000 220,000 480,000 4.2.2 net gain/loss from trading on foreign exchange 800 4.4.1 of which rents received 10,000 5. gross operating income/loss 6. operating expenses 6.1 salaries and wages 6.2 other staff and directors costs and benefits 6.3 rent and lease paid 11 162,295 188,863 213,466 475 483 1,666 820 1,380 1,800 100 480 270 200 230 370 100 50 100 800 1,000 200 350 450 20 50 80 131,000 137,000 140,000 136,000 143,000 149,000 5,000 6,000 9,000 30,000; 50,000 20,000 282,295) 528,863 693,466 168,008 204,641 258,123 40,000 60,000 100,000 500 4,000 2,000 43,267 48,279 49,475
+
+
+
+===== Page 12 =====
+
+
+6.3.1 depreciation charge for right of use assets 42,319 6.3.2 expense relating to short-term leases 6.3.3 expense relating to leases of low value assets 6.3.4 expense relating to variable lease payments 6.3.5 other rental expenses i 6.4 taxation, license fee, penalties and fines expense 6.4.1 taxation 6.4.2 license fee, penalties and fines expenses 6.5 premises expenses including depreciation 6.6 equipment expenses 6.7 amortization expenses of intangible assets 6.8 other operating expense 6.8.1 from banking operation 6.8.2 from non-banking operation 7 net operating income/expenses 8 loss/profit from provision expenses and recoveries 8.1 expected credit loss principal 8.2 expected credit loss accrued interest 8.3 expected credit loss off-balance sheet s 8.4 recoveries 9 expected credit loss for security and loss from write-down of participating interests 10 capital gain/loss on assets disposals 11 income/loss before extraordinary items 12 extraordinary items 12.1 extraordinary gains 12.2 extraordinary losses 12.3 net gain/loss from foreign exchange translations 13 net profit/loss before tax 45,983 48,023 1) 15 20 39 50 80 69 107 118 829 2,124 1,234 4,541 7,272 7,198 150 1,000 2,500 4,391 6,272 4,698 250 390 450 350 500 650 100 200 350 79,000! 87,000; 98,000 60,000; 76,000; 83,000 19,000! 11,000 414,287 324,222 435,343 (5,635) (3,144) (4,138) (5,566) (3,240) (5,144) (11) (114) 82 275 45 25 731 67 (41) 153 (30) 40. 10; 108,689 14 profit tax 21,738 15 net profit /loss of the period 16 accumulated profit/loss at the beginning of the year before appropriation 86,951 17 transfer to reserves 18 dividends 12 290 19 transfer to head office in (show country) 20 accumulated profit/loss for this years 12
+
+
+
+===== Page 13 =====
+
+
+the institution shall calculate rwa for operational risk for the january 2024 report as follow: step 1: calculate bi 1- ildc interest income bi ildc sc fc in million riels interest expense ) abs (interest income interest expense) 77,562 293,845 oe items 2021 2022 2023 average 300,000 500,000 700,000 222,438 206,155 268,241 431,759 32,373,000 interest earning assets 25,860,000 28,894,000 dividend income 475 483 1,666 ( interest expense in item 2 interest expense and item 6.3 rent and lease paid but exclude item 6.3.5 other rental expenses (extracted from statement of profit or loss) ildc min (abs(nterest income interest expense), 2.25%x interest earning assets ) dividend income min khr 267,722 million, (2.25% x khr 29,042,333 million) khr 875 million min (khr 267,722 million, khr 653,452 million) khr 875 million khr 267,722 million khr 875 million khr 268,597 million 2- $c items other operating income other operating expense fee income 136,000 fee expense 5,000 143,000 6,000 in million riels average 50,000 142,667 6,667 ) other operating income in item 4.4 non-operating banking income (extracted from statement of profit or loss) ) other operating expense in item 6.8 other operating expense and item 6.4.2 license fee, penalties and fines expenses (extracted from statement of profit or loss) sc max (other operating income, other operating expense) max (fee income, fee expense) max (khr 50,000 million, khr 78,120 million) max (khr 142,667 million, khr 6,667 million) khr 78,120 million khr 142,667 million khr 220,787 million 13
+
+
+
+===== Page 14 =====
+
+
+3- fc in million riels items 2021 2022 2023 average abs (net p l trading book) abs (net p l 820 1,380 1,800 1,333 banking book) ) (4) net p l trading book and net p l banking book in item 4.2 profit/loss from financial operation (extracted from statement of profit or loss) fc abs (net p l trading book) abs (net p l banking book) khr 1,333 million thus, bi ildc sc fc khr 268,597 million khr 220,787 million khr 1,333 million bl khr 490,717 million step 2: calculate bic bic bi x marginal coefficients since bi in step 1 equals to khr 490,717 million, the institution shall calculate bic based on a tiered basis by using bi range and marginal coefficients as shown in the table below: in million riels bi ranges and marginal coefficients bic bucket bi range bi marginal coefficients 1 300,000 190,717 18% 34,329 total) 490,717 step 3: calculate orc orc bic x ilm khr 74,829 million x 1 khr 74,829 million step 4: calculate rwa rwa orc x 12.50 khr 74,829 million x 12.50 khr 935,363 million after calculating from step 1 to step 4, the institution has the data to complete the monthly report on risk-weighted assets (rwa) for operational risk in deposit-taking banks and financial institutions as below: 14
+
+
+
+===== Page 15 =====
+
+
+sl esuedxe ee4 l99'9 000'6 000'9 000's unialummwud qwodu! 8a, 2992 000'6r1 000'erl 000'9; unsung asuedxe bunessedo saylo ozl'8z 8698 armas) l6e v9 cofbweaydlmuug ewooul buyesedo j9u10 000'0s 00002 000'0s 000'0 u 2 cofbuwinudluvus; (os) weuodwog exes z l8z 0ce unvibinglary a qwodu! puspiaig sle 999 ey gly yuuywua sjesse buluied saj9 u uur uua suru bung lis ss) (asuadxe sej9 u suiodu! soz9 u ) say 22l'l9% 6sz'ley sve'e e aco ' (yum wud yu uo) syuiggutaiy jse19 u lye'e9g2 gsb'902 ber'ee7 yutlrmmuuys wou! jsoj9 u 000002 000'00s 000'00. yulsumlua (c11) weuodwod puepiaiq pue sesee7 ' soje ui vino ube yudlubunglany '6 e e'sr0'62 000'eze'ze 000'768'8z 000'098'sz xie z6s'892 z ebeleay 202 ze02 l202 swwo s old uoniilw ul suohn su jeloueuuiy pue syueg bulye isodaq ul yshy euuoiweiado 10) (waay) s essy pazyybieqa-ysiyy uo oday ajyjuow coacueseesiousdsesebea lise centmncascscsctiasegl ascessces bea ee chl crass csece cotasl ow cues srr stuur ombesaa lone cow sorseslecesstesematiss
+
+
+
+===== Page 16 =====
+
+
+ol 'jeaquunu eanebeu ou pue (q) 0j8z jo jaquunu aue jee 'paijij 8g 0 peeu ulun od pue mos ajbaz: on os x (z) (8) 481 bucheb1ed 10 yah 8 org x (as) (1) seesedsreecsiovasscoeecscaesslow crass cs ttsss somates lo mesral text (9) x ( ) (2) (oho) weweunbey peyded ysiy jeuotz1edo z (g) x (d) ((u) seeseb sree th cracscscecscoessbow asics coo ches cesens 19 (wi) sendniny sso7 jeuse uy 9 nb bpnutswuvbar s ugioiyeoo jeu bsey x (y) (g) (olg) jueuodwod jo yeo!pu sseulsng s e9e'se6 6c8'pz 628'rz ssuupiauubal x (p) (9) busgusuburyiasy -p. ( ) (2) (1) cy) (1a) s0 e01puy sseursng p l l'06y (w) (q) (6) (p) busgusuiu sp; yooq buryueq 18d jon 000'! ose'l o 0'l 0z9 6 ot tus ls lww uinniis 9b lb/uiuuid yoog huipe.l 78d 18n eee or ose 002 eee 7 on awd nos soy ure uuig; (9.4) weuodwod jeoubul- e see l by brupbuwnsars -w
+
+
+
+===== Page 17 =====
+
+
+b- calculation of rwa for operational risk in case institution has less than three years available data to calculate rwa for operational risk, the institution shall follow the steps below: step 1: calculate bi step 2: calculate bic step 3: calculate orc and step 4: calculate rwa. example: institution has commenced operations since august 2022 with data extract from statement of profit or loss as shown below: items aug-dec 2022 1 interest income 450 2 interest expense 3 net interest income 4 non-4nterest income (after deduction of non-interest expense) 4.1 dividend income 4.2 profit/loss from financial operation 4.2.1 monthly valuation and disposal securities 4.2.1.1 gains 4.2.1.2 expense incurred 4.2.2 net gain/loss from trading on foreign exchange 144 306 eee ayy rt 77 27: 10 27 (10) 4.2.3 transactions in derivative instruments 4.2.4 others 4.3 commissions and fees 4.3.1 income earned 10 29 4.3.2 expense incurred 4.4 non-operating banking income 4.4.1 of which rents received 5 gross operating income/loss 6 operating expenses 19 90 40 in million riels 2023 2,000 500 1,500 272 10 30 40 6.1 salaries and wages 6.2 other staff and directors costs and benefits 6.3 rent and lease paid 6.3.1 depreciation charge for right of use assets 6.3.2 expense relating to short-term leases 17 105 354 60 245 30 85
+
+
+
+===== Page 18 =====
+
+
+6.3.3 expense relating to leases of low value assets 6.3.4 expense relating to variable lease payments 6.3.5 other rental expenses 15 42 6.4 taxation, license fee, penalties and fines expense 61 92 6.4.1 taxation 5 15 6.4.2 license fee, penalties and fines expenses 56 77 6.5 premises expenses including depreciation 6.6 equipment expenses 1 4 6.7 amortization expenses of intangible assets 2 7 6.8 other operating expense 90 195 6.8.1 from banking operation 30 105 6.8.2 from non-banking operation 60 90 7 net operating income/expenses 74 990 8 loss/profit from provision expenses and recoveries a eee) 8.1 expected credit loss principal 8.2 expected credit loss accrued interest 8.3 expected credit loss off-balance sheet 8.4 recoveries 9 expected credit loss for security and loss from write-down of participating interests 10 capital gain/loss on assets disposals 11 income/loss before extraordinary items 12 extraordinary items 12.1 extraordinary gains 12.2 extraordinary losses lt i ' 1 oo (3) 12.3 net gain/loss from foreign exchange translations (5) 13 net profit/loss before tax pss 14 profit tax 15 net profit /loss of the period 16 accumulated profit/loss at the beginning of the year before appropriation 17 transfer to reserves 18 dividends wl fo 19 transfer to head office in (show country) 20 accumulated profit/loss for this years 32 785 18
+
+
+
+===== Page 19 =====
+
+
+the institution shall calculate rwa for operational risk for the january 2024 report as follow: step 1: calculate bi bi ildc sc fc (5) interest expense in item 2 interest expense and item 6.3 rent and lease paid but exclude item 6.3.5 other rental expenses (extracted from statement of profit or loss) 1- ildc in million riles items average interest income interest expense ) abs (interest income interest expense) interest earning assets 810 dividend income to derive 1 year data of 2022 that has only 5 months data (august to december 2022). the institution shall calculate the average of the 5-month data and then multiply by 12 (annualize) to obtain full year figure. 450 (6) x 12 khr 1,080 million 234 (7) xx 12 khr 562 million ildc min (abs(interest income interest expense), 2.25%x interest earning assets ) dividend income min khr 853 million, (2.25% x khr 2,238 million) khr 5 million min (khr 853 million, khr 50 million) khr 5 million other operating income ) khr 55 million 2- sc: in million riels aug-dec 2022 other operating expense fee income ) other operating income in item 4.4 non-operating banking income (extracted from statement of profit or loss) fee expense ) other operating expense in item 6.8 other operating expense and item 6.4.2 license fee, penalties and fines expenses (extracted from statement of profit or loss) 19
+
+
+
+===== Page 20 =====
+
+
+sc max (other operating income, other operating expense) max (fee income, fee expense) max (khr 260 million, khr 194 million) max (khr 135 million, khr 103 million) khr 260 million khr 135 million khr 395 million 3- fc in million riels aug-dec items 2022 abs (net p l trading book) abs (net p l banking book) average 2022 (annualized) (10) net p l trading book and net p l banking book in item 4.2 profit/loss from financial operation (extracted from statement of profit or loss) fc abs (net p l trading book) abs (net p l banking book) khr 69 million thus, bi ildc sc fc khr 55 million khr 395 million khr 69 million bi khr 519 million step 2: calculate bic bic bi x marginal coefficients since bi in step 1 equals to khr 519 million, the institution shall calculate bic based on a tiered basis by using bi range and marginal coefficients as shown in the table below: in million riels bi ranges and marginal coefficients bic bucket bi range bi marginal coefficients 1 150,000 519 12% 62 2 150,000 300,000 18% total 519 62 step 3: calculate orc orc bicxilm khr 62 million x 1 khr 62 million 20
+
+
+
+===== Page 21 =====
+
+
+step 4: calculate rwa rwa orc x 12.50 khr 62 million x 12.50 khr 779 million after calculating from step 1 to step 4, the institution has the data to complete the monthly report on risk-weighted assets (rwa) for operational risk in deposit-taking banks and financial institutions as below: 21
+
+
+
+===== Page 22 =====
+
+
+ce t asuedxe 3a-4 o9 or uosidlumuua woou! 884 002 ol. uosislumuug esuedxe buiyeiado s9u10 z8h 902 p cofbrwianummwua 4 awooul buiyessdo sayio soe 91g cufbwanudluvue (os) wweuodwon exes 'z un wnslany gg swoou! pueapiag yuu elt sjesse bulusee js9ij9 u yue slouasue bung lls) (asuedxe jsej9 u wou! jse19 u ) say 0l gel v6 1 s6e (uurwwm wwe uur) syuleguayy asuadxe jsas9 u uutlrumwus swoou! 1s8s9 uu yustrwe (o71) weucdwoed puepiiq pub sesee' ' se/6e u! uuuulwog uhre yullrbursians 6 ebeieay 202 ze02 1202 su6 sjeld von ul suoaniasu efoubuia pub syueg supfe -ysodeq ul s y feuohbedo jo (ya) slessy peiybjen-4s y uo lodey ajuiuow croecoescrsiersdees eho ltheecnscestentascncs chased nacassces er case chlorate cotecs catahl ce cua ee corr ecerrrs lg res cmacrorsl cos oes eeseces cerise
+
+
+
+===== Page 23 =====
+
+
+6zz 29 s9 eo 'joquunu aayebeau ou pue (q) jez jo jaquunu aue jauuye 'pally aq 0 peau ulun od pub mo' 'ion os'2l x (2) (8) 481 jeuohbiedo jo yah 8 on'wg x (fu) (5) seesebcreacshovasecceecscaessl nacmacs cetecs cs seamates he seesceltoss n (9) x ( ) (2) (oho) wweweunbey jeude ysny buoeiedd z (q) x () (qu) seeskberee ctl orapecocesssecsh ow csis ecco cbes cee tes by (w111) jeudninw sso7 jeuze u 9 no gyunuistwuulai s ue01 je09 jeulbrew x ( ) (g) (o1g) jueuodwod jo eo pu sseulsng g suupiauu ba x (p) (9) rusgusubury lang 9 ( ) (z) (1) (y) (iq) s0ye0;pu) sseujsng y (w) (q) (6) (p) burgusudy -p yoog buyueq 78d jon twain 8 3 yie/t ug yoo bulpe.l 73d 18n bawiao ns ueguwg (9.4) weuodwog jboubu. hs gbrupbursanw
