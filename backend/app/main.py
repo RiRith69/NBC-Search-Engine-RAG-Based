@@ -1,0 +1,27 @@
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from .api.routes import router
+from .core.config import Settings
+from .services.retrieval import RetrievalService
+
+
+def create_app(settings: Settings | None = None) -> FastAPI:
+    config = settings or Settings()
+    api = FastAPI(
+        title="NBC Search Engine",
+        version="1.0.0",
+        description="Retrieval only. Check /api/v1/health for the active collection.",
+    )
+    api.state.retrieval = RetrievalService(config)
+    api.add_middleware(
+        CORSMiddleware,
+        allow_origins=config.origins,
+        allow_methods=["GET", "POST"],
+        allow_headers=["Content-Type"],
+    )
+    api.include_router(router)
+    return api
+
+
+app = create_app()
