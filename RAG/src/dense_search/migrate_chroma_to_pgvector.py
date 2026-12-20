@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 from pgvector.psycopg import register_vector
 from psycopg.types.json import Jsonb
 
-from keyword_search.preprocess import preprocess
+from RAG.src.keyword_search.preprocess import preprocess
 
 load_dotenv()
 
