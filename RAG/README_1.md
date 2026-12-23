@@ -70,7 +70,7 @@ The diagrams describe notebook code, not a continuously running system. Users ru
 ## RAG Workflow
 
 1. **Load documents:** The repository contains PDF regulations under `data/LASTEST PRAKAS`. The extraction notebook instead expects PDFs under a Google Drive folder.
-2. **Extract pages:** PyMuPDF reads embedded text. Pages with fewer than 30 characters are treated as OCR candidates; Tesseract is configured for English (`eng`) at 300 DPI.
+2. **Extract pages:** PyMuPDF reads embedded text. Pages with fewer than 30 characters are treated as OCR candidates; Tesseract is configured for English and Khmer (`eng+khm`) at 300 DPI. Install both language data packages before running OCR.
 3. **Clean and tokenize:** Notebook cells normalize text, remove selected headers and OCR artifacts, and tokenize pages. Separate cells and notebooks handle different stages and examples.
 4. **Assign IDs:** [`clean-file.ipynb`](./src/ingestion/clean-file.ipynb) assigns sequential `NBC001`-style IDs in natural filename order. Other notebooks expect renamed tokenized data.
 5. **Chunk for dense search:** [`dense_vector_search.ipynb`](./src/dense_search/dense_vector_search.ipynb) uses article-aware splitting when article markers are detected. Non-article documents up to 1,200 characters remain whole; longer ones are split by sentence, and oversized sentences use fixed character chunks. Defaults include 800 characters and 150 characters of overlap for applicable splits. Chunk metadata includes document ID, Prakas number, source filename, page number, and article-detection status.
@@ -155,7 +155,7 @@ No HTTP API, route handlers, request/response models, or authentication middlewa
 
 There is a path mismatch to resolve before running extraction: the notebook lists PDF names from `/content/drive/MyDrive/NBC_PDFs` but later opens each file as `/content/<filename>`. The repository's local PDF folder is not wired into that path. The current cleanup/tokenization workflow is notebook-based rather than a single repeatable ingestion command.
 
-The cleaning regex retains primarily ASCII English characters and lowercases text. Although dense-search examples include a Khmer query and some chunking patterns recognize Khmer article markers, the configured extraction OCR language is English and the cleaner removes non-ASCII Khmer text. Khmer document/query support is therefore not established by the current pipeline.
+The extraction notebook now requests English and Khmer OCR and the cleaning regex retains Unicode word characters. Existing extracted text, chunks, and embeddings are unchanged until the affected PDFs are reprocessed. The hybrid BM25 preprocessor remains English-token oriented, so Khmer keyword retrieval still needs language-aware tokenization.
 
 ## Retrieval and Generation Process
 
@@ -183,8 +183,8 @@ No LLM provider/client, prompt template, context assembly for an LLM, response-g
 
 | Component | Status | Evidence / qualification |
 |---|---|---|
-| PDF extraction and OCR | Partially implemented | Notebook code exists; OCR is English-only, paths need manual setup, and local inputs do not match the extraction path. |
-| Cleanup and tokenization | Partially implemented | Notebook stages exist, but processing is split across cells and specific files/paths. Khmer characters are removed by cleanup. |
+| PDF extraction and OCR | Partially implemented | Notebook code supports `eng+khm`; paths need manual setup, local inputs do not match the extraction path, and existing outputs need rebuilding. |
+| Cleanup and tokenization | Partially implemented | Notebook stages exist, but processing is split across cells and specific files/paths. Cleanup preserves Unicode text; hybrid BM25 tokenization remains English-oriented. |
 | Document ID assignment | Implemented as a notebook operation | IDs are assigned in filename order, but the operation rewrites JSON files when `DRY_RUN` is false. |
 | Chunking | Implemented in notebook experiments | Multiple chunking iterations exist; character lengths and article detection are heuristic. |
 | Dense embeddings and Chroma retrieval | Implemented in the notebook prototype | Persistent store, query encoding, metadata filtering, and result printing are coded. Expected record counts in verification cells are hard-coded and may not match the current corpus. |
@@ -202,7 +202,7 @@ No LLM provider/client, prompt template, context assembly for an LLM, response-g
 - The extraction notebook's Drive listing path and PDF-open path differ.
 - Current corpus counts (78 PDFs versus 77 files in several derived stages) do not match a notebook's saved 78-file output. Dense-search verification also asserts a fixed expected count of 2,386 chunks and 1,024 dimensions; these are notebook expectations, not independently verified guarantees for the current data.
 - Dense chunking uses character-based boundaries. Token counts are checked in a notebook, but the pipeline does not automatically re-chunk based on the tokenizer's limit.
-- The PDF cleaner strips non-ASCII characters, and OCR is set to English; Khmer coverage is not supported by that path.
+- Existing extracted/chunked data retains its previous OCR and cleaning results until it is rebuilt. Khmer lexical BM25 matching is not implemented.
 - BM25 evaluation relevance labels are incomplete or explicitly marked draft. Boolean evaluation also has draft labels and empty relevance sets.
 - Boolean phrase positions are created after stop-word removal, so a phrase query may treat words separated by a removed stop word as adjacent.
 - The Chroma rebuild cell deletes its existing local and Drive Chroma directories before recreating them. The ID-assignment cell has `DRY_RUN = False` and rewrites JSON files. Review these cells and back up data before any manual execution.
@@ -223,7 +223,7 @@ No LLM provider/client, prompt template, context assembly for an LLM, response-g
 ## Troubleshooting
 
 - **Google Drive path not found:** Mount Drive in Colab and check the paths hard-coded in that notebook. The extraction notebook uses two different locations for listing and opening PDFs.
-- **Tesseract or OCR errors:** Install Tesseract and the required language data in the runtime. Current extraction code requests `eng`.
+- **Tesseract or OCR errors:** Install Tesseract plus English and Khmer language data in the runtime. Current extraction code requests `eng+khm`.
 - **Missing Python module:** There is no complete dependency manifest. Check the notebook's imports and setup cells; package versions are not pinned.
 - **Model download or memory issues:** Sentence Transformers downloads `BAAI/bge-m3` and encodes the corpus in batches. Confirm the runtime has network access, disk space, and sufficient memory.
 - **Unexpected document/chunk count:** Compare the input JSONs, document IDs, chunk file, embeddings, and Chroma collection. Several notebook checks assume fixed corpus sizes.

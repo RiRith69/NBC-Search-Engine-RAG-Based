@@ -14,14 +14,14 @@ from dotenv import load_dotenv
 from pgvector.psycopg import register_vector
 from psycopg.types.json import Jsonb
 
-from RAG.src.keyword_search.preprocess import preprocess
+from keyword_search.preprocess import preprocess
 
 load_dotenv()
 
 # ==========================================
 # CONFIGURATION
 # ==========================================
-CHROMA_PATH = r"C:\Users\User\Documents\CADT\Year4Term1\Information Retrieval\Project\NBC-Search-Engine\data\vector_store\chroma_db"
+CHROMA_PATH = r"C:\\Users\\User\\Documents\\CADT\\Year4Term1\\Information Retrieval\\Project\\NBC-Search-Engine\\RAG\\data\\vector_store\\chroma_db"
 COLLECTION_NAME = "nbc_regulations"
 BATCH_SIZE = 200
 

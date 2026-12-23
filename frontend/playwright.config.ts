@@ -1,6 +1,7 @@
 import { defineConfig } from "@playwright/test";
 
-const baseURL = "http://127.0.0.1:3000";
+const baseURL = process.env.PLAYWRIGHT_BASE_URL || "http://127.0.0.1:3000";
+const port = new URL(baseURL).port || "3000";
 export default defineConfig({
   testDir: "./tests",
   timeout: 40000,
@@ -13,9 +14,9 @@ export default defineConfig({
     launchOptions: { executablePath: process.env.CHROMIUM_PATH || undefined },
   },
   webServer: {
-    command: "npm run start",
+    command: `npm run start -- --port ${port}`,
     url: baseURL,
     timeout: 90000,
-    reuseExistingServer: false,
+    reuseExistingServer: process.env.PLAYWRIGHT_REUSE_SERVER === "1",
   },
 });

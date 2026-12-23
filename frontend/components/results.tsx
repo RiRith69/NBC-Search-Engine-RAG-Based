@@ -14,12 +14,15 @@ import {
 import { modeNames, type Passage, type Turn } from "@/lib/api";
 import { Button } from "./ui/button";
 
+const NBC_PRAKAS_CATALOG =
+  "https://www.nbc.gov.kh/en/legislation/prakas-new";
+
 function SourceCard({ item, expanded }: { item: Passage; expanded: boolean }) {
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState("");
   const name =
     item.document_title ||
-    (item.document_id ?? item.source_filename ?? item.chunk_id);
+    (item.source_filename ?? item.document_id ?? item.chunk_id);
   const text = item.chunk_text;
   const chars = Array.from(text);
   const long = chars.length > 540 || text.split("\n").length > 9;
@@ -99,11 +102,19 @@ function SourceCard({ item, expanded }: { item: Passage; expanded: boolean }) {
       {(item.source_filename || item.source_url) && (
         <footer>
           <FileText size={15} />
-          <span>{item.source_filename}</span>
-          {item.source_url && (
-            <a href={item.source_url} target="_blank" rel="noopener noreferrer">
-              Open source <ArrowUpRight size={14} />
+          {item.source_url ? (
+            <a
+              className="source-file-link"
+              href={item.source_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Open the original NBC PDF at the cited page"
+            >
+              {item.source_filename || "Open official PDF"}
+              <ArrowUpRight size={14} />
             </a>
+          ) : (
+            <span>{item.source_filename}</span>
           )}
         </footer>
       )}
@@ -164,12 +175,21 @@ export function Results({
             <span>·</span>
             {modeNames[response.mode]}
           </header>
+          <div className="catalog-link">
+            <a
+              href={NBC_PRAKAS_CATALOG}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Browse all NBC Prakas <ArrowUpRight size={14} />
+            </a>
+          </div>
           {!response.results.length && (
             <div className="feedback" role="status">
               <SearchX size={21} />
               <span>
-                No matching passages. Try a shorter phrase like “liquidity” or
-                “reserve”.
+                No matching passages. I search NBC regulations only; try a
+                topic such as “liquidity” or “reserve”.
               </span>
             </div>
           )}

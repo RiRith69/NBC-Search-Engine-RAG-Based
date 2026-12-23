@@ -72,7 +72,7 @@ sql/                    Docker initialization directory; currently no SQL file
 | Area | Status |
 |---|---|
 | PDF extraction | Implemented in a notebook using PyMuPDF and optional Tesseract OCR |
-| OCR | Implemented, but configured only for English |
+| OCR | Tesseract supports English and Khmer in the extraction notebook; existing outputs still need to be rebuilt to benefit |
 | Cleaning and tokenization | Implemented in notebook stages |
 | Document IDs | Sequential `NBC001`–`NBC078` renaming implemented as a notebook operation |
 | Chunking | Implemented; 77 files produced 2,386 dense chunks in saved output |
@@ -158,7 +158,8 @@ The Docker setup maps PostgreSQL to port `5433`. The Compose file mounts `sql/in
 - Notebook execution depends on manual Colab/Drive setup and runtime state.
 - PDF and derived-stage counts do not fully agree; reconcile the missing document before production use.
 - Source, chunk, OCR, and ID numbering need one authoritative pipeline.
-- Cleaning may remove non-ASCII characters. Khmer support is not established because OCR is English-only and cleanup is ASCII-oriented.
+- Re-extract scanned PDFs with the notebook's `eng+khm` OCR configuration, then rerun cleaning and downstream indexing before relying on corrected Khmer text. Existing chunks and embeddings are not updated automatically.
+- The hybrid BM25 preprocessor remains English-token oriented; Khmer text can be retained for display and multilingual dense embeddings but needs language-appropriate keyword tokenization for effective lexical search.
 - Chunking is character-based and partly heuristic.
 - Rebuild and ID-renaming cells can rewrite or delete data.
 - BM25, Boolean, and hybrid relevance labels are not consistently verified.

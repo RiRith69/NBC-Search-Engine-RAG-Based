@@ -10,6 +10,24 @@ from ..database.connection import Unavailable, read_only, vector_enabled
 from ..schemas import Health, Passage, Result, SearchRequest, SearchResponse
 from .bm25 import build_index, rank_bm25
 
+NON_SEARCH_INPUTS = {
+    "hello",
+    "hi",
+    "hey",
+    "hiya",
+    "good morning",
+    "good afternoon",
+    "good evening",
+    "how are you",
+    "thanks",
+    "thank you",
+}
+
+
+def _is_greeting_only(query: str) -> bool:
+    normalized = " ".join(query.casefold().split()).strip(" \t\r\n.,!?;:")
+    return normalized in NON_SEARCH_INPUTS
+
 
 class KeywordCollection:
     def __init__(self, path: Path):
@@ -45,6 +63,7 @@ class RetrievalService:
         self.settings = settings
         self.collection = None
         self.hybrid = None
+        self.hybrid_warmup = None
         try:
             if settings.search_mode == "sample":
                 self.collection = KeywordCollection(
@@ -54,13 +73,22 @@ class RetrievalService:
                 self.collection = KeywordCollection(BACKEND / settings.corpus_path)
             elif settings.search_mode == "hybrid" and settings.hybrid_entrypoint:
                 module, function = settings.hybrid_entrypoint.split(":")
-                entry = getattr(import_module(module), function)
+                adapter = import_module(module)
+                entry = getattr(adapter, function)
                 if callable(entry):
                     self.hybrid = entry
+                warmup = getattr(adapter, "warmup", None)
+                if callable(warmup):
+                    self.hybrid_warmup = warmup
         except Exception:
             # Keep /health available for configuration diagnostics. Never load a fallback.
             self.collection = None
             self.hybrid = None
+            self.hybrid_warmup = None
+
+    def warmup(self) -> None:
+        if self.hybrid_warmup is not None:
+            self.hybrid_warmup()
 
     def health(self) -> Health:
         mode = self.settings.search_mode
@@ -94,7 +122,9 @@ class RetrievalService:
             )
 
     def search(self, request: SearchRequest) -> SearchResponse:
-        if self.collection is not None:
+        if _is_greeting_only(request.query):
+            hits = []
+        elif self.collection is not None:
             hits = self.collection.search(request)
         elif self.settings.search_mode == "hybrid" and self.hybrid:
             with read_only(self.settings) as conn:

@@ -9,4 +9,4 @@ The browser sends a query and maximum result count as JSON. FastAPI validates th
 | Ranking | Notebook BM25 functions | Existing BGE-M3, dense search, BM25 and RRF, supplied by the project |
 | Presentation | Source fields and original text | Same fields plus original RRF scores if supplied |
 
-The API limits responses to the declared passage fields. It drops embeddings and unrelated metadata. The browser groups results by question and keeps history only in the current tab. Search is stateless, so a follow-up question should name its topic explicitly.
+The API limits responses to the declared passage fields. It drops embeddings and unrelated metadata. The browser groups results by question and persists chat history locally in browser storage; it does not create server-side conversations. Search is stateless, so a follow-up question should name its topic explicitly.

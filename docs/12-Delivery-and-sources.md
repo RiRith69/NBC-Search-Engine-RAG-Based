@@ -6,10 +6,10 @@ The four short passages in [excerpts.json](../sample/excerpts.json) are historic
 
 | Topic | Original document and location |
 | --- | --- |
-| Liquidity | [Liquidity risk management framework, page 3](https://web.nbc.gov.kh/download_files/legislation/prakas_eng/2017-Prakas-on-Liquidity-Risk-Management-Framework-for-BFIs.pdf#page=3) |
-| Capital | [Capital buffer, page 2](https://www.nbc.gov.kh/download_files/legislation/prakas_eng/2025_B37_025_536_Proko_Prakas_on_Capital_Buffer_in_Deposit_Taking.pdf#page=2) |
-| Loans | [Asset classification and provisioning, page 3](https://www.nbc.gov.kh/download_files/legislation/prakas_eng/43.pdf#page=3) |
-| Reserves | [Maintenance of minimum reserve requirement, page 2](https://www.nbc.gov.kh/download_files/legislation/prakas_eng/44.pdf#page=2). The Prakas number comes from [Appendix 1](https://www.nbc.gov.kh/download_files/legislation/prakas_eng/44.pdf#page=8). |
+| Liquidity | [Liquidity risk management framework, page 3](https://www.nbc.gov.kh/files/legislation/prakas/latest/en/2017-Prakas-on-Liquidity-Risk-Management-Framework-for-BFIs.pdf#page=3) |
+| Capital | [Capital buffer, page 2](https://www.nbc.gov.kh/files/legislation/prakas/latest/en/2025_B37_025_536_Proko_Prakas_on_Capital_Buffer_in_Deposit_Taking.pdf#page=2) |
+| Loans | [Asset classification and provisioning, page 3](https://www.nbc.gov.kh/files/legislation/prakas/latest/en/43.pdf#page=3) |
+| Reserves | [Maintenance of minimum reserve requirement, page 2](https://www.nbc.gov.kh/files/legislation/prakas/latest/en/44.pdf#page=2). The Prakas number comes from [Appendix 1](https://www.nbc.gov.kh/files/legislation/prakas/latest/en/44.pdf#page=8). |
 
 The liquidity title follows the NBC filename. The number mentioned inside its excerpt refers to another document, so it is not used as that card's Prakas number. No internal chunk or document ID was assigned to a public excerpt. Links require internet access and their future availability depends on NBC.
 

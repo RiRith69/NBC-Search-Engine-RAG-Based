@@ -16,6 +16,7 @@ const mock = {
   prakas_no: "Example 01",
   chunk_text: "Quoted source text. ".repeat(50),
   source_filename: "fixture.pdf",
+  source_url: "https://www.nbc.gov.kh/example.pdf#page=12",
   rrf_score: 0.031,
 };
 const result = {
@@ -79,6 +80,12 @@ test("Enter submits once, shows loading, original metadata and expandable text",
   finish();
   const card = page.getByRole("article");
   await expect(card).toContainText("[1] Fixture title – Page 12");
+  await expect(
+    page.getByRole("link", { name: /Browse all NBC Prakas/ }),
+  ).toHaveAttribute(
+    "href",
+    "https://www.nbc.gov.kh/en/legislation/prakas-new",
+  );
   for (const field of [
     "Prakas Example 01",
     "fixture.pdf",
@@ -114,6 +121,25 @@ test("empty results, new chat and previous questions", async ({ page }) => {
   await expect(page.locator(".question")).toHaveText(["missing", "again"]);
   await page.getByRole("button", { name: "Delete chat" }).click();
   await expect(page.getByText("Your searches will appear here.")).toBeVisible();
+});
+
+test("chat history and citations survive a page reload", async ({ page }) => {
+  await page.route("**/api/v1/search", (r) => r.fulfill({ json: result }));
+  await open(page);
+  await ask(page).fill("loan");
+  await send(page).click();
+  await expect(page.getByRole("article")).toContainText("Fixture title");
+  await expect(
+    page.getByRole("link", { name: "fixture.pdf" }),
+  ).toHaveAttribute("href", "https://www.nbc.gov.kh/example.pdf#page=12");
+
+  await page.reload();
+  await expect(page.getByRole("navigation").getByText("loan")).toBeVisible();
+  await page.getByRole("navigation").getByText("loan").click();
+  await expect(page.getByRole("article")).toContainText("Fixture title");
+  await expect(
+    page.getByRole("link", { name: "fixture.pdf" }),
+  ).toHaveAttribute("href", "https://www.nbc.gov.kh/example.pdf#page=12");
 });
 
 test("safe service error and retry", async ({ page }) => {
@@ -203,6 +229,6 @@ test("optional real sample API integration", async ({ page }) => {
     "repayment capacity",
   );
   await expect(
-    page.getByRole("link", { name: "Open source" }).first(),
+    page.getByRole("link", { name: /43\.pdf/ }).first(),
   ).toHaveAttribute("href", /43\.pdf#page=3$/);
 });

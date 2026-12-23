@@ -66,6 +66,9 @@ def test_real_sample(api, query, filename, page):
     assert payload["query"] == query and payload["total_results"] == 1
     record = payload["results"][0]
     assert record["rank"] == 1 and record["source_filename"] == filename
+    assert record["source_url"].startswith(
+        "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/"
+    )
     assert record["page_number"] == page and record["source_url"].endswith(
         f"#page={page}"
     )
@@ -100,6 +103,15 @@ def test_validation(api, body):
 def test_empty(api):
     r = api.post("/api/v1/search", json={"query": "zyxwvutsrqp"}).json()
     assert r["total_results"] == 0 and r["results"] == []
+
+
+@pytest.mark.parametrize("query", ["hello", "HELLO!!!", "hi", "good morning"])
+def test_greeting_does_not_return_random_passages(api, query):
+    response = api.post("/api/v1/search", json={"query": query})
+
+    assert response.status_code == 200
+    assert response.json()["total_results"] == 0
+    assert response.json()["results"] == []
 
 
 def test_cleaning():
@@ -221,6 +233,28 @@ def test_hybrid_contract(monkeypatch):
     ]
     monkeypatch.setattr(retrieval, "vector_enabled", lambda _: False)
     assert api.post("/api/v1/search", json={"query": "Original?"}).status_code == 503
+
+
+def test_hybrid_adapter_warms_during_app_startup(monkeypatch):
+    warmup = MagicMock()
+    monkeypatch.setattr(
+        retrieval,
+        "import_module",
+        lambda _: SimpleNamespace(run=lambda **_: [], warmup=warmup),
+    )
+    app = create_app(
+        Settings(
+            _env_file=None,
+            search_mode="hybrid",
+            database_url=None,
+            hybrid_entrypoint="test:run",
+        )
+    )
+
+    with TestClient(app):
+        pass
+
+    warmup.assert_called_once_with()
 
 
 def test_cors(api):

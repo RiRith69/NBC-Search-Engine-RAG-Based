@@ -1,3 +1,6 @@
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -6,12 +9,19 @@ from .core.config import Settings
 from .services.retrieval import RetrievalService
 
 
+@asynccontextmanager
+async def lifespan(api: FastAPI) -> AsyncIterator[None]:
+    api.state.retrieval.warmup()
+    yield
+
+
 def create_app(settings: Settings | None = None) -> FastAPI:
     config = settings or Settings()
     api = FastAPI(
         title="NBC Search Engine",
         version="1.0.0",
         description="Retrieval only. Check /api/v1/health for the active collection.",
+        lifespan=lifespan,
     )
     api.state.retrieval = RetrievalService(config)
     api.add_middleware(

@@ -24,7 +24,9 @@ The response contains the original `query`, `mode`, ordered `results` and `total
 | `source_filename`, `source_url` | Source file and optional HTTPS link to an allowed NBC host |
 | `rrf_score` | Finite numeric value supplied by hybrid retrieval, never a percentage |
 
-Each source needs a title, ID or filename. Optional missing fields are omitted. Only the NBC root, www and web hosts are accepted for links. Use public document URLs without access tokens. Never supply file paths or connection details as citation labels.
+Each source needs a title, ID or filename. Optional missing fields are omitted. Only the NBC root, www and web hosts are accepted for links. Use public document URLs without access tokens. Never supply file paths or connection details as citation labels. In hybrid mode, a stored PDF filename is linked using NBC's current English Prakas download path (`/files/legislation/prakas/latest/en/`). This uses the filename on the retrieved chunk; it is not an authoritative `document_id` mapping. Reconcile database IDs and filenames before relying on ID labels. URLs from the old `/download_files/legislation/prakas_eng/` path are rewritten to the current path. Stored current URLs take precedence. The official catalog is [NBC Prakas](https://www.nbc.gov.kh/en/legislation/prakas-new).
+
+Hybrid dense retrieval drops chunks whose cosine distance exceeds `0.65`, then limits BM25 contributions to the remaining dense-qualified chunks. This is a conservative starting cutoff, not a calibrated relevance guarantee; validate it against judged queries before production use. Hybrid mode also preloads BGE-M3 during API startup; the first startup may take longer while the model is downloaded and initialized, but that cost no longer blocks the first search request.
 
 **Errors.** HTTP 422 indicates invalid input. HTTP 503 means a required resource is unavailable. HTTP 502 indicates a retrieval failure or invalid result contract. Raw exceptions stay out of responses.
 
@@ -42,4 +44,4 @@ Reuse the original BGE-M3 query encoder, dense query, BM25 processor, fusion and
 
 ## Conversations
 
-The current UI keeps chat threads in memory. No persistent conversation endpoints are exposed. For a later release, evaluate list, create, read and delete operations under `/api/v1/conversations` along with ownership, retention and a separate migration proposal. This version creates no tables.
+The UI stores chat threads and retrieved passages in browser local storage. This persists across reloads on the same browser profile and device, but it is not account-synced or stored by the API. No conversation endpoints or database tables are added. Add authenticated conversation APIs only if cross-device or multi-user history is required.

@@ -410,6 +410,18 @@ time {
   color: var(--muted);
   margin: 14px 0;
 }
+.catalog-link {
+  display: flex;
+  justify-content: flex-end;
+  margin: -8px 0 14px;
+  font-size: 12px;
+}
+.catalog-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--green);
+}
 .result-label h2 {
   font-weight: 640;
   font-size: 15px;
@@ -471,6 +483,12 @@ time {
   font-weight: 650;
   white-space: nowrap;
   margin-left: auto;
+}
+.source a.source-file-link {
+  min-width: 0;
+  max-width: 72%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .source a:hover {
   text-decoration: underline;

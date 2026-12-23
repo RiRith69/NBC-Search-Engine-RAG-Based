@@ -1,15 +1,18 @@
 # 09 · Test results and reproduction
 
-A clean extraction was checked on Linux with Python 3.12 and Node.js 24. All tests below used the supplied project files. No test contacted the user's PostgreSQL server.
+The earlier release baseline was checked on Linux with Python 3.12 and Node.js 24. Current changes were tested in the Windows workspace. Automated tests use TestClient fixtures and mocked browser responses; one manual search used the configured read-only hybrid API.
 
 | Check | Result | What was tested |
 | --- | --- | --- |
-| Backend pytest | 24 passed | Four sample questions, validation, token cleaning, empty results, local data, metadata, error handling, CORS, read-only guard and hybrid adapter with test doubles |
-| Frontend typecheck and production build | Passed | Strict TypeScript and Next.js build |
-| Playwright with mocked REST responses | 6 passed | Welcome screen, keyboard behavior, loading, retry, empty state, history, settings, missing metadata and long text on mobile |
-| Browser to FastAPI integration | 1 passed | Actual BM25 sample search and original PDF page link |
+| Backend pytest | 35 passed | Includes startup warmup, greeting-only input, current/legacy PDF URLs, dense cutoff and the existing API tests |
+| Frontend typecheck | Passed | Strict TypeScript check |
+| Playwright with mocked REST responses | 7 passed, 1 skipped | Includes history persistence across reloads, citation links, loading, retry, settings and mobile layout |
+| Production build | Not run | Reused the already-running workspace Next.js server for browser tests |
+| Live hybrid API check | Before the fix, `hello` returned five unrelated, unreadable passages in 652 ms | Confirms the greeting false-positive and existing OCR corruption; restart the backend to verify the updated behavior |
+| OCR corpus rebuild | Pending | Existing extracted JSON and database chunks need re-OCR and re-indexing; no local Tesseract executable is installed |
+| Document ID/source reconciliation | Pending | The tested operational-risk PDF has different IDs across extracted, cleaned, renamed, and database records; the filename link is safer than treating its current ID as authoritative |
 | Original PostgreSQL, BGE-M3 and RRF | Pending | Original project files and database access required |
-| Windows batch launcher | Pending | No Windows runtime in the verification environment |
+| Windows batch launcher | Pending | The launcher itself was not tested |
 
 Backend tests emitted one deprecation warning for Starlette's HTTPX test client. Chromium was run via an externally installed executable using `CHROMIUM_PATH`. No browser binary is bundled.
 
@@ -33,7 +36,7 @@ npx playwright install chromium
 npm test
 ```
 
-The default command runs six mocked tests. If the browser download is unavailable, set `CHROMIUM_PATH` to an installed Chromium executable. To include the seventh test, run the sample API on port 8000 and use the following PowerShell commands.
+The default command runs the mocked tests. If the browser download is unavailable, set `CHROMIUM_PATH` to an installed Chromium executable. To include the optional sample API integration, run the sample API on port 8000 and use the following PowerShell commands.
 
 ```powershell
 $env:TEST_SAMPLE_API = "1"

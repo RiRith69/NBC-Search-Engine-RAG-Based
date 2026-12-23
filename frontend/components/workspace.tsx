@@ -26,8 +26,58 @@ import { Composer } from "./composer";
 import { Results } from "./results";
 
 type Panel = "about" | "settings" | null;
+const HISTORY_KEY = "nbc-search:chat-history:v1";
+
+function isStoredTurn(value: unknown): value is Turn {
+  if (!value || typeof value !== "object") return false;
+  const turn = value as Record<string, unknown>;
+  if (
+    typeof turn.id !== "string" ||
+    typeof turn.query !== "string" ||
+    typeof turn.created !== "number" ||
+    !Number.isFinite(turn.created) ||
+    typeof turn.limit !== "number" ||
+    !Number.isInteger(turn.limit) ||
+    turn.limit < 1 ||
+    turn.limit > 50
+  ) {
+    return false;
+  }
+  if (turn.error !== undefined && typeof turn.error !== "string") return false;
+  if (turn.response === undefined) return true;
+  const response = turn.response as Record<string, unknown> | null;
+  return Boolean(
+    response &&
+      typeof response === "object" &&
+      typeof response.mode === "string" &&
+      response.mode in modeNames &&
+      Array.isArray(response.results) &&
+      response.results.every(
+        (item: unknown) =>
+          Boolean(item) &&
+          typeof item === "object" &&
+          typeof (item as Record<string, unknown>).chunk_text === "string" &&
+          Number.isInteger((item as Record<string, unknown>).rank),
+      ),
+  );
+}
+
+function isStoredChat(value: unknown): value is Chat {
+  if (!value || typeof value !== "object") return false;
+  const chat = value as Record<string, unknown>;
+  return (
+    typeof chat.id === "string" &&
+    Array.isArray(chat.turns) &&
+    chat.turns.length > 0 &&
+    chat.turns.every(isStoredTurn)
+  );
+}
+
 export function Workspace() {
   const [chats, setChats] = useState<Chat[]>([]);
+  const [historyReady, setHistoryReady] = useState(false);
+  const [historyWritable, setHistoryWritable] = useState(false);
+  const [historyError, setHistoryError] = useState<string | null>(null);
   const [active, setActive] = useState<string | null>(null);
   const [draft, setDraft] = useState("");
   const [pending, setPending] = useState(false);
@@ -48,6 +98,36 @@ export function Workspace() {
       .then(setInfo)
       .catch(() => setInfo(null));
   }, []);
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(HISTORY_KEY);
+      if (saved !== null) {
+        const parsed: unknown = JSON.parse(saved);
+        if (!Array.isArray(parsed) || !parsed.every(isStoredChat)) {
+          throw new Error("Saved chat history has an unsupported format.");
+        }
+        setChats(parsed);
+      }
+      setHistoryWritable(true);
+    } catch {
+      setHistoryError(
+        "Saved chat history could not be loaded. It stays on this browser and was not sent to the server.",
+      );
+    } finally {
+      setHistoryReady(true);
+    }
+  }, []);
+  useEffect(() => {
+    if (!historyReady || !historyWritable) return;
+    try {
+      localStorage.setItem(HISTORY_KEY, JSON.stringify(chats));
+      setHistoryError(null);
+    } catch {
+      setHistoryError(
+        "Chat history could not be saved in this browser. You may need to free browser storage.",
+      );
+    }
+  }, [chats, historyReady, historyWritable]);
   useEffect(() => {
     refresh();
   }, [refresh]);
@@ -198,6 +278,11 @@ export function Workspace() {
             </Button>
           </div>
         </header>
+        {historyError && (
+          <div role="alert" className="offline">
+            {historyError}
+          </div>
+        )}
         {(info === null || info?.search_available === false) && (
           <div role="alert" className="offline">
             {info === null
@@ -252,7 +337,7 @@ export function Workspace() {
         {panel === "settings" ? (
           <DialogContent
             title="Settings"
-            subtitle="Settings and history last until this tab reloads."
+            subtitle="Chat history is stored locally in this browser, not synced to an account."
           >
             <label className="preference">
               Dark mode
@@ -275,11 +360,20 @@ export function Workspace() {
               <Button
                 variant="outline"
                 size="sm"
-                disabled={!chats.length}
+                disabled={!chats.length && !historyError}
                 onClick={() => {
-                  if (window.confirm("Clear the chat history in this tab?")) {
+                  if (window.confirm("Clear the saved chat history in this browser?")) {
                     setChats([]);
                     select(null);
+                    try {
+                      localStorage.removeItem(HISTORY_KEY);
+                      setHistoryWritable(true);
+                      setHistoryError(null);
+                    } catch {
+                      setHistoryError(
+                        "Could not clear saved chat history from this browser.",
+                      );
+                    }
                     setPanel(null);
                   }
                 }}
@@ -296,7 +390,7 @@ export function Workspace() {
             <h3 className="font-semibold">{summary}</h3>
             <p className="mt-2 text-sm leading-6">
               {info?.mode === "sample"
-                ? "BM25 searches a small selection of historical NBC excerpts. These passages may be incomplete or superseded. Use Open source to check the PDF."
+                ? "BM25 searches a small selection of historical NBC excerpts. These passages may be incomplete or superseded. Use the source filename to open its PDF."
                 : info?.mode === "local"
                   ? "BM25 searches the passages loaded from your local export."
                   : info?.mode === "hybrid"
@@ -304,8 +398,8 @@ export function Workspace() {
                     : "Connect the API to see the active collection."}
             </p>
             <p className="mt-4 text-sm leading-6">
-              Each question is searched independently. Chat history stays in
-              this tab until you refresh or clear it.
+              Each question is searched independently. Your chat history stays
+              on this browser until you clear it.
             </p>
             <div className="preference mt-4">
               <span>
