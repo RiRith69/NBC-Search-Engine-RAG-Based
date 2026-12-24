@@ -1,136 +1,91 @@
-import { useState } from "react";
-import {
-  AlertCircle,
-  ArrowUpRight,
-  Check,
-  ChevronDown,
-  Copy,
-  FileText,
-  LibraryBig,
-  LoaderCircle,
-  RotateCcw,
-  SearchX,
-} from "lucide-react";
-import { modeNames, type Passage, type Turn } from "@/lib/api";
+import { AlertCircle, ArrowUpRight, LoaderCircle, RotateCcw } from "lucide-react";
+import { type Passage, type SearchResult, type Turn } from "@/lib/api";
 import { Button } from "./ui/button";
 
-const NBC_PRAKAS_CATALOG =
-  "https://www.nbc.gov.kh/en/legislation/prakas-new";
-
-function SourceCard({ item, expanded }: { item: Passage; expanded: boolean }) {
-  const [open, setOpen] = useState(false);
-  const [copied, setCopied] = useState("");
-  const name =
-    item.document_title ||
-    (item.source_filename ?? item.document_id ?? item.chunk_id);
-  const text = item.chunk_text;
-  const chars = Array.from(text);
-  const long = chars.length > 540 || text.split("\n").length > 9;
-  const excerpt = chars
-    .slice(0, 540)
-    .join("")
-    .split("\n")
-    .slice(0, 9)
-    .join("\n");
-  const page = item.page_number != null ? " – Page " + item.page_number : "";
-  const citation = "[" + item.rank + "] " + name + page;
-  const meta = [
-    item.document_id != null && item.document_title
-      ? "Document " + item.document_id
-      : "",
-    item.prakas_no ? "Prakas " + item.prakas_no : "",
-    item.chunk_id != null ? "Chunk " + item.chunk_id : "",
-    item.rrf_score != null ? "RRF " + item.rrf_score : "",
-  ].filter(Boolean);
-  async function copy() {
-    try {
-      await navigator.clipboard.writeText(
-        [citation, ...meta, text, item.source_filename, item.source_url]
-          .filter(Boolean)
-          .join("\n"),
-      );
-      setCopied("Copied");
-    } catch {
-      setCopied("Select text to copy");
+function citation(hit: Passage) {
+  const page = String(hit.page_number ?? "");
+  const hasPage = /^[1-9]\d*$/.test(page);
+  const filename = hit.source_filename?.replace(/\.pdf$/i, "").replace(/[_-]+/g, " ");
+  const name = hit.document_title ||
+    (filename && !/^\d+$/.test(filename) ? filename :
+      hit.prakas_no ? `NBC Prakas ${hit.prakas_no}` :
+      hit.source_filename ? `NBC regulation · ${hit.source_filename}` : "NBC document");
+  const label = hasPage ? `${name} – Page ${page}` : name;
+  // Saved chats can predate the server's URL checks.
+  try {
+    const url = new URL(hit.source_url ?? "");
+    if (["https://nbc.gov.kh", "https://www.nbc.gov.kh", "https://web.nbc.gov.kh"].includes(url.origin)
+      && !url.username && !url.password) {
+      if (hasPage && /\.pdf$/i.test(url.pathname)) url.hash = "page=" + page;
+      return { label, href: url.href };
     }
-    window.setTimeout(() => setCopied(""), 2200);
+  } catch {
+    // A local record may have no public URL.
   }
+  return { label, href: null };
+}
+
+function Answer({ response }: { response: SearchResult }) {
+  if (!response.answer?.length) {
+    const message = response.answer_status === "insufficient_evidence"
+      ? "I couldn’t find enough evidence in the NBC documents to answer. Try a more specific question."
+      : response.answer_status === "unavailable"
+        ? "I couldn’t generate a supported answer this time. Please try again later."
+        : "This search has no saved AI answer. Ask the question again to generate one.";
+    return <p role="status" className="leading-7">{message}</p>;
+  }
+
+  const sources: ReturnType<typeof citation>[] = [];
+  const statements = response.answer.map((claim) => {
+    const hit = response.results.find((item) => item.rank === claim.source_rank)!;
+    const source = citation(hit);
+    let index = sources.findIndex((item) =>
+      source.href ? item.href === source.href : !item.href && item.label === source.label,
+    );
+    if (index < 0) index = sources.push(source) - 1;
+    return { text: claim.text, number: index + 1, ...source };
+  });
+
   return (
-    <article className="source">
-      <div className="flex items-start justify-between gap-2">
-        <h3>
-          <span className="rank">[{item.rank}]</span> {name}
-          {page}
-        </h3>
-        <Button
-          variant="ghost"
-          size="icon"
-          onClick={copy}
-          aria-label="Copy passage and citation"
-          title="Copy passage and citation"
-        >
-          {copied === "Copied" ? <Check size={16} /> : <Copy size={16} />}
-        </Button>
-      </div>
-      {copied && (
-        <div role="status" className="text-xs text-muted-foreground text-right">
-          {copied}
-        </div>
-      )}
-      {meta.length > 0 && (
-        <div className="meta">
-          {meta.map((m) => (
-            <span key={m}>{m}</span>
-          ))}
-        </div>
-      )}
-      <blockquote>
-        {long && !(open || expanded) ? excerpt + "…" : text}
-      </blockquote>
-      {long && !expanded && (
-        <Button
-          className="pl-0"
-          size="sm"
-          variant="ghost"
-          aria-expanded={open}
-          onClick={() => setOpen(!open)}
-        >
-          {open ? "Show less" : "Show full passage"}{" "}
-          <ChevronDown size={14} className={open ? "rotate-180" : ""} />
-        </Button>
-      )}
-      {(item.source_filename || item.source_url) && (
-        <footer>
-          <FileText size={15} />
-          {item.source_url ? (
-            <a
-              className="source-file-link"
-              href={item.source_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              title="Open the original NBC PDF at the cited page"
-            >
-              {item.source_filename || "Open official PDF"}
-              <ArrowUpRight size={14} />
+    <div className="answer">
+      <h2>AI-generated answer</h2>
+      {statements.map(({ text, number, href, label }, i) => (
+        <p key={i}>
+          {text}{" "}
+          {href && (
+            <a href={href} target="_blank" rel="noopener noreferrer"
+              aria-label={`Source ${number}, ${label}`} className="citation">
+              [{number}]
             </a>
-          ) : (
-            <span>{item.source_filename}</span>
           )}
-        </footer>
-      )}
-    </article>
+        </p>
+      ))}
+      <h3>Sources</h3>
+      <ol>
+        {sources.map(({ href, label }, i) => (
+          <li key={href ?? label}>
+            {href ? (
+              <a href={href} target="_blank" rel="noopener noreferrer">
+                <span>[{i + 1}] {label}</span>
+                <ArrowUpRight size={15} aria-hidden className="shrink-0" />
+              </a>
+            ) : (
+              <span>[{i + 1}] {label} · Link unavailable</span>
+            )}
+          </li>
+        ))}
+      </ol>
+    </div>
   );
 }
 
 export function Results({
   turn,
   retry,
-  expanded,
   pending,
 }: {
   turn: Turn;
   retry: () => void;
-  expanded: boolean;
   pending: boolean;
 }) {
   const { query, created, response, error } = turn;
@@ -162,41 +117,15 @@ export function Results({
       ) : !response ? (
         <div role="status" className="feedback">
           <LoaderCircle className="animate-spin" size={18} />
-          Searching documents…
+          One moment…
         </div>
+      ) : response.message || !response.results.length ? (
+        <p role="status" dir="auto" className="leading-7">
+          {response.message ||
+            "No matching passages. Try a different keyword or a Prakas number."}
+        </p>
       ) : (
-        <>
-          <header className="result-label">
-            <LibraryBig size={18} />
-            <h2>
-              {response.results.length}{" "}
-              {response.results.length === 1 ? "passage" : "passages"}
-            </h2>
-            <span>·</span>
-            {modeNames[response.mode]}
-          </header>
-          <div className="catalog-link">
-            <a
-              href={NBC_PRAKAS_CATALOG}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Browse all NBC Prakas <ArrowUpRight size={14} />
-            </a>
-          </div>
-          {!response.results.length && (
-            <div className="feedback" role="status">
-              <SearchX size={21} />
-              <span>
-                No matching passages. I search NBC regulations only; try a
-                topic such as “liquidity” or “reserve”.
-              </span>
-            </div>
-          )}
-          {response.results.map((hit) => (
-            <SourceCard key={hit.rank} item={hit} expanded={expanded} />
-          ))}
-        </>
+        <Answer response={response} />
       )}
     </section>
   );

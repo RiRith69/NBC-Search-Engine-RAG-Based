@@ -1,15 +1,15 @@
 # NBC Search Engine
 
-Search National Bank of Cambodia source passages. The app shows quotations, available metadata and links. It generates no answers.
+Ask an English question about National Bank of Cambodia documents. The chat displays a Gemini answer with links to the cited NBC pages. See [Gemini setup](docs/10-Future-LLM.md) and [measured results before and after generation](docs/post-llm/README.md).
 
-**Start in sample mode.** The included BM25 engine searches four historical excerpts. You do not need a database, API key, GPU or notebook to run this example. The collection is incomplete and may include superseded documents. Use the original sources to verify any passage.
+**Start in sample mode.** The included BM25 engine searches four historical excerpts. Chat answers require `GEMINI_API_KEY` in `backend/.env`. The retrieval-only API works without a key. Chat sends the question and selected evidence to Google. Use only public questions and public collections. Verify answers against current regulations.
 
 ## Quick start on Windows
 
 1. Extract the entire ZIP into a new folder. Keep `backend`, `frontend` and `sample` together. Do not extract it over your existing project.
 2. Install Python 3.12 and Node.js 22 or 24 with npm. The first run needs internet access to install packages.
 3. Double-click `Start-Windows.cmd`. Keep the two terminal windows open. The launcher uses a project-local Python environment and installs frontend dependencies.
-4. Once Next.js is ready, open [the search page](http://127.0.0.1:3000). Click the loan classification example and press Enter. You should see a passage from page 3 of `43.pdf`. Select **Open source** to read the PDF.
+4. Once Next.js is ready, open [the search page](http://127.0.0.1:3000). Ask “What is the basis for loan classification?” In sample mode, check the answer using the link to page 3 of `43.pdf` under **Sources**.
 5. Stop both servers with Ctrl+C in each window.
 
 The launcher is optional. It uses your current backend configuration if you already created `backend/.env`. To explicitly choose the sample, set `SEARCH_MODE=sample`. Never put database credentials in the frontend.
@@ -62,7 +62,7 @@ If a port is busy, close the earlier server. To change ports, update `CORS_ORIGI
 | `local` | Your own exported passages using the notebook BM25 functions | See [local JSON](docs/02-Inspection-and-data.md) |
 | `hybrid` | Your existing model, pgvector query, BM25 and RRF through a Python adapter | Requires the original retrieval code, inspected schema and a read-only login. See [integration](docs/06-Search-API.md) and [safety](docs/07-Database-safety.md) |
 
-The hybrid notebook, original Docker configuration, database and model weights were unavailable. The package contains the integration boundary. It never creates a database, chooses a PostgreSQL port, rebuilds vectors or substitutes the sample when a configured collection fails. The hybrid ranking has not been verified against your project.
+The hybrid adapter uses the configured read-only connection and local embedding model. See the [hybrid test report](docs/09-Tests.md) for verification and remaining limits.
 
 ## Project structure
 
@@ -86,6 +86,6 @@ The hybrid notebook, original Docker configuration, database and model weights w
 | [07 · Database](docs/07-Database-safety.md) | Read-only inspection and integration checks |
 | [08 · Code](docs/08-Code-map.md) | Where to make changes and what to preserve |
 | [09 · Tests](docs/09-Tests.md) | Test commands, results and limits |
-| [10 · Future work](docs/10-Future-LLM.md) | Future answer generation design only |
+| [10 · Gemini answers](docs/10-Future-LLM.md) | Setup, prompt, citation checks and troubleshooting |
 | [11 · Workflow](docs/11-Development-stages.md) | Status of the five requested stages |
 | [12 · Delivery](docs/12-Delivery-and-sources.md) | Original sources, remaining inputs and verification checklist |

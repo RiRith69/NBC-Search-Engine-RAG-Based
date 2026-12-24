@@ -25,6 +25,11 @@ const result = {
   total_results: 1,
   results: [mock],
 };
+const answered = {
+  ...result,
+  answer_status: "answered",
+  answer: [{ text: "A cited answer.", source_rank: 1, quote: "Quoted source text." }],
+};
 const ask = (page: Page) =>
   page.getByRole("textbox", { name: "Ask a question" });
 const send = (page: Page) =>
@@ -55,7 +60,7 @@ test("welcome, disabled send, suggested question and line break", async ({
   await expect(send(page)).toBeEnabled();
 });
 
-test("Enter submits once, shows loading, original metadata and expandable text", async ({
+test("Enter submits once, shows loading and only the answer with direct sources", async ({
   page,
 }) => {
   let calls = 0;
@@ -65,41 +70,57 @@ test("Enter submits once, shows loading, original metadata and expandable text",
   });
   await page.route("**/api/v1/search", async (r) => {
     calls++;
-    expect(r.request().postDataJSON()).toEqual({ query: "loan", top_k: 3 });
+    expect(r.request().postDataJSON()).toEqual({ query: "loan", top_k: 3, generate_answer: true });
     await wait;
-    await r.fulfill({ json: result });
+    await r.fulfill({ json: answered });
   });
   await open(page);
   await page.getByLabel("Maximum passages").selectOption("3");
   await ask(page).fill("loan");
   await ask(page).press("Enter");
-  await expect(page.getByText("Searching documents…")).toBeVisible();
+  await expect(page.getByText("One moment…")).toBeVisible();
   await ask(page).fill("second");
   await expect(send(page)).toBeDisabled();
   await ask(page).press("Enter");
   finish();
-  const card = page.getByRole("article");
-  await expect(card).toContainText("[1] Fixture title – Page 12");
-  await expect(
-    page.getByRole("link", { name: /Browse all NBC Prakas/ }),
-  ).toHaveAttribute(
-    "href",
-    "https://www.nbc.gov.kh/en/legislation/prakas-new",
-  );
-  for (const field of [
-    "Prakas Example 01",
-    "fixture.pdf",
-    "Chunk 0",
-    "RRF 0.031",
-    "Document X",
-  ]) {
-    await expect(card).toContainText(field);
+  await expect(page.locator(".answer")).toContainText("A cited answer.");
+  await expect(page.locator(".answer li a")).toHaveText("[1] Fixture title – Page 12");
+  for (const link of [page.locator(".citation"), page.locator(".answer li a")]) {
+    await expect(link).toHaveAttribute("href", mock.source_url);
+    await expect(link).toHaveAttribute("target", "_blank");
   }
-  await expect(card).not.toContainText("%");
-  await card.getByText("Show full passage").click();
-  await expect(card.locator("blockquote")).toHaveText(mock.chunk_text);
-  await card.getByText("Show less").click();
+  await expect(page.locator(".turn")).not.toContainText(/Quoted source|Chunk|RRF|Show full/);
+  await expect(page.locator("article, blockquote, details")).toHaveCount(0);
   expect(calls).toBe(1);
+});
+
+test("preset replies and no-match messages survive reload without search controls", async ({ page }) => {
+  const turns = [
+    ["Hello", "greeting", "Hello! What would you like to know about NBC?"],
+    ["Bonjour", "unsupported_language", "Please ask your question in English."],
+    ["Who is Messi?", "out_of_scope", "I can help with NBC information."],
+    ["missing", "search", "I couldn't find relevant information."],
+  ];
+  await page.route("**/api/v1/search", (route) => {
+    const { query } = route.request().postDataJSON();
+    const [, intent, message] = turns.find(([input]) => input === query)!;
+    return route.fulfill({
+      json: { ...result, query, intent, message, results: [], total_results: 0 },
+    });
+  });
+  await open(page);
+  for (const [query, , message] of turns) {
+    await ask(page).fill(query);
+    await send(page).click();
+    await expect(page.getByText(message, { exact: true })).toBeVisible();
+  }
+  await page.reload();
+  await page.getByRole("navigation").getByText("Hello", { exact: true }).click();
+  await expect(page.locator(".turn [role=status]")).toHaveText(
+    turns.map(([, , message]) => message),
+  );
+  await expect(page.locator(".turn article, .result-label, .catalog-link")).toHaveCount(0);
+  await expect(page.locator(".scroll")).not.toContainText(/out_of_scope|No matching passages/);
 });
 
 test("empty results, new chat and previous questions", async ({ page }) => {
@@ -124,21 +145,21 @@ test("empty results, new chat and previous questions", async ({ page }) => {
 });
 
 test("chat history and citations survive a page reload", async ({ page }) => {
-  await page.route("**/api/v1/search", (r) => r.fulfill({ json: result }));
+  await page.route("**/api/v1/search", (r) => r.fulfill({ json: answered }));
   await open(page);
   await ask(page).fill("loan");
   await send(page).click();
-  await expect(page.getByRole("article")).toContainText("Fixture title");
+  await expect(page.locator(".answer li")).toContainText("Fixture title");
   await expect(
-    page.getByRole("link", { name: "fixture.pdf" }),
+    page.locator(".answer li a"),
   ).toHaveAttribute("href", "https://www.nbc.gov.kh/example.pdf#page=12");
 
   await page.reload();
   await expect(page.getByRole("navigation").getByText("loan")).toBeVisible();
   await page.getByRole("navigation").getByText("loan").click();
-  await expect(page.getByRole("article")).toContainText("Fixture title");
+  await expect(page.locator(".answer li")).toContainText("Fixture title");
   await expect(
-    page.getByRole("link", { name: "fixture.pdf" }),
+    page.locator(".answer li a"),
   ).toHaveAttribute("href", "https://www.nbc.gov.kh/example.pdf#page=12");
 });
 
@@ -147,7 +168,7 @@ test("safe service error and retry", async ({ page }) => {
   await page.route("**/api/v1/search", (r) =>
     count++ === 0
       ? r.fulfill({ status: 503, body: "secret backend details" })
-      : r.fulfill({ json: result }),
+      : r.fulfill({ json: answered }),
   );
   await open(page);
   await ask(page).fill("Capital");
@@ -155,7 +176,7 @@ test("safe service error and retry", async ({ page }) => {
   await expect(page.getByText(/collection is unavailable/)).toBeVisible();
   await expect(page.locator("body")).not.toContainText("secret");
   await page.getByRole("button", { name: "Retry" }).click();
-  await expect(page.getByRole("article")).toHaveCount(1);
+  await expect(page.locator(".answer")).toHaveCount(1);
   await expect(page.locator(".question")).toHaveCount(1);
 });
 
@@ -165,7 +186,7 @@ test("missing source fields stay absent, theme and sidebar work", async ({
   await page.route("**/api/v1/search", (r) =>
     r.fulfill({
       json: {
-        ...result,
+        ...answered,
         results: [{ rank: 1, chunk_text: "Source text", document_id: "D" }],
       },
     }),
@@ -173,9 +194,9 @@ test("missing source fields stay absent, theme and sidebar work", async ({
   await open(page);
   await ask(page).fill("Look up");
   await send(page).click();
-  const card = page.getByRole("article");
-  await expect(card).toContainText("[1] D");
-  await expect(card).not.toContainText(/RRF|Prakas|Page|undefined|Chunk/);
+  await expect(page.locator(".answer li")).toContainText("Link unavailable");
+  await expect(page.locator(".answer a")).toHaveCount(0);
+  await expect(page.locator(".turn")).not.toContainText(/Source text|RRF|undefined|Chunk/);
   await page.getByLabel("Close sidebar").click();
   await page.getByLabel("Open sidebar").click();
   await page.getByText("Settings").click();
@@ -189,12 +210,12 @@ test("mobile drawer and long text do not overflow", async ({ page }) => {
   await page.route("**/api/v1/search", (r) =>
     r.fulfill({
       json: {
-        ...result,
+        ...answered,
         results: [
           {
             ...mock,
             chunk_text: "long".repeat(1000),
-            source_filename: "f".repeat(200),
+            document_title: "f".repeat(200),
           },
         ],
       },
@@ -205,13 +226,65 @@ test("mobile drawer and long text do not overflow", async ({ page }) => {
   await page.getByRole("button", { name: "New chat" }).click();
   await ask(page).fill("reserve");
   await send(page).click();
-  await page.getByText("Show full passage").click();
+  await expect(page.locator(".answer li")).toBeVisible();
   expect(
     await page
       .locator(".scroll")
       .evaluate((el) => el.scrollWidth <= el.clientWidth),
   ).toBe(true);
   await expect(send(page)).toBeInViewport();
+});
+
+test("only cited pages are listed, with duplicates merged and ranks mapped correctly", async ({ page }) => {
+  await page.route("**/api/v1/search", (route) => route.fulfill({
+    json: {
+      ...answered,
+      results: [
+        { ...mock, rank: 1, document_title: "Uncited" },
+        { ...mock, rank: 2, page_number: 8, source_url: "https://www.nbc.gov.kh/example.pdf" },
+        { ...mock, rank: 3, page_number: 8 },
+        { ...mock, rank: 4, source_url: "https://nbc.gov.kh/info", page_number: undefined },
+      ],
+      answer: [3, 2, 4].map((rank) => ({ ...answered.answer[0], source_rank: rank })),
+    },
+  }));
+  await open(page);
+  await ask(page).fill("loan");
+  await send(page).click();
+  await expect(page.locator(".citation")).toHaveText(["[1]", "[1]", "[2]"]);
+  await expect(page.locator(".answer li")).toHaveCount(2);
+  await expect(page.locator(".answer li a").first()).toHaveAttribute("href", /example.pdf#page=8$/);
+  await expect(page.locator(".answer li a").last()).toHaveAttribute("href", "https://nbc.gov.kh/info");
+  await expect(page.locator(".turn")).not.toContainText(/Uncited|Quoted source/);
+});
+
+test("unsafe source URLs cannot turn into clickable citations", async ({ page }) => {
+  await page.route("**/api/v1/search", (route) => route.fulfill({
+    json: { ...answered, results: [{ ...mock, source_url: "https://nbc.gov.kh.example.org/" }] },
+  }));
+  await open(page);
+  await ask(page).fill("loan");
+  await send(page).click();
+  await expect(page.locator(".answer li")).toContainText("Link unavailable");
+  await expect(page.locator(".turn a")).toHaveCount(0);
+});
+
+test("AI fallback messages and older responses keep all passages hidden", async ({ page }) => {
+  await open(page);
+  for (const [status, message] of [
+    ["insufficient_evidence", "enough evidence"],
+    ["unavailable", "try again later"],
+    [undefined, "no saved AI answer"],
+  ]) {
+    await page.route("**/api/v1/search", (route) =>
+      route.fulfill({ json: { ...result, answer_status: status } }),
+    );
+    await ask(page).fill("loan");
+    await send(page).click();
+    const last = page.locator(".turn").last();
+    await expect(last.getByRole("status")).toContainText(message!);
+    await expect(last).not.toContainText(/Quoted source|Fixture title/);
+  }
 });
 
 test("optional real sample API integration", async ({ page }) => {
@@ -223,12 +296,18 @@ test("optional real sample API integration", async ({ page }) => {
   await expect(
     page.getByText("Sample collection", { exact: false }).first(),
   ).toBeVisible();
-  await page.getByRole("button", { name: /loan classification/ }).click();
+  await ask(page).fill("HELLO!!!");
   await send(page).click();
-  await expect(page.getByRole("article").first()).toContainText(
-    "repayment capacity",
-  );
-  await expect(
-    page.getByRole("link", { name: /43\.pdf/ }).first(),
-  ).toHaveAttribute("href", /43\.pdf#page=3$/);
+  await expect(page.locator(".turn [role=status]")).toContainText("Hello!");
+  await expect(page.getByRole("article")).toHaveCount(0);
+  await ask(page).fill("សួស្តី");
+  await send(page).click();
+  await expect(page.locator(".turn").last()).toContainText("English only");
+  await expect(page.getByRole("article")).toHaveCount(0);
+  await ask(page).fill("Hi, what are the regulations regarding loan classification?");
+  await send(page).click();
+  const last = page.locator(".turn").last();
+  await expect(last).toContainText(/try again later|repayment capacity/i, { timeout: 38000 });
+  await expect(last.locator("article, blockquote")).toHaveCount(0);
+  await expect(last).not.toContainText("Article 3 - All loans");
 });

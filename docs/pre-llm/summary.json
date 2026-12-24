@@ -1,0 +1,1182 @@
+{
+  "utc": "2026-12-24T15:16:32.272579+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.7",
+  "physical_cores": 10,
+  "storage": {
+    "chunks": 2386,
+    "documents": 77,
+    "dimensions": 1024,
+    "database_bytes": 24605155,
+    "table_bytes": 16515072,
+    "index_bytes": 131072,
+    "total_relation_bytes": 16646144,
+    "index_methods": [
+      "btree"
+    ]
+  },
+  "model": "BAAI/bge-m3",
+  "k": 5,
+  "rounds": 3,
+  "before_startup_mib": 189.46484375,
+  "startup_s": 31.990661800009548,
+  "device": "cpu",
+  "after_startup_mib": 1968.1796875,
+  "warmup_request_ms": 458.30990000104066,
+  "resources": {
+    "logical_cpus": 12,
+    "interval_s": 0.5,
+    "wall_s": 52.13339430000633,
+    "cpu_s": 427.796875,
+    "process_cpu_pct": 68.38177345250855,
+    "host_ram_total_mib": 16068.73828125,
+    "samples": {
+      "process_rss_mib": {
+        "n": 101,
+        "mean": 1985.4197091584158,
+        "peak": 1987.89453125
+      },
+      "host_ram_used_mib": {
+        "n": 101,
+        "mean": 14214.102219987624,
+        "peak": 14301.66015625
+      },
+      "host_cpu_pct": {
+        "n": 101,
+        "mean": 92.78514851485149,
+        "peak": 99.5
+      },
+      "host_gpu_busiest_pct": {
+        "n": 101,
+        "mean": 7.296723760685464,
+        "peak": 27.779801919377462
+      },
+      "host_gpu_dedicated_mib": {
+        "n": 101,
+        "mean": 0.0,
+        "peak": 0.0
+      },
+      "host_gpu_shared_mib": {
+        "n": 101,
+        "mean": 802.4396658415842,
+        "peak": 814.78125
+      }
+    }
+  },
+  "serial_requests_per_s": 2.6470557279632807,
+  "preset_http_ms": {
+    "n": 25,
+    "mean": 5.098884000326507,
+    "p50": 4.994200004148297,
+    "p95": 6.651999996392988,
+    "max": 6.81320000148844
+  },
+  "different_repeats": [],
+  "quality": {
+    "development": {
+      "raw": {
+        "answerable": 12,
+        "hits": 12,
+        "precision@5": 0.3333,
+        "recall@5": 0.9583,
+        "MRR@5": 0.8611,
+        "unanswerable": 10,
+        "false_matches": 10,
+        "hit_rate": 1.0,
+        "rejection_rate": 0.0,
+        "missed_cases": [],
+        "false_match_cases": [
+          "development-13",
+          "development-16",
+          "development-21",
+          "development-18",
+          "development-22",
+          "development-19",
+          "development-15",
+          "development-20",
+          "development-14",
+          "development-17"
+        ]
+      },
+      "checked": {
+        "answerable": 12,
+        "hits": 12,
+        "precision@5": 0.3333,
+        "recall@5": 0.9583,
+        "MRR@5": 0.8611,
+        "unanswerable": 10,
+        "false_matches": 0,
+        "hit_rate": 1.0,
+        "rejection_rate": 1.0,
+        "missed_cases": [],
+        "false_match_cases": []
+      },
+      "context": {
+        "answerable": 12,
+        "hits": 12,
+        "precision@5": 0.3333,
+        "recall@5": 0.9583,
+        "MRR@5": 0.8611,
+        "unanswerable": 10,
+        "false_matches": 0,
+        "hit_rate": 1.0,
+        "rejection_rate": 1.0,
+        "missed_cases": [],
+        "false_match_cases": []
+      }
+    },
+    "validation": {
+      "raw": {
+        "answerable": 6,
+        "hits": 6,
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "MRR@5": 0.9167,
+        "unanswerable": 6,
+        "false_matches": 6,
+        "hit_rate": 1.0,
+        "rejection_rate": 0.0,
+        "missed_cases": [],
+        "false_match_cases": [
+          "validation-12",
+          "validation-08",
+          "validation-11",
+          "validation-09",
+          "validation-07",
+          "validation-10"
+        ]
+      },
+      "checked": {
+        "answerable": 6,
+        "hits": 6,
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "MRR@5": 0.9167,
+        "unanswerable": 6,
+        "false_matches": 0,
+        "hit_rate": 1.0,
+        "rejection_rate": 1.0,
+        "missed_cases": [],
+        "false_match_cases": []
+      },
+      "context": {
+        "answerable": 6,
+        "hits": 6,
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "MRR@5": 0.9167,
+        "unanswerable": 6,
+        "false_matches": 0,
+        "hit_rate": 1.0,
+        "rejection_rate": 1.0,
+        "missed_cases": [],
+        "false_match_cases": []
+      }
+    },
+    "test": {
+      "raw": {
+        "answerable": 6,
+        "hits": 5,
+        "precision@5": 0.1667,
+        "recall@5": 0.8333,
+        "MRR@5": 0.8333,
+        "unanswerable": 6,
+        "false_matches": 6,
+        "hit_rate": 0.8333333333333334,
+        "rejection_rate": 0.0,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-10",
+          "test-11",
+          "test-09",
+          "test-08",
+          "test-12",
+          "test-07"
+        ]
+      },
+      "checked": {
+        "answerable": 6,
+        "hits": 5,
+        "precision@5": 0.1667,
+        "recall@5": 0.8333,
+        "MRR@5": 0.8333,
+        "unanswerable": 6,
+        "false_matches": 1,
+        "hit_rate": 0.8333333333333334,
+        "rejection_rate": 0.8333333333333334,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-09"
+        ]
+      },
+      "context": {
+        "answerable": 6,
+        "hits": 5,
+        "precision@5": 0.1667,
+        "recall@5": 0.8333,
+        "MRR@5": 0.8333,
+        "unanswerable": 6,
+        "false_matches": 1,
+        "hit_rate": 0.8333333333333334,
+        "rejection_rate": 0.8333333333333334,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-09"
+        ]
+      }
+    },
+    "pooled": {
+      "raw": {
+        "answerable": 24,
+        "hits": 23,
+        "precision@5": 0.2583,
+        "recall@5": 0.9375,
+        "MRR@5": 0.8681,
+        "unanswerable": 22,
+        "false_matches": 22,
+        "hit_rate": 0.9583333333333334,
+        "rejection_rate": 0.0,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-10",
+          "validation-12",
+          "development-13",
+          "development-16",
+          "test-11",
+          "development-21",
+          "test-09",
+          "development-18",
+          "development-22",
+          "development-19",
+          "test-08",
+          "test-12",
+          "development-15",
+          "validation-08",
+          "validation-11",
+          "development-20",
+          "test-07",
+          "development-14",
+          "validation-09",
+          "validation-07",
+          "validation-10",
+          "development-17"
+        ]
+      },
+      "checked": {
+        "answerable": 24,
+        "hits": 23,
+        "precision@5": 0.2583,
+        "recall@5": 0.9375,
+        "MRR@5": 0.8681,
+        "unanswerable": 22,
+        "false_matches": 1,
+        "hit_rate": 0.9583333333333334,
+        "rejection_rate": 0.9545454545454546,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-09"
+        ]
+      },
+      "context": {
+        "answerable": 24,
+        "hits": 23,
+        "precision@5": 0.2583,
+        "recall@5": 0.9375,
+        "MRR@5": 0.8681,
+        "unanswerable": 22,
+        "false_matches": 1,
+        "hit_rate": 0.9583333333333334,
+        "rejection_rate": 0.9545454545454546,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-09"
+        ]
+      }
+    }
+  },
+  "ms": {
+    "intent": {
+      "n": 138,
+      "mean": 0.15241739110670227,
+      "p50": 0.13760000001639128,
+      "p95": 0.25499999173916876,
+      "max": 0.46409999777097255
+    },
+    "embedding": {
+      "n": 138,
+      "mean": 218.05349130443284,
+      "p50": 206.29919999919366,
+      "p95": 297.884299987345,
+      "max": 468.8670000032289
+    },
+    "vector": {
+      "n": 138,
+      "mean": 47.0856420294655,
+      "p50": 45.9504000027664,
+      "p95": 71.36240000545513,
+      "max": 111.26649999641813
+    },
+    "bm25": {
+      "n": 138,
+      "mean": 32.29880724583104,
+      "p50": 28.590499990968965,
+      "p95": 78.72790000692476,
+      "max": 122.20469999010675
+    },
+    "rrf": {
+      "n": 138,
+      "mean": 0.25153550708690064,
+      "p50": 0.2516999957151711,
+      "p95": 0.4361000028438866,
+      "max": 0.6955999997444451
+    },
+    "retrieval": {
+      "n": 138,
+      "mean": 369.8337427527092,
+      "p50": 355.4041000024881,
+      "p95": 515.5508000025293,
+      "max": 652.0824000035645
+    },
+    "relevance": {
+      "n": 138,
+      "mean": 1.3950572458165023,
+      "p50": 0.8386999979848042,
+      "p95": 3.915599998435937,
+      "max": 7.16719999036286
+    },
+    "context": {
+      "n": 75,
+      "mean": 0.15110800003943345,
+      "p50": 0.14649999502580613,
+      "p95": 0.24459999985992908,
+      "max": 0.4104999970877543
+    },
+    "http": {
+      "n": 138,
+      "mean": 377.59444347877593,
+      "p50": 363.25210001086816,
+      "p95": 524.8028000060003,
+      "max": 659.9830000050133
+    }
+  },
+  "by_round_http_ms": [
+    {
+      "n": 46,
+      "mean": 404.1055891306631,
+      "p50": 384.96879999001976,
+      "p95": 550.7359000039287,
+      "max": 580.7715999981156
+    },
+    {
+      "n": 46,
+      "mean": 374.19515652215085,
+      "p50": 363.25210001086816,
+      "p95": 486.93980000098236,
+      "max": 659.9830000050133
+    },
+    {
+      "n": 46,
+      "mean": 354.4825847835138,
+      "p50": 344.4407000060892,
+      "p95": 445.61280000198167,
+      "max": 494.6949000004679
+    }
+  ],
+  "first_pass_ids": {
+    "development-03": {
+      "raw": [
+        "NBC050_p10_c52",
+        "NBC031_p7_c25",
+        "NBC051_p8_c42",
+        "NBC050_p10_c55",
+        "NBC050_p1_c3"
+      ],
+      "checked": [
+        "NBC050_p10_c52",
+        "NBC031_p7_c25",
+        "NBC051_p8_c42",
+        "NBC050_p10_c55",
+        "NBC050_p1_c3"
+      ],
+      "context": [
+        "NBC050_p10_c52",
+        "NBC031_p7_c25",
+        "NBC051_p8_c42",
+        "NBC050_p10_c55",
+        "NBC050_p1_c3"
+      ]
+    },
+    "development-10": {
+      "raw": [
+        "NBC006_p10_c51",
+        "NBC054_p2_c9",
+        "NBC054_p2_c7",
+        "NBC058_p5_c18",
+        "NBC064_p27_c76"
+      ],
+      "checked": [
+        "NBC006_p10_c51",
+        "NBC054_p2_c9",
+        "NBC054_p2_c7",
+        "NBC058_p5_c18",
+        "NBC064_p27_c76"
+      ],
+      "context": [
+        "NBC006_p10_c51",
+        "NBC054_p2_c9",
+        "NBC054_p2_c7"
+      ]
+    },
+    "test-10": {
+      "raw": [
+        "NBC050_p1_c65",
+        "NBC069_p1_c70",
+        "NBC069_p6_c30",
+        "NBC069_p1_c31",
+        "NBC069_p15_c54"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "validation-12": {
+      "raw": [
+        "NBC035_p13_c44",
+        "NBC039_p6_c24",
+        "NBC069_p6_c30",
+        "NBC043_p7_c22",
+        "NBC069_p22_c68"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "development-06": {
+      "raw": [
+        "NBC040_p3_c10",
+        "NBC064_p2_c10",
+        "NBC056_p2_c9",
+        "NBC066_p2_c9",
+        "NBC040_p1_c2"
+      ],
+      "checked": [
+        "NBC040_p3_c10",
+        "NBC064_p2_c10",
+        "NBC056_p2_c9",
+        "NBC066_p2_c9",
+        "NBC040_p1_c2"
+      ],
+      "context": [
+        "NBC040_p3_c10",
+        "NBC064_p2_c10",
+        "NBC056_p2_c9",
+        "NBC066_p2_c9"
+      ]
+    },
+    "validation-05": {
+      "raw": [
+        "NBC069_p3_c13",
+        "NBC050_p4_c21",
+        "NBC069_p3_c12",
+        "NBC050_p10_c55",
+        "NBC069_p3_c14"
+      ],
+      "checked": [
+        "NBC069_p3_c13",
+        "NBC050_p4_c21",
+        "NBC069_p3_c12",
+        "NBC050_p10_c55",
+        "NBC069_p3_c14"
+      ],
+      "context": [
+        "NBC069_p3_c13",
+        "NBC050_p4_c21",
+        "NBC069_p3_c12",
+        "NBC050_p10_c55"
+      ]
+    },
+    "development-13": {
+      "raw": [
+        "NBC014_p2_c10",
+        "NBC013_p1_c2"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "development-12": {
+      "raw": [
+        "NBC039_p5_c18",
+        "NBC002_p7_c30",
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC039_p4_c13"
+      ],
+      "checked": [
+        "NBC039_p5_c18",
+        "NBC002_p7_c30",
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC039_p4_c13"
+      ],
+      "context": [
+        "NBC039_p5_c18",
+        "NBC002_p7_c30",
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC039_p4_c13"
+      ]
+    },
+    "test-06": {
+      "raw": [
+        "NBC031_p8_c26",
+        "NBC037_p1_c6",
+        "NBC051_p9_c45",
+        "NBC031_p7_c24",
+        "NBC035_p14_c50"
+      ],
+      "checked": [
+        "NBC031_p8_c26",
+        "NBC037_p1_c6",
+        "NBC051_p9_c45",
+        "NBC031_p7_c24",
+        "NBC035_p14_c50"
+      ],
+      "context": [
+        "NBC031_p8_c26",
+        "NBC037_p1_c6"
+      ]
+    },
+    "development-16": {
+      "raw": [
+        "NBC050_p20_c73",
+        "NBC078_p5_c11",
+        "NBC069_p22_c68",
+        "NBC069_p15_c54",
+        "NBC050_p14_c60"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "test-11": {
+      "raw": [
+        "NBC069_p2_c11",
+        "NBC050_p4_c19",
+        "NBC031_p7_c25",
+        "NBC050_p5_c23",
+        "NBC050_p1_c72"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "development-21": {
+      "raw": [
+        "NBC050_p1_c72",
+        "NBC050_p15_c64",
+        "NBC050_p12_c58",
+        "NBC050_p17_c68",
+        "NBC050_p26_c90"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "test-05": {
+      "raw": [
+        "NBC006_p6_c32",
+        "NBC052_p4_c17",
+        "NBC058_p5_c24",
+        "NBC052_p14_c50",
+        "NBC006_p12_c58"
+      ],
+      "checked": [
+        "NBC006_p6_c32",
+        "NBC052_p4_c17",
+        "NBC058_p5_c24",
+        "NBC052_p14_c50",
+        "NBC006_p12_c58"
+      ],
+      "context": [
+        "NBC006_p6_c32",
+        "NBC052_p4_c17",
+        "NBC058_p5_c24",
+        "NBC052_p14_c50",
+        "NBC006_p12_c58"
+      ]
+    },
+    "test-02": {
+      "raw": [
+        "NBC047_p2_c9",
+        "NBC060_p4_c25",
+        "NBC054_p14_c42",
+        "NBC054_p14_c43",
+        "NBC054_p7_c24"
+      ],
+      "checked": [
+        "NBC047_p2_c9",
+        "NBC060_p4_c25",
+        "NBC054_p14_c42",
+        "NBC054_p14_c43",
+        "NBC054_p7_c24"
+      ],
+      "context": [
+        "NBC047_p2_c9",
+        "NBC060_p4_c25",
+        "NBC054_p14_c42",
+        "NBC054_p14_c43",
+        "NBC054_p7_c24"
+      ]
+    },
+    "validation-04": {
+      "raw": [
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC002_p7_c32",
+        "NBC039_p1_c14",
+        "NBC039_p4_c12"
+      ],
+      "checked": [
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC002_p7_c32",
+        "NBC039_p1_c14",
+        "NBC039_p4_c12"
+      ],
+      "context": [
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC002_p7_c32",
+        "NBC039_p1_c14",
+        "NBC039_p4_c12"
+      ]
+    },
+    "test-09": {
+      "raw": [
+        "NBC073_p1_c70",
+        "NBC027_p1_c5",
+        "NBC073_p21_c74",
+        "NBC073_p20_c72",
+        "NBC035_p4_c10"
+      ],
+      "checked": [
+        "NBC073_p1_c70",
+        "NBC027_p1_c5",
+        "NBC073_p21_c74",
+        "NBC073_p20_c72",
+        "NBC035_p4_c10"
+      ],
+      "context": [
+        "NBC027_p1_c5"
+      ]
+    },
+    "development-18": {
+      "raw": [
+        "NBC050_p1_c65",
+        "NBC069_p6_c30"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "development-22": {
+      "raw": [
+        "NBC054_p1_c41",
+        "NBC038_p5_c22",
+        "NBC058_p2_c6",
+        "NBC060_p1_c29",
+        "NBC060_p1_c33"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "test-01": {
+      "raw": [
+        "NBC031_p7_c25",
+        "NBC051_p9_c44",
+        "NBC031_p8_c27",
+        "NBC050_p10_c54",
+        "NBC051_p8_c43"
+      ],
+      "checked": [
+        "NBC031_p7_c25",
+        "NBC051_p9_c44",
+        "NBC031_p8_c27",
+        "NBC050_p10_c54",
+        "NBC051_p8_c43"
+      ],
+      "context": [
+        "NBC031_p7_c25",
+        "NBC051_p9_c44",
+        "NBC031_p8_c27",
+        "NBC050_p10_c54",
+        "NBC051_p8_c43"
+      ]
+    },
+    "development-11": {
+      "raw": [
+        "NBC054_p4_c18",
+        "NBC004_p9_c47",
+        "NBC060_p3_c14",
+        "NBC046_p4_c14",
+        "NBC064_p4_c24"
+      ],
+      "checked": [
+        "NBC054_p4_c18",
+        "NBC004_p9_c47",
+        "NBC060_p3_c14",
+        "NBC046_p4_c14",
+        "NBC064_p4_c24"
+      ],
+      "context": [
+        "NBC054_p4_c18"
+      ]
+    },
+    "development-04": {
+      "raw": [
+        "NBC031_p7_c24",
+        "NBC051_p9_c45",
+        "NBC031_p7_c25",
+        "NBC051_p8_c41",
+        "NBC051_p1_c5"
+      ],
+      "checked": [
+        "NBC031_p7_c24",
+        "NBC051_p9_c45",
+        "NBC031_p7_c25",
+        "NBC051_p8_c41",
+        "NBC051_p1_c5"
+      ],
+      "context": [
+        "NBC031_p7_c24",
+        "NBC051_p9_c45",
+        "NBC031_p7_c25",
+        "NBC051_p8_c41",
+        "NBC051_p1_c5"
+      ]
+    },
+    "development-19": {
+      "raw": [
+        "NBC039_p7_c30",
+        "NBC039_p3_c8",
+        "NBC039_p6_c27",
+        "NBC046_p4_c15",
+        "NBC073_p11_c45"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "test-08": {
+      "raw": [
+        "NBC070_p1_c3",
+        "NBC070_p1_c4",
+        "NBC075_p3_c9",
+        "NBC070_p1_c5",
+        "NBC012_p1_c7"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "validation-02": {
+      "raw": [
+        "NBC057_p1_c3",
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p4_c19",
+        "NBC057_p4_c21"
+      ],
+      "checked": [
+        "NBC057_p1_c3",
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p4_c19",
+        "NBC057_p4_c21"
+      ],
+      "context": [
+        "NBC057_p1_c3",
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p4_c19",
+        "NBC057_p4_c21"
+      ]
+    },
+    "test-12": {
+      "raw": [
+        "NBC027_p1_c12",
+        "NBC026_p5_c17",
+        "NBC073_p8_c33",
+        "NBC073_p10_c42",
+        "NBC027_p2_c9"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "development-15": {
+      "raw": [
+        "NBC057_p3_c13",
+        "NBC057_p6_c38",
+        "NBC057_p5_c26",
+        "NBC057_p4_c22",
+        "NBC057_p1_c14"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "validation-01": {
+      "raw": [
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p5_c26",
+        "NBC057_p6_c35",
+        "NBC057_p4_c21"
+      ],
+      "checked": [
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p5_c26",
+        "NBC057_p6_c35",
+        "NBC057_p4_c21"
+      ],
+      "context": [
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p5_c26",
+        "NBC057_p6_c35",
+        "NBC057_p4_c21"
+      ]
+    },
+    "development-01": {
+      "raw": [
+        "NBC013_p3_c10",
+        "NBC014_p2_c10",
+        "NBC014_p3_c14",
+        "NBC013_p4_c12",
+        "NBC014_p3_c12"
+      ],
+      "checked": [
+        "NBC013_p3_c10",
+        "NBC014_p2_c10",
+        "NBC014_p3_c14",
+        "NBC013_p4_c12",
+        "NBC014_p3_c12"
+      ],
+      "context": [
+        "NBC013_p3_c10",
+        "NBC014_p2_c10",
+        "NBC014_p3_c14",
+        "NBC013_p4_c12",
+        "NBC014_p3_c12"
+      ]
+    },
+    "validation-08": {
+      "raw": [
+        "NBC034_p7_c39",
+        "NBC035_p13_c44",
+        "NBC035_p12_c39",
+        "NBC076_p6_c20",
+        "NBC076_p8_c31"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "validation-11": {
+      "raw": [
+        "NBC050_p26_c89",
+        "NBC050_p15_c64",
+        "NBC050_p1_c63",
+        "NBC050_p26_c90",
+        "NBC050_p22_c79"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "development-20": {
+      "raw": [
+        "NBC057_p2_c9",
+        "NBC057_p2_c7",
+        "NBC057_p2_c11",
+        "NBC064_p2_c8",
+        "NBC040_p1_c48"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "validation-06": {
+      "raw": [
+        "NBC069_p3_c12",
+        "NBC069_p1_c67",
+        "NBC050_p1_c8",
+        "NBC062_p2_c6",
+        "NBC050_p4_c21"
+      ],
+      "checked": [
+        "NBC069_p3_c12",
+        "NBC069_p1_c67",
+        "NBC050_p1_c8",
+        "NBC062_p2_c6",
+        "NBC050_p4_c21"
+      ],
+      "context": [
+        "NBC069_p3_c12",
+        "NBC069_p1_c67",
+        "NBC062_p2_c6"
+      ]
+    },
+    "test-04": {
+      "raw": [
+        "NBC039_p4_c13",
+        "NBC039_p1_c14",
+        "NBC039_p5_c18",
+        "NBC002_p1_c29",
+        "NBC002_p1_c31"
+      ],
+      "checked": [
+        "NBC039_p4_c13",
+        "NBC039_p1_c14",
+        "NBC039_p5_c18",
+        "NBC002_p1_c29",
+        "NBC002_p1_c31"
+      ],
+      "context": [
+        "NBC039_p4_c13",
+        "NBC039_p1_c14",
+        "NBC039_p5_c18",
+        "NBC002_p1_c29",
+        "NBC002_p1_c31"
+      ]
+    },
+    "development-02": {
+      "raw": [
+        "NBC013_p1_c2",
+        "NBC013_p11_c42",
+        "NBC013_p1_c1",
+        "NBC013_p1_c45",
+        "NBC013_p13_c44"
+      ],
+      "checked": [
+        "NBC013_p1_c2",
+        "NBC013_p11_c42",
+        "NBC013_p1_c1",
+        "NBC013_p1_c45",
+        "NBC013_p13_c44"
+      ],
+      "context": [
+        "NBC013_p1_c2",
+        "NBC013_p11_c42",
+        "NBC013_p1_c1",
+        "NBC013_p1_c45",
+        "NBC013_p13_c44"
+      ]
+    },
+    "test-07": {
+      "raw": [
+        "NBC002_p23_c133",
+        "NBC038_p5_c22",
+        "NBC038_p6_c24",
+        "NBC038_p5_c19",
+        "NBC077_p1_c9"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "development-07": {
+      "raw": [
+        "NBC064_p3_c16",
+        "NBC056_p3_c15",
+        "NBC040_p4_c16",
+        "NBC066_p3_c15",
+        "NBC040_p19_c56"
+      ],
+      "checked": [
+        "NBC064_p3_c16",
+        "NBC056_p3_c15",
+        "NBC040_p4_c16",
+        "NBC066_p3_c15",
+        "NBC040_p19_c56"
+      ],
+      "context": [
+        "NBC064_p3_c16",
+        "NBC056_p3_c15",
+        "NBC040_p4_c16",
+        "NBC066_p3_c15",
+        "NBC040_p19_c56"
+      ]
+    },
+    "development-14": {
+      "raw": [
+        "NBC064_p4_c21",
+        "NBC064_p1_c2",
+        "NBC064_p3_c19",
+        "NBC040_p5_c21",
+        "NBC066_p3_c14"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "validation-03": {
+      "raw": [
+        "NBC051_p5_c21",
+        "NBC051_p2_c6",
+        "NBC051_p3_c15",
+        "NBC051_p1_c7",
+        "NBC051_p4_c20"
+      ],
+      "checked": [
+        "NBC051_p5_c21",
+        "NBC051_p2_c6",
+        "NBC051_p3_c15",
+        "NBC051_p1_c7",
+        "NBC051_p4_c20"
+      ],
+      "context": [
+        "NBC051_p5_c21",
+        "NBC051_p2_c6",
+        "NBC051_p3_c15",
+        "NBC051_p1_c7",
+        "NBC051_p4_c20"
+      ]
+    },
+    "validation-09": {
+      "raw": [
+        "NBC057_p2_c9",
+        "NBC057_p2_c7",
+        "NBC057_p2_c11",
+        "NBC066_p1_c37",
+        "NBC057_p1_c3"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "validation-07": {
+      "raw": [
+        "NBC060_p5_c31",
+        "NBC060_p1_c33",
+        "NBC029_p4_c15",
+        "NBC027_p1_c5",
+        "NBC046_p2_c6"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "validation-10": {
+      "raw": [
+        "NBC050_p26_c90",
+        "NBC069_p15_c54",
+        "NBC069_p7_c32",
+        "NBC069_p6_c30",
+        "NBC050_p21_c75"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "development-08": {
+      "raw": [
+        "NBC054_p3_c12",
+        "NBC054_p2_c8",
+        "NBC054_p16_c54",
+        "NBC060_p6_c34",
+        "NBC068_p5_c18"
+      ],
+      "checked": [
+        "NBC054_p3_c12",
+        "NBC054_p2_c8",
+        "NBC054_p16_c54",
+        "NBC060_p6_c34",
+        "NBC068_p5_c18"
+      ],
+      "context": [
+        "NBC054_p3_c12",
+        "NBC054_p2_c8",
+        "NBC054_p16_c54",
+        "NBC060_p6_c34",
+        "NBC068_p5_c18"
+      ]
+    },
+    "development-17": {
+      "raw": [
+        "NBC069_p6_c30",
+        "NBC069_p22_c68",
+        "NBC069_p1_c31",
+        "NBC069_p22_c69",
+        "NBC006_p9_c48"
+      ],
+      "checked": [],
+      "context": []
+    },
+    "development-05": {
+      "raw": [
+        "NBC054_p2_c8",
+        "NBC054_p1_c4",
+        "NBC054_p12_c32",
+        "NBC054_p2_c7",
+        "NBC054_p1_c1"
+      ],
+      "checked": [
+        "NBC054_p2_c8",
+        "NBC054_p1_c4",
+        "NBC054_p12_c32",
+        "NBC054_p2_c7",
+        "NBC054_p1_c1"
+      ],
+      "context": [
+        "NBC054_p2_c8",
+        "NBC054_p1_c4",
+        "NBC054_p12_c32",
+        "NBC054_p2_c7",
+        "NBC054_p1_c1"
+      ]
+    },
+    "test-03": {
+      "raw": [
+        "NBC051_p4_c19",
+        "NBC009_p2_c10",
+        "NBC051_p12_c60",
+        "NBC051_p5_c23",
+        "NBC051_p5_c21"
+      ],
+      "checked": [
+        "NBC051_p4_c19",
+        "NBC009_p2_c10",
+        "NBC051_p12_c60",
+        "NBC051_p5_c23",
+        "NBC051_p5_c21"
+      ],
+      "context": [
+        "NBC051_p4_c19",
+        "NBC009_p2_c10",
+        "NBC051_p12_c60",
+        "NBC051_p5_c23",
+        "NBC051_p5_c21"
+      ]
+    },
+    "development-09": {
+      "raw": [
+        "NBC069_p3_c12",
+        "NBC069_p2_c6",
+        "NBC051_p2_c6",
+        "NBC069_p3_c13",
+        "NBC069_p11_c43"
+      ],
+      "checked": [
+        "NBC069_p3_c12",
+        "NBC069_p2_c6",
+        "NBC051_p2_c6",
+        "NBC069_p3_c13",
+        "NBC069_p11_c43"
+      ],
+      "context": [
+        "NBC069_p3_c12",
+        "NBC069_p2_c6",
+        "NBC051_p2_c6",
+        "NBC069_p3_c13",
+        "NBC069_p11_c43"
+      ]
+    }
+  }
+}

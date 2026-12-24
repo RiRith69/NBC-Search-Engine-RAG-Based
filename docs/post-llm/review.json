@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-24T18:04:24.340941+00:00",
+  "reviewer": "Codex, manual reading of indexed passages and generated answers. Provisional, no independent domain review.",
+  "judgments": {
+    "test-01": {
+      "core_correct": true, "on_topic": true, "supported": [true, false],
+      "reason": "The balance definition covers all three required components. The extra calculation omits the condition that the guarantees must be certain to be called."
+    },
+    "test-02": {
+      "core_correct": true, "on_topic": true, "supported": [false, true],
+      "reason": "The distinction between restricted and unrestricted assets is present. The word prevent overstates a restriction on ability, which need not be a complete prohibition."
+    },
+    "test-03": {
+      "core_correct": false, "on_topic": true, "supported": [true, true, true, true, true],
+      "reason": "The cited chunks describe eligible positions and examples, including swaps and futures in the full passage. The answer misses the defining trading or hedging purpose from NBC051_p2_c6, which was outside the top five."
+    },
+    "test-04": {
+      "core_correct": true, "on_topic": true, "supported": [true, true, true],
+      "reason": "The response identifies the complete 30 to under 90 day interval and special mention or worse. The extra short-term facility rule has separate support. Applicability across versions needs expert review."
+    },
+    "test-06": {
+      "core_correct": false, "on_topic": true, "supported": [true, true, false],
+      "reason": "The system functions and sizing are described. The required intraday and close-of-business checks are missing. The third claim generalizes an applicant-specific control requirement."
+    }
+  }
+}

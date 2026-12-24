@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import {
   health,
+  isSearchResult,
   modeNames,
   search,
   type Chat,
@@ -44,22 +45,7 @@ function isStoredTurn(value: unknown): value is Turn {
     return false;
   }
   if (turn.error !== undefined && typeof turn.error !== "string") return false;
-  if (turn.response === undefined) return true;
-  const response = turn.response as Record<string, unknown> | null;
-  return Boolean(
-    response &&
-      typeof response === "object" &&
-      typeof response.mode === "string" &&
-      response.mode in modeNames &&
-      Array.isArray(response.results) &&
-      response.results.every(
-        (item: unknown) =>
-          Boolean(item) &&
-          typeof item === "object" &&
-          typeof (item as Record<string, unknown>).chunk_text === "string" &&
-          Number.isInteger((item as Record<string, unknown>).rank),
-      ),
-  );
+  return turn.response === undefined || isSearchResult(turn.response);
 }
 
 function isStoredChat(value: unknown): value is Chat {
@@ -83,7 +69,6 @@ export function Workspace() {
   const [pending, setPending] = useState(false);
   const [limit, setLimit] = useState(5);
   const [dark, setDark] = useState(false);
-  const [expanded, setExpanded] = useState(false);
   const [collapsed, setCollapsed] = useState(false);
   const [drawer, setDrawer] = useState(false);
   const [panel, setPanel] = useState<Panel>(null);
@@ -305,7 +290,6 @@ export function Workspace() {
                 turn={t}
                 retry={() => submit(t)}
                 pending={pending}
-                expanded={expanded}
               />
             ))
           ) : (
@@ -347,14 +331,6 @@ export function Workspace() {
                 onChange={(e) => setDark(e.target.checked)}
               />
             </label>
-            <label className="preference">
-              Always show full passages
-              <input
-                type="checkbox"
-                checked={expanded}
-                onChange={(e) => setExpanded(e.target.checked)}
-              />
-            </label>
             <div className="preference">
               Chat history
               <Button
@@ -385,7 +361,7 @@ export function Workspace() {
         ) : (
           <DialogContent
             title="About this search"
-            subtitle="This independent search tool displays original text. It does not generate answers."
+            subtitle="This independent tool uses Gemini to explain NBC documents. Open the citations to check the original sources."
           >
             <h3 className="font-semibold">{summary}</h3>
             <p className="mt-2 text-sm leading-6">
@@ -398,8 +374,9 @@ export function Workspace() {
                     : "Connect the API to see the active collection."}
             </p>
             <p className="mt-4 text-sm leading-6">
-              Each question is searched independently. Your chat history stays
-              on this browser until you clear it.
+              Each question is searched independently.
+              Gemini receives the current question and selected passages when evidence is available.
+              Use only public information. Your chat history stays in this browser.
             </p>
             <div className="preference mt-4">
               <span>

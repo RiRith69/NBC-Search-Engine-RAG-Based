@@ -1,0 +1,14 @@
+[
+  {"query": "How does NBC define cryptoassets?", "relevant": ["NBC057_p2_c7"]},
+  {"query": "What is the purpose of the cryptoasset activity regulation?", "relevant": ["NBC057_p1_c3"]},
+  {"query": "Explain market risk.", "relevant": ["NBC051_p2_c6"]},
+  {"query": "What is the classification of an overdraft after 360 days of account inactivity?", "relevant": ["NBC039_p1_c17"]},
+  {"query": "How is the internal loss multiplier used to calculate the operational risk capital requirement?", "relevant": ["NBC069_p3_c13"]},
+  {"query": "What is the risk-weighted asset formula for operational risk?", "relevant": ["NBC069_p3_c12"]},
+  {"query": "Do NBC credit cards earn airline miles?", "relevant": []},
+  {"query": "How do I report a phishing email?", "relevant": []},
+  {"query": "What is Dogecoin?", "relevant": []},
+  {"query": "How far away is the moon?", "relevant": []},
+  {"query": "How do I install Slack?", "relevant": []},
+  {"query": "How does a telescope work?", "relevant": []}
+]

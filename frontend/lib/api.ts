@@ -24,6 +24,19 @@ export type SearchResult = {
   results: Passage[];
   total_results: number;
   mode: Mode;
+  // Older API responses and saved chats omit these fields.
+  intent?:
+    | "greeting"
+    | "gratitude"
+    | "acknowledgment"
+    | "farewell"
+    | "out_of_scope"
+    | "unsupported_language"
+    | "search";
+  context?: { text: string; source_ranks: number[] };
+  answer_status?: "answered" | "insufficient_evidence" | "unavailable";
+  answer?: { text: string; source_rank: number; quote: string }[];
+  message?: string;
 };
 export type Turn = {
   id: string;
@@ -39,6 +52,35 @@ export const modeNames: Record<Mode, string> = {
   hybrid: "Hybrid search",
   local: "Local collection",
 };
+
+export function isSearchResult(value: unknown): value is SearchResult {
+  if (!value || typeof value !== "object") return false;
+  const data = value as Partial<SearchResult>;
+  return (
+    typeof data.mode === "string" &&
+    data.mode in modeNames &&
+    (data.message === undefined || typeof data.message === "string") &&
+    Array.isArray(data.results) &&
+    data.results.every(
+      (item) =>
+        typeof item?.chunk_text === "string" && Number.isInteger(item.rank),
+    ) &&
+    (data.answer_status === "answered"
+      ? Array.isArray(data.answer) &&
+        data.answer.length > 0 &&
+        data.answer.every(
+          (claim) =>
+            typeof claim?.text === "string" &&
+            typeof claim.quote === "string" &&
+            data.results?.some((hit) => hit.rank === claim.source_rank),
+        )
+      : data.answer === undefined &&
+        (data.answer_status === undefined ||
+          data.answer_status === "insufficient_evidence" ||
+          data.answer_status === "unavailable"))
+  );
+}
+
 const base =
   (process.env.NEXT_PUBLIC_API_BASE || "http://127.0.0.1:8000").replace(
     /\/$/,
@@ -63,7 +105,11 @@ export async function search(
     response = await fetch(base + "/search", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ query, top_k: limit }),
+      body: JSON.stringify({
+        query,
+        top_k: limit,
+        generate_answer: true,
+      }),
       signal: AbortSignal.timeout(90000),
     });
   } catch (error) {
@@ -75,24 +121,15 @@ export async function search(
     );
   }
   if (response.status === 422)
-    throw new Error("Enter a question of up to 2,000 characters.");
+    throw new Error("Enter an English question or document number of up to 2,000 characters.");
   if (response.status === 503)
     throw new Error(
       "This collection is unavailable. Check the backend settings and connection.",
     );
   if (!response.ok) throw new Error("Search failed. Please try again.");
   try {
-    const data: SearchResult = await response.json();
-    if (
-      !(data.mode in modeNames) ||
-      !Array.isArray(data.results) ||
-      !data.results.every(
-        (item) =>
-          typeof item.chunk_text === "string" && Number.isInteger(item.rank),
-      )
-    ) {
-      throw new Error();
-    }
+    const data: unknown = await response.json();
+    if (!isSearchResult(data)) throw new Error();
     return data;
   } catch {
     throw new Error("The API returned an unreadable result. Please try again.");

@@ -10,24 +10,6 @@ from ..database.connection import Unavailable, read_only, vector_enabled
 from ..schemas import Health, Passage, Result, SearchRequest, SearchResponse
 from .bm25 import build_index, rank_bm25
 
-NON_SEARCH_INPUTS = {
-    "hello",
-    "hi",
-    "hey",
-    "hiya",
-    "good morning",
-    "good afternoon",
-    "good evening",
-    "how are you",
-    "thanks",
-    "thank you",
-}
-
-
-def _is_greeting_only(query: str) -> bool:
-    normalized = " ".join(query.casefold().split()).strip(" \t\r\n.,!?;:")
-    return normalized in NON_SEARCH_INPUTS
-
 
 class KeywordCollection:
     def __init__(self, path: Path):
@@ -51,7 +33,9 @@ class KeywordCollection:
             raise ValueError("No searchable tokens in collection.")
 
     def search(self, request: SearchRequest) -> list[Result]:
-        ranked = rank_bm25(request.query, self.index, top_k=request.top_k)
+        # The notebook tokenizer leaves question marks attached to the last term.
+        query = request.query.rstrip().rstrip("?!？！")
+        ranked = rank_bm25(query, self.index, top_k=request.top_k)
         return [
             Result(rank=n, **self.sources[key].model_dump())
             for n, (key, _, _) in enumerate(ranked, 1)
@@ -122,9 +106,7 @@ class RetrievalService:
             )
 
     def search(self, request: SearchRequest) -> SearchResponse:
-        if _is_greeting_only(request.query):
-            hits = []
-        elif self.collection is not None:
+        if self.collection is not None:
             hits = self.collection.search(request)
         elif self.settings.search_mode == "hybrid" and self.hybrid:
             with read_only(self.settings) as conn:

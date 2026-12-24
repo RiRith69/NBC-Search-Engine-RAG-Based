@@ -2,10 +2,10 @@
 
 - Click a suggested question to put it in the input. Edit the text or enter another question.
 - Press Enter to search. Shift+Enter adds a line. Empty or in-progress submissions are disabled.
-- Choose a maximum passage count. Fewer results can appear if fewer passages match.
-- Read the rank, title or reference, page, Prakas number, filename, chunk ID and RRF value when available. RRF is a ranking score. No confidence percentage is calculated.
-- Use **Show full passage** on long texts. The copy icon copies the whole passage and available citation data. When an official PDF URL is available, the filename is a link to that PDF and page.
+- Choose a maximum number of passages to search. The chat requests an AI answer automatically. Use only public questions and documents because Gemini receives selected passages.
+- Click a numbered citation or an entry under **Sources** to open the original NBC document or webpage in a new tab. Citations are numbered by first use. Repeated links to the same page share one entry. Browser PDF viewers may handle page fragments differently.
+- The chat hides passages and supporting quotes, including on errors and in saved chats. A missing or untrusted URL is marked “Link unavailable”. The [search API](06-Search-API.md) retains raw evidence for evaluation.
 - Use **New chat** to start a thread. Select any recent chat to return. The sidebar collapses on desktop and opens from the menu on mobile.
-- Use **Settings** to change theme, expand all passages or clear history. Chat threads and their search results are stored in this browser's local storage; they are not synced to an account or sent to the backend for storage. Each query runs independently.
+- Use **Settings** to change theme or clear history. This browser saves responses, including the underlying results, locally. Each question runs independently.
 
 If the API is offline, start the backend and select **Reconnect**. Retry a failed search from its own message. For no matches, try fewer keywords or check which collection is active.

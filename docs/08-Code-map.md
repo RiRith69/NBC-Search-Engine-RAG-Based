@@ -10,7 +10,7 @@
 | Frontend fetch and types | [api.ts](../frontend/lib/api.ts) |
 | Thread order, loading and retry | [workspace.tsx](../frontend/components/workspace.tsx) |
 | Navigation and search field | [sidebar.tsx](../frontend/components/sidebar.tsx) and [composer.tsx](../frontend/components/composer.tsx) |
-| Examples and source cards | [welcome.tsx](../frontend/components/welcome.tsx) and [results.tsx](../frontend/components/results.tsx) |
+| Examples, answers and direct citations | [welcome.tsx](../frontend/components/welcome.tsx) and [results.tsx](../frontend/components/results.tsx) |
 | Layout and colors | [globals.css](../frontend/app/globals.css) |
 
 Keep internal database fields out of the public schema. Treat new metadata as optional and test a case where it is absent. Keep retrieval and citation formatting separate. The frontend never receives vectors or issues SQL.

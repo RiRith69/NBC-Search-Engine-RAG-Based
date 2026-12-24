@@ -1,0 +1,14 @@
+[
+  {"query": "How is the net open position in one foreign currency defined?", "relevant": ["NBC031_p7_c25"]},
+  {"query": "What distinguishes encumbered and unencumbered assets?", "relevant": ["NBC047_p2_c9"]},
+  {"query": "What does the trading book include?", "relevant": ["NBC051_p2_c6"]},
+  {"query": "How is a loan past due for 30 days but less than 90 days classified?", "relevant": ["NBC039_p4_c13"]},
+  {"query": "How does a countercyclical capital buffer extend the capital conservation buffer?", "relevant": ["NBC006_p6_c32"]},
+  {"query": "Hi, what internal controls must banks maintain for foreign exchange risk?", "relevant": ["NBC031_p8_c26"]},
+  {"query": "Does NBC offer tuition scholarships?", "relevant": []},
+  {"query": "Can I pay parking tickets through my bank?", "relevant": []},
+  {"query": "Can I claim a hotel discount using a credit card?", "relevant": []},
+  {"query": "Who won Eurovision?", "relevant": []},
+  {"query": "How does an earthquake happen?", "relevant": []},
+  {"query": "What are the rules on Airbnb rentals?", "relevant": []}
+]

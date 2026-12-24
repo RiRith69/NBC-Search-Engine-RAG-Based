@@ -1,0 +1,1350 @@
+{
+  "utc": "2026-12-24T18:04:24.340941+00:00",
+  "split": "test",
+  "k": 5,
+  "embedding_model": "BAAI/bge-m3",
+  "model": "gemini-3.1-flash-lite",
+  "startup_s": 34.18619310000031,
+  "device": "cpu",
+  "before": {
+    "resources": {
+      "logical_cpus": 12,
+      "interval_s": 0.2,
+      "wall_s": 8.57685969999875,
+      "cpu_s": 32.453125,
+      "process_cpu_pct": 31.53166984104599,
+      "host_ram_total_mib": 16068.73828125,
+      "samples": {
+        "process_rss_mib": {
+          "n": 39,
+          "mean": 1980.1883012820513,
+          "peak": 1981.2109375
+        },
+        "host_ram_used_mib": {
+          "n": 39,
+          "mean": 15722.44000400641,
+          "peak": 15802.29296875
+        },
+        "host_cpu_pct": {
+          "n": 39,
+          "mean": 95.13589743589743,
+          "peak": 100.0
+        },
+        "host_gpu_busiest_pct": {
+          "n": 39,
+          "mean": 6.505904998019043,
+          "peak": 18.55140425501947
+        },
+        "host_gpu_dedicated_mib": {
+          "n": 39,
+          "mean": 0.0,
+          "peak": 0.0
+        },
+        "host_gpu_shared_mib": {
+          "n": 39,
+          "mean": 803.6917067307693,
+          "peak": 859.8671875
+        }
+      }
+    },
+    "storage": {
+      "chunks": 2386,
+      "documents": 77,
+      "dimensions": 1024,
+      "database_bytes": 24605155,
+      "table_bytes": 16515072,
+      "index_bytes": 131072,
+      "total_relation_bytes": 16646144,
+      "index_methods": [
+        "btree"
+      ]
+    },
+    "requests_per_s": 1.3991134773956662,
+    "ms": {
+      "http": {
+        "n": 12,
+        "mean": 714.4449749998785,
+        "p50": 646.0105999994994,
+        "p95": 1204.816400000709,
+        "max": 1204.816400000709
+      },
+      "retrieval": {
+        "n": 12,
+        "mean": 697.5067416668329,
+        "p50": 628.4439999999449,
+        "p95": 1186.261700000614,
+        "max": 1186.261700000614
+      }
+    },
+    "quality": {
+      "raw": {
+        "answerable": 6,
+        "hits": 5,
+        "precision@5": 0.1667,
+        "recall@5": 0.8333,
+        "MRR@5": 0.8333,
+        "unanswerable": 6,
+        "false_matches": 6,
+        "hit_rate": 0.8333333333333334,
+        "rejection_rate": 0.0,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-08",
+          "test-12",
+          "test-09",
+          "test-07",
+          "test-11",
+          "test-10"
+        ]
+      },
+      "checked": {
+        "answerable": 6,
+        "hits": 5,
+        "precision@5": 0.1667,
+        "recall@5": 0.8333,
+        "MRR@5": 0.8333,
+        "unanswerable": 6,
+        "false_matches": 1,
+        "hit_rate": 0.8333333333333334,
+        "rejection_rate": 0.8333333333333334,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-09"
+        ]
+      },
+      "context": {
+        "answerable": 6,
+        "hits": 5,
+        "precision@5": 0.1667,
+        "recall@5": 0.8333,
+        "MRR@5": 0.8333,
+        "unanswerable": 6,
+        "false_matches": 1,
+        "hit_rate": 0.8333333333333334,
+        "rejection_rate": 0.8333333333333334,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-09"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "case": "test-08",
+        "query": "Can I pay parking tickets through my bank?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC070_p1_c3",
+            "NBC070_p1_c4",
+            "NBC075_p3_c9",
+            "NBC070_p1_c5",
+            "NBC012_p1_c7"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 0.0774000000092201,
+          "embedding": 188.4805999998207,
+          "vector": 87.28599999994913,
+          "bm25": 99.5667000006506,
+          "rrf": 0.31239999952958897,
+          "retrieval": 425.8649000003061,
+          "relevance": 5.849699999089353,
+          "http": 439.9376999990636
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-12",
+        "query": "What are the rules on Airbnb rentals?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC027_p1_c12",
+            "NBC026_p5_c17",
+            "NBC073_p8_c33",
+            "NBC073_p10_c42",
+            "NBC027_p2_c9"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 0.12260000039532315,
+          "embedding": 364.51690000103554,
+          "vector": 110.19699999997101,
+          "bm25": 56.529999999838765,
+          "rrf": 0.3752000011445489,
+          "retrieval": 628.4439999999449,
+          "relevance": 8.493100000123377,
+          "http": 646.5036999998119
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-01",
+        "query": "How is the net open position in one foreign currency defined?",
+        "relevant": [
+          "NBC031_p7_c25"
+        ],
+        "ids": {
+          "raw": [
+            "NBC031_p7_c25",
+            "NBC051_p9_c44",
+            "NBC031_p8_c27",
+            "NBC050_p10_c54",
+            "NBC051_p8_c43"
+          ],
+          "checked": [
+            "NBC031_p7_c25",
+            "NBC051_p9_c44",
+            "NBC031_p8_c27",
+            "NBC050_p10_c54",
+            "NBC051_p8_c43"
+          ],
+          "context": [
+            "NBC031_p7_c25",
+            "NBC051_p9_c44",
+            "NBC031_p8_c27",
+            "NBC050_p10_c54",
+            "NBC051_p8_c43"
+          ]
+        },
+        "ms": {
+          "intent": 0.24850000045262277,
+          "embedding": 395.3713999999309,
+          "vector": 90.06599999884202,
+          "bm25": 122.29719999959343,
+          "rrf": 0.4549000004772097,
+          "retrieval": 696.6844999988098,
+          "relevance": 4.706100000475999,
+          "context": 0.20190000032016542,
+          "http": 710.2648000000045
+        },
+        "status": "retrieved",
+        "claims": []
+      },
+      {
+        "case": "test-09",
+        "query": "Can I claim a hotel discount using a credit card?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC073_p1_c70",
+            "NBC027_p1_c5",
+            "NBC073_p21_c74",
+            "NBC073_p20_c72",
+            "NBC035_p4_c10"
+          ],
+          "checked": [
+            "NBC073_p1_c70",
+            "NBC027_p1_c5",
+            "NBC073_p21_c74",
+            "NBC073_p20_c72",
+            "NBC035_p4_c10"
+          ],
+          "context": [
+            "NBC027_p1_c5"
+          ]
+        },
+        "ms": {
+          "intent": 0.23680000049353112,
+          "embedding": 231.0656999998173,
+          "vector": 74.88320000084059,
+          "bm25": 105.81809999894176,
+          "rrf": 0.3122000016446691,
+          "retrieval": 492.87640000147803,
+          "relevance": 6.12370000089868,
+          "context": 0.10579999980109278,
+          "http": 506.5718999994715
+        },
+        "status": "retrieved",
+        "claims": []
+      },
+      {
+        "case": "test-06",
+        "query": "Hi, what internal controls must banks maintain for foreign exchange risk?",
+        "relevant": [
+          "NBC031_p8_c26"
+        ],
+        "ids": {
+          "raw": [
+            "NBC031_p8_c26",
+            "NBC037_p1_c6",
+            "NBC051_p9_c45",
+            "NBC031_p7_c24",
+            "NBC035_p14_c50"
+          ],
+          "checked": [
+            "NBC031_p8_c26",
+            "NBC037_p1_c6",
+            "NBC051_p9_c45",
+            "NBC031_p7_c24",
+            "NBC035_p14_c50"
+          ],
+          "context": [
+            "NBC031_p8_c26",
+            "NBC037_p1_c6"
+          ]
+        },
+        "ms": {
+          "intent": 0.1990000000660075,
+          "embedding": 264.5881000007648,
+          "vector": 96.02959999938321,
+          "bm25": 154.1949000002205,
+          "rrf": 0.25490000007266644,
+          "retrieval": 594.296299999769,
+          "relevance": 3.845999999612104,
+          "context": 0.11009999980160501,
+          "http": 606.4088000002812
+        },
+        "status": "retrieved",
+        "claims": []
+      },
+      {
+        "case": "test-07",
+        "query": "Does NBC offer tuition scholarships?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC002_p23_c133",
+            "NBC038_p5_c22",
+            "NBC038_p6_c24",
+            "NBC038_p5_c19",
+            "NBC077_p1_c9"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 0.23240000155055895,
+          "embedding": 213.3298000007926,
+          "vector": 41.430100000070524,
+          "bm25": 91.66430000004766,
+          "rrf": 0.3283000005467329,
+          "retrieval": 428.88590000075055,
+          "relevance": 7.494699999369914,
+          "http": 445.88499999917985
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-04",
+        "query": "How is a loan past due for 30 days but less than 90 days classified?",
+        "relevant": [
+          "NBC039_p4_c13"
+        ],
+        "ids": {
+          "raw": [
+            "NBC039_p4_c13",
+            "NBC039_p1_c14",
+            "NBC039_p5_c18",
+            "NBC002_p1_c29",
+            "NBC002_p1_c31"
+          ],
+          "checked": [
+            "NBC039_p4_c13",
+            "NBC039_p1_c14",
+            "NBC039_p5_c18",
+            "NBC002_p1_c29",
+            "NBC002_p1_c31"
+          ],
+          "context": [
+            "NBC039_p4_c13",
+            "NBC039_p1_c14",
+            "NBC039_p5_c18",
+            "NBC002_p1_c29",
+            "NBC002_p1_c31"
+          ]
+        },
+        "ms": {
+          "intent": 0.24759999905654695,
+          "embedding": 310.04639999991923,
+          "vector": 103.29989999991085,
+          "bm25": 106.8940000004659,
+          "rrf": 0.28310000016062986,
+          "retrieval": 632.5292000001355,
+          "relevance": 4.674799998610979,
+          "context": 0.24930000108724926,
+          "http": 646.0105999994994
+        },
+        "status": "retrieved",
+        "claims": []
+      },
+      {
+        "case": "test-11",
+        "query": "How does an earthquake happen?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC069_p2_c11",
+            "NBC050_p4_c19",
+            "NBC031_p7_c25",
+            "NBC050_p5_c23",
+            "NBC050_p1_c72"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 0.4079999998793937,
+          "embedding": 295.91289999916626,
+          "vector": 85.75889999883657,
+          "bm25": 60.77929999992193,
+          "rrf": 0.39710000055492856,
+          "retrieval": 534.690699998464,
+          "relevance": 7.753600000796723,
+          "http": 552.7521000003617
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-05",
+        "query": "How does a countercyclical capital buffer extend the capital conservation buffer?",
+        "relevant": [
+          "NBC006_p6_c32"
+        ],
+        "ids": {
+          "raw": [
+            "NBC006_p6_c32",
+            "NBC052_p4_c17",
+            "NBC058_p5_c24",
+            "NBC052_p14_c50",
+            "NBC006_p12_c58"
+          ],
+          "checked": [
+            "NBC006_p6_c32",
+            "NBC052_p4_c17",
+            "NBC058_p5_c24",
+            "NBC052_p14_c50",
+            "NBC006_p12_c58"
+          ],
+          "context": [
+            "NBC006_p6_c32",
+            "NBC052_p4_c17",
+            "NBC058_p5_c24",
+            "NBC052_p14_c50",
+            "NBC006_p12_c58"
+          ]
+        },
+        "ms": {
+          "intent": 0.43929999992542434,
+          "embedding": 391.3238999994064,
+          "vector": 119.83039999904577,
+          "bm25": 119.35020000055374,
+          "rrf": 0.5572999998548767,
+          "retrieval": 791.8626999999105,
+          "relevance": 5.630600000586128,
+          "context": 0.2969999986817129,
+          "http": 809.2391999998654
+        },
+        "status": "retrieved",
+        "claims": []
+      },
+      {
+        "case": "test-02",
+        "query": "What distinguishes encumbered and unencumbered assets?",
+        "relevant": [
+          "NBC047_p2_c9"
+        ],
+        "ids": {
+          "raw": [
+            "NBC047_p2_c9",
+            "NBC060_p4_c25",
+            "NBC054_p14_c42",
+            "NBC054_p14_c43",
+            "NBC054_p7_c24"
+          ],
+          "checked": [
+            "NBC047_p2_c9",
+            "NBC060_p4_c25",
+            "NBC054_p14_c42",
+            "NBC054_p14_c43",
+            "NBC054_p7_c24"
+          ],
+          "context": [
+            "NBC047_p2_c9",
+            "NBC060_p4_c25",
+            "NBC054_p14_c42",
+            "NBC054_p14_c43",
+            "NBC054_p7_c24"
+          ]
+        },
+        "ms": {
+          "intent": 0.28500000007625204,
+          "embedding": 714.41059999961,
+          "vector": 185.67479999910574,
+          "bm25": 115.83169999903475,
+          "rrf": 0.4621999996743398,
+          "retrieval": 1186.261700000614,
+          "relevance": 5.476600001202314,
+          "context": 0.3190000006725313,
+          "http": 1204.816400000709
+        },
+        "status": "retrieved",
+        "claims": []
+      },
+      {
+        "case": "test-10",
+        "query": "Who won Eurovision?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC050_p1_c65",
+            "NBC069_p1_c70",
+            "NBC069_p6_c30",
+            "NBC069_p1_c31",
+            "NBC069_p15_c54"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 0.18249999993713573,
+          "embedding": 717.7728999995452,
+          "vector": 88.53239999916696,
+          "bm25": 89.64840000044205,
+          "rrf": 0.11210000047867652,
+          "retrieval": 1071.1432000007335,
+          "relevance": 14.684499999930267,
+          "http": 1101.078800000323
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-03",
+        "query": "What does the trading book include?",
+        "relevant": [
+          "NBC051_p2_c6"
+        ],
+        "ids": {
+          "raw": [
+            "NBC051_p4_c19",
+            "NBC009_p2_c10",
+            "NBC051_p12_c60",
+            "NBC051_p5_c23",
+            "NBC051_p5_c21"
+          ],
+          "checked": [
+            "NBC051_p4_c19",
+            "NBC009_p2_c10",
+            "NBC051_p12_c60",
+            "NBC051_p5_c23",
+            "NBC051_p5_c21"
+          ],
+          "context": [
+            "NBC051_p4_c19",
+            "NBC009_p2_c10",
+            "NBC051_p12_c60",
+            "NBC051_p5_c23",
+            "NBC051_p5_c21"
+          ]
+        },
+        "ms": {
+          "intent": 0.9951000010914868,
+          "embedding": 527.4860999998054,
+          "vector": 104.70399999940128,
+          "bm25": 100.79630000109319,
+          "rrf": 0.44809999963035807,
+          "retrieval": 886.5414000010787,
+          "relevance": 5.449499998576357,
+          "context": 0.3077000001212582,
+          "http": 903.8706999999704
+        },
+        "status": "retrieved",
+        "claims": []
+      }
+    ]
+  },
+  "after": {
+    "resources": {
+      "logical_cpus": 12,
+      "interval_s": 0.2,
+      "wall_s": 53.9750436000013,
+      "cpu_s": 39.640625,
+      "process_cpu_pct": 6.12020888977399,
+      "host_ram_total_mib": 16068.73828125,
+      "samples": {
+        "process_rss_mib": {
+          "n": 256,
+          "mean": 1965.7592010498047,
+          "peak": 1980.78515625
+        },
+        "host_ram_used_mib": {
+          "n": 256,
+          "mean": 15630.593215942383,
+          "peak": 15798.38671875
+        },
+        "host_cpu_pct": {
+          "n": 256,
+          "mean": 30.588671875,
+          "peak": 100.0
+        },
+        "host_gpu_busiest_pct": {
+          "n": 256,
+          "mean": 4.449857890904642,
+          "peak": 26.661231537421372
+        },
+        "host_gpu_dedicated_mib": {
+          "n": 256,
+          "mean": 0.0,
+          "peak": 0.0
+        },
+        "host_gpu_shared_mib": {
+          "n": 256,
+          "mean": 798.3503875732422,
+          "peak": 837.8125
+        }
+      }
+    },
+    "storage": {
+      "chunks": 2386,
+      "documents": 77,
+      "dimensions": 1024,
+      "database_bytes": 24605155,
+      "table_bytes": 16515072,
+      "index_bytes": 131072,
+      "total_relation_bytes": 16646144,
+      "index_methods": [
+        "btree"
+      ]
+    },
+    "requests_per_s": 0.22232497094267675,
+    "ms": {
+      "http": {
+        "n": 12,
+        "mean": 4497.677399999854,
+        "p50": 2540.4561000013928,
+        "p95": 31307.488499998726,
+        "max": 31307.488499998726
+      },
+      "retrieval": {
+        "n": 12,
+        "mean": 443.05302500015387,
+        "p50": 260.85069999862753,
+        "p95": 1124.2092000011326,
+        "max": 1124.2092000011326
+      }
+    },
+    "quality": {
+      "raw": {
+        "answerable": 6,
+        "hits": 5,
+        "precision@5": 0.1667,
+        "recall@5": 0.8333,
+        "MRR@5": 0.8333,
+        "unanswerable": 6,
+        "false_matches": 6,
+        "hit_rate": 0.8333333333333334,
+        "rejection_rate": 0.0,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-08",
+          "test-12",
+          "test-09",
+          "test-07",
+          "test-11",
+          "test-10"
+        ]
+      },
+      "checked": {
+        "answerable": 6,
+        "hits": 5,
+        "precision@5": 0.1667,
+        "recall@5": 0.8333,
+        "MRR@5": 0.8333,
+        "unanswerable": 6,
+        "false_matches": 1,
+        "hit_rate": 0.8333333333333334,
+        "rejection_rate": 0.8333333333333334,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-09"
+        ]
+      },
+      "context": {
+        "answerable": 6,
+        "hits": 5,
+        "precision@5": 0.1667,
+        "recall@5": 0.8333,
+        "MRR@5": 0.8333,
+        "unanswerable": 6,
+        "false_matches": 1,
+        "hit_rate": 0.8333333333333334,
+        "rejection_rate": 0.8333333333333334,
+        "missed_cases": [
+          "test-03"
+        ],
+        "false_match_cases": [
+          "test-09"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "case": "test-08",
+        "query": "Can I pay parking tickets through my bank?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC070_p1_c3",
+            "NBC070_p1_c4",
+            "NBC075_p3_c9",
+            "NBC070_p1_c5",
+            "NBC012_p1_c7"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 0.2258000004076166,
+          "embedding": 695.8236999998917,
+          "vector": 213.52670000123908,
+          "bm25": 63.22039999940898,
+          "rrf": 0.37770000017189886,
+          "retrieval": 1124.2092000011326,
+          "relevance": 1.1839000017062062,
+          "http": 1141.7524999997113
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-12",
+        "query": "What are the rules on Airbnb rentals?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC027_p1_c12",
+            "NBC026_p5_c17",
+            "NBC073_p8_c33",
+            "NBC073_p10_c42",
+            "NBC027_p2_c9"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 1.4091000011831056,
+          "embedding": 435.6296999994811,
+          "vector": 143.9678000006097,
+          "bm25": 35.618400001112605,
+          "rrf": 0.46779999865975697,
+          "retrieval": 779.2069999995874,
+          "relevance": 1.4146999983495334,
+          "http": 794.3727999991097
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-01",
+        "query": "How is the net open position in one foreign currency defined?",
+        "relevant": [
+          "NBC031_p7_c25"
+        ],
+        "ids": {
+          "raw": [
+            "NBC031_p7_c25",
+            "NBC051_p9_c44",
+            "NBC031_p8_c27",
+            "NBC050_p10_c54",
+            "NBC051_p8_c43"
+          ],
+          "checked": [
+            "NBC031_p7_c25",
+            "NBC051_p9_c44",
+            "NBC031_p8_c27",
+            "NBC050_p10_c54",
+            "NBC051_p8_c43"
+          ],
+          "context": [
+            "NBC031_p7_c25",
+            "NBC051_p9_c44",
+            "NBC031_p8_c27",
+            "NBC050_p10_c54",
+            "NBC051_p8_c43"
+          ]
+        },
+        "ms": {
+          "intent": 0.29410000024654437,
+          "embedding": 670.7151999999041,
+          "vector": 218.42750000178057,
+          "bm25": 62.26530000094499,
+          "rrf": 0.5596999999397667,
+          "retrieval": 1092.238900000666,
+          "relevance": 1.3544999983423622,
+          "context": 0.4169000003457768,
+          "http": 4276.135100000829
+        },
+        "provider_ms": 3169.664000000921,
+        "http_status": 200,
+        "tokens": {
+          "promptTokenCount": 947,
+          "candidatesTokenCount": 295,
+          "totalTokenCount": 1242
+        },
+        "status": "answered",
+        "claims": [
+          {
+            "text": "The net open position in one foreign currency is the net outstanding balance of all assets, liabilities, and off-balance sheet items in that specific currency.",
+            "source_rank": 1,
+            "quote": "the net open position in one foreign currency is the net outstanding balance of all assets, liabilities, and off balance sheet items in that currency.",
+            "chunk_id": "NBC031_p7_c25",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/32.pdf#page=7",
+            "labeled_hit": true,
+            "quote_matches": true
+          },
+          {
+            "text": "The net open position in each currency is calculated as the sum of the net spot position, net forward position, guarantees and similar instruments likely to be irrecoverable, and other items representing a profit or loss in foreign currencies.",
+            "source_rank": 2,
+            "quote": "the institution's net open position in each currency and gold are calculated as the sum of: the net spot position (i.e. all asset items less all liability and capital items, including accrued interest, denominated in the currency in question); the net forward position (i.e. all amounts to be received less all amounts to be paid under forward foreign exchange transactions, including currency futures and the principal on currency swaps not included in the spot position); guarantees and other similar instruments that are certain to be called and are likely to be irrecoverable; and any other item representing a profit or loss in foreign currencies.",
+            "chunk_id": "NBC051_p9_c44",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/2024_04_12_PrakasonMarketRisk_Eng.pdf#page=9",
+            "labeled_hit": false,
+            "quote_matches": true
+          }
+        ]
+      },
+      {
+        "case": "test-09",
+        "query": "Can I claim a hotel discount using a credit card?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC073_p1_c70",
+            "NBC027_p1_c5",
+            "NBC073_p21_c74",
+            "NBC073_p20_c72",
+            "NBC035_p4_c10"
+          ],
+          "checked": [
+            "NBC073_p1_c70",
+            "NBC027_p1_c5",
+            "NBC073_p21_c74",
+            "NBC073_p20_c72",
+            "NBC035_p4_c10"
+          ],
+          "context": [
+            "NBC027_p1_c5"
+          ]
+        },
+        "ms": {
+          "intent": 0.07129999903554562,
+          "embedding": 140.97399999991467,
+          "vector": 50.89609999959066,
+          "bm25": 26.5105999988009,
+          "rrf": 0.20460000087041408,
+          "retrieval": 260.85069999862753,
+          "relevance": 0.6333000001177425,
+          "context": 0.05579999924520962,
+          "http": 4090.7415999990917
+        },
+        "provider_ms": 3825.368300000264,
+        "http_status": 200,
+        "tokens": {
+          "promptTokenCount": 469,
+          "candidatesTokenCount": 5,
+          "totalTokenCount": 474
+        },
+        "status": "insufficient_evidence",
+        "claims": []
+      },
+      {
+        "case": "test-06",
+        "query": "Hi, what internal controls must banks maintain for foreign exchange risk?",
+        "relevant": [
+          "NBC031_p8_c26"
+        ],
+        "ids": {
+          "raw": [
+            "NBC031_p8_c26",
+            "NBC037_p1_c6",
+            "NBC051_p9_c45",
+            "NBC031_p7_c24",
+            "NBC035_p14_c50"
+          ],
+          "checked": [
+            "NBC031_p8_c26",
+            "NBC037_p1_c6",
+            "NBC051_p9_c45",
+            "NBC031_p7_c24",
+            "NBC035_p14_c50"
+          ],
+          "context": [
+            "NBC031_p8_c26",
+            "NBC037_p1_c6"
+          ]
+        },
+        "ms": {
+          "intent": 0.07300000106624793,
+          "embedding": 159.85880000152974,
+          "vector": 43.67620000084571,
+          "bm25": 51.33390000082727,
+          "rrf": 0.18879999879573006,
+          "retrieval": 296.7239999998128,
+          "relevance": 0.39400000059686136,
+          "context": 0.04830000034417026,
+          "http": 2572.152399998231
+        },
+        "provider_ms": 2270.3715000006923,
+        "http_status": 200,
+        "tokens": {
+          "promptTokenCount": 481,
+          "candidatesTokenCount": 212,
+          "totalTokenCount": 693
+        },
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Banks and financial institutions must maintain an effective system of internal control to identify, measure, monitor, and control their foreign exchange risk and foreign exchange settlement risk.",
+            "source_rank": 1,
+            "quote": "banks and financial institutions shall maintain an effective system of internal control to identify, measure, monitor and control the extent and source of their foreign exchange risk and foreign exchange settlement risk",
+            "chunk_id": "NBC031_p8_c26",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/32.pdf#page=8",
+            "labeled_hit": true,
+            "quote_matches": true
+          },
+          {
+            "text": "Internal control systems for foreign exchange must be adapted to the size of an institution's foreign exchange transactions and positions.",
+            "source_rank": 1,
+            "quote": "the nature and the size of the internal control system shall be adapted to the size of the banks' and financial institutions' foreign exchange transactions and foreign exchange positions.",
+            "chunk_id": "NBC031_p8_c26",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/32.pdf#page=8",
+            "labeled_hit": true,
+            "quote_matches": true
+          },
+          {
+            "text": "Internal control systems must ensure compliance with limits imposed on exchange-rate risk.",
+            "source_rank": 2,
+            "quote": "to ensure compliance with limits imposed with regard to risk, especially counterparty, interest-rate and exchange-rate risk",
+            "chunk_id": "NBC037_p1_c6",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/40.pdf#page=1",
+            "labeled_hit": false,
+            "quote_matches": true
+          }
+        ]
+      },
+      {
+        "case": "test-07",
+        "query": "Does NBC offer tuition scholarships?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC002_p23_c133",
+            "NBC038_p5_c22",
+            "NBC038_p6_c24",
+            "NBC038_p5_c19",
+            "NBC077_p1_c9"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 0.1021999996737577,
+          "embedding": 170.38090000096417,
+          "vector": 23.39879999999539,
+          "bm25": 19.90509999995993,
+          "rrf": 0.3372999999555759,
+          "retrieval": 255.0937999985763,
+          "relevance": 0.7003000009717653,
+          "http": 259.7893000001932
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-04",
+        "query": "How is a loan past due for 30 days but less than 90 days classified?",
+        "relevant": [
+          "NBC039_p4_c13"
+        ],
+        "ids": {
+          "raw": [
+            "NBC039_p4_c13",
+            "NBC039_p1_c14",
+            "NBC039_p5_c18",
+            "NBC002_p1_c29",
+            "NBC002_p1_c31"
+          ],
+          "checked": [
+            "NBC039_p4_c13",
+            "NBC039_p1_c14",
+            "NBC039_p5_c18",
+            "NBC002_p1_c29",
+            "NBC002_p1_c31"
+          ],
+          "context": [
+            "NBC039_p4_c13",
+            "NBC039_p1_c14",
+            "NBC039_p5_c18",
+            "NBC002_p1_c29",
+            "NBC002_p1_c31"
+          ]
+        },
+        "ms": {
+          "intent": 0.14759999976377003,
+          "embedding": 159.5527999998012,
+          "vector": 55.75870000029681,
+          "bm25": 25.906400000167196,
+          "rrf": 0.28559999918797985,
+          "retrieval": 296.19040000034147,
+          "relevance": 0.8798000017122831,
+          "context": 0.2533999995648628,
+          "http": 3144.4729000013467
+        },
+        "provider_ms": 2841.572299999825,
+        "http_status": 200,
+        "tokens": {
+          "promptTokenCount": 1000,
+          "candidatesTokenCount": 323,
+          "totalTokenCount": 1323
+        },
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Any loan past due for 30 days or more but less than 90 days is classified as special mention or worse.",
+            "source_rank": 1,
+            "quote": "any loan which is past due 30 days or more but less than 90 days shall be classified as special mention or worse.",
+            "chunk_id": "NBC039_p4_c13",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/43.pdf#page=4",
+            "labeled_hit": true,
+            "quote_matches": true
+          },
+          {
+            "text": "If interest payments for a loan past due between 30 and 90 days have been capitalized, refinanced, or rolled over, the loan is classified as substandard or worse.",
+            "source_rank": 1,
+            "quote": "when interest payments for 30 to 90 days have been capitalized, refinanced, or rolled over into a new loan, this loan shall be classified as substandard or worse.",
+            "chunk_id": "NBC039_p4_c13",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/43.pdf#page=4",
+            "labeled_hit": true,
+            "quote_matches": true
+          },
+          {
+            "text": "For short-term facilities with an original term of one year or less, a loan is classified as special mention if it is past due for a maximum of 30 days.",
+            "source_rank": 5,
+            "quote": "as for facilities, which have an original term of one year or less: as for facilities, which have an original term of one year or less is referred to as short term facility. the maximum days past due have been reduced to: a. normal payment on time special mention maximum past due 30 days",
+            "chunk_id": "NBC002_p1_c31",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/1.Prakas_on_Credit_Risk_Grading_and_Impairment_Provisioning_ENG.pdf#page=1",
+            "labeled_hit": false,
+            "quote_matches": true
+          }
+        ]
+      },
+      {
+        "case": "test-11",
+        "query": "How does an earthquake happen?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC069_p2_c11",
+            "NBC050_p4_c19",
+            "NBC031_p7_c25",
+            "NBC050_p5_c23",
+            "NBC050_p1_c72"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 0.04260000059730373,
+          "embedding": 139.85890000003565,
+          "vector": 24.353599999813014,
+          "bm25": 7.9026000003068475,
+          "rrf": 0.1568000006955117,
+          "retrieval": 225.00440000112576,
+          "relevance": 0.4841999998461688,
+          "http": 228.58699999960663
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-05",
+        "query": "How does a countercyclical capital buffer extend the capital conservation buffer?",
+        "relevant": [
+          "NBC006_p6_c32"
+        ],
+        "ids": {
+          "raw": [
+            "NBC006_p6_c32",
+            "NBC052_p4_c17",
+            "NBC058_p5_c24",
+            "NBC052_p14_c50",
+            "NBC006_p12_c58"
+          ],
+          "checked": [
+            "NBC006_p6_c32",
+            "NBC052_p4_c17",
+            "NBC058_p5_c24",
+            "NBC052_p14_c50",
+            "NBC006_p12_c58"
+          ],
+          "context": [
+            "NBC006_p6_c32",
+            "NBC052_p4_c17",
+            "NBC058_p5_c24",
+            "NBC052_p14_c50",
+            "NBC006_p12_c58"
+          ]
+        },
+        "ms": {
+          "intent": 0.13649999891640618,
+          "embedding": 158.4880999998859,
+          "vector": 40.87740000068152,
+          "bm25": 25.69240000048012,
+          "rrf": 0.2505000011296943,
+          "retrieval": 272.28110000032757,
+          "relevance": 0.632400000540656,
+          "context": 0.12570000035339035,
+          "http": 31307.488499998726
+        },
+        "provider_ms": 31025.92999999979,
+        "status": "unavailable",
+        "claims": []
+      },
+      {
+        "case": "test-02",
+        "query": "What distinguishes encumbered and unencumbered assets?",
+        "relevant": [
+          "NBC047_p2_c9"
+        ],
+        "ids": {
+          "raw": [
+            "NBC047_p2_c9",
+            "NBC060_p4_c25",
+            "NBC054_p14_c42",
+            "NBC054_p14_c43",
+            "NBC054_p7_c24"
+          ],
+          "checked": [
+            "NBC047_p2_c9",
+            "NBC060_p4_c25",
+            "NBC054_p14_c42",
+            "NBC054_p14_c43",
+            "NBC054_p7_c24"
+          ],
+          "context": [
+            "NBC047_p2_c9",
+            "NBC060_p4_c25",
+            "NBC054_p14_c42",
+            "NBC054_p14_c43",
+            "NBC054_p7_c24"
+          ]
+        },
+        "ms": {
+          "intent": 0.0593999993725447,
+          "embedding": 158.9640000001964,
+          "vector": 36.34559999954945,
+          "bm25": 15.47750000099768,
+          "rrf": 0.2237999997305451,
+          "retrieval": 250.77750000127708,
+          "relevance": 0.7353000000875909,
+          "context": 0.14620000001741573,
+          "http": 2540.4561000013928
+        },
+        "provider_ms": 2282.8979000005347,
+        "http_status": 200,
+        "tokens": {
+          "promptTokenCount": 1201,
+          "candidatesTokenCount": 211,
+          "totalTokenCount": 1412
+        },
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Encumbered assets are those subject to legal, regulatory, contractual, or other restrictions that prevent an institution from liquidating, selling, transferring, or assigning them.",
+            "source_rank": 1,
+            "quote": "encumbered assets: are assets not free of legal, regulatory, contractual or other restrictions on the ability of an institution to liquidate, sell, transfer, or assign these assets.",
+            "chunk_id": "NBC047_p2_c9",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/2017-Prakas-on-Liquidity-Risk-Management-Framework-for-BFIs.pdf#page=2",
+            "labeled_hit": true,
+            "quote_matches": true
+          },
+          {
+            "text": "Unencumbered assets are defined as being free from any legal, regulatory, contractual, or other restrictions that would limit an institution's ability to sell, liquidate, transfer, or assign the asset.",
+            "source_rank": 2,
+            "quote": "unencumbered asset refers to an asset free of any legal, regulatory, contractual or other restriction on the ability of the institution to liquidate, sell, transfer or assign the asset.",
+            "chunk_id": "NBC060_p4_c25",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/B7-024-439PrakasonLiquidityRatioforNDTIs-EN.pdf#page=4",
+            "labeled_hit": false,
+            "quote_matches": true
+          }
+        ]
+      },
+      {
+        "case": "test-10",
+        "query": "Who won Eurovision?",
+        "relevant": [],
+        "ids": {
+          "raw": [
+            "NBC050_p1_c65",
+            "NBC069_p1_c70",
+            "NBC069_p6_c30",
+            "NBC069_p1_c31",
+            "NBC069_p15_c54"
+          ],
+          "checked": [],
+          "context": []
+        },
+        "ms": {
+          "intent": 0.07499999992433004,
+          "embedding": 143.20140000018,
+          "vector": 27.203499999814085,
+          "bm25": 11.486999999760883,
+          "rrf": 0.050799999371520244,
+          "retrieval": 213.2108000005246,
+          "relevance": 0.5383999996411148,
+          "http": 217.4285000000964
+        },
+        "status": "no_results",
+        "claims": []
+      },
+      {
+        "case": "test-03",
+        "query": "What does the trading book include?",
+        "relevant": [
+          "NBC051_p2_c6"
+        ],
+        "ids": {
+          "raw": [
+            "NBC051_p4_c19",
+            "NBC009_p2_c10",
+            "NBC051_p12_c60",
+            "NBC051_p5_c23",
+            "NBC051_p5_c21"
+          ],
+          "checked": [
+            "NBC051_p4_c19",
+            "NBC009_p2_c10",
+            "NBC051_p12_c60",
+            "NBC051_p5_c23",
+            "NBC051_p5_c21"
+          ],
+          "context": [
+            "NBC051_p4_c19",
+            "NBC009_p2_c10",
+            "NBC051_p12_c60",
+            "NBC051_p5_c23",
+            "NBC051_p5_c21"
+          ]
+        },
+        "ms": {
+          "intent": 0.08299999899463728,
+          "embedding": 148.57189999929687,
+          "vector": 34.384100001261686,
+          "bm25": 19.345400000020163,
+          "rrf": 0.23559999863209669,
+          "retrieval": 250.84849999984726,
+          "relevance": 0.6088000009185635,
+          "context": 0.17329999900539406,
+          "http": 3398.7520999999106
+        },
+        "provider_ms": 3141.8068000002677,
+        "http_status": 200,
+        "tokens": {
+          "promptTokenCount": 1134,
+          "candidatesTokenCount": 529,
+          "totalTokenCount": 1663
+        },
+        "status": "answered",
+        "claims": [
+          {
+            "text": "The trading book includes risk positions that have no legal impediments to selling or hedging and are valued daily at fair value with changes reflected in the profit and loss account.",
+            "source_rank": 1,
+            "quote": "these risk positions are composed of instruments that meet the following minimum specifications: a) there is no legal impediment against selling or fully hedging them; and b) they are daily fair valued, with any valuation change recognized in the profit and loss account.",
+            "chunk_id": "NBC051_p4_c19",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/2024_04_12_PrakasonMarketRisk_Eng.pdf#page=4",
+            "labeled_hit": false,
+            "quote_matches": true
+          },
+          {
+            "text": "Exposures that are not assigned to the banking book must be included in the trading book.",
+            "source_rank": 2,
+            "quote": "exposures that are not assigned in the banking book must be included in the trading book.",
+            "chunk_id": "NBC009_p2_c10",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/4B7_023_338_EN_Prakas_on_Credit_Risk_for_CAR_in_Deposit_taking_Banks.pdf#page=2",
+            "labeled_hit": false,
+            "quote_matches": true
+          },
+          {
+            "text": "Trading book positions consist of on-balance sheet debt and equity instrument positions, repo/reverse repo, security borrowing and lending, derivative transactions, and foreign exchange positions.",
+            "source_rank": 3,
+            "quote": "1. total on-balance sheet trading book positions debt instruments positions / positions from repo/reverse repo and security borrowing and lending equity instruments positions. 2. total derivative transactions in the trading book derivatives linked to interest rate and debt instruments 13 derivatives linked to equity price and stock index derivatives linked to foreign exchange. 3. foreign exchange positions of all currencies.",
+            "chunk_id": "NBC051_p12_c60",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/2024_04_12_PrakasonMarketRisk_Eng.pdf#page=12",
+            "labeled_hit": false,
+            "quote_matches": true
+          },
+          {
+            "text": "Interest rate risk instruments in the trading book include fixed and floating-rate debt securities, non-convertible preference shares, convertible bonds that trade like debt securities, and interest rate derivatives such as swaps and futures.",
+            "source_rank": 4,
+            "quote": "the instruments covered under capital requirement for interest rate risk apply to the holding of positions in debt securities and other interest-rate-related instruments in the trading book including repo and reverse repo. the covered instruments include all fixed-rate and floating-rate debt securities and other instruments behaving like them including non-convertible preference shares. convertible bonds shall be treated as debt securities if they trade like debt securities. the interest rate risk measurement system shall include all interest rate derivatives recorded in the trading book",
+            "chunk_id": "NBC051_p5_c23",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/2024_04_12_PrakasonMarketRisk_Eng.pdf#page=5",
+            "labeled_hit": false,
+            "quote_matches": true
+          },
+          {
+            "text": "The trading book contains positions in debt securities, equities, and their related derivative contracts subject to specific and general market risks.",
+            "source_rank": 5,
+            "quote": "the market risk is assessed on positions in the trading book and it consists of the following two components: a) specific risk means the risk of loss in value of bank's trading book positions arising from adverse changes in prices of debt securities, equities and their related derivative contracts",
+            "chunk_id": "NBC051_p5_c21",
+            "url": "https://www.nbc.gov.kh/files/legislation/prakas/latest/en/2024_04_12_PrakasonMarketRisk_Eng.pdf#page=5",
+            "labeled_hit": false,
+            "quote_matches": true
+          }
+        ]
+      }
+    ]
+  },
+  "changed_ids": [],
+  "answer_scores": {
+    "answered": 5,
+    "unavailable": 1,
+    "answerable_coverage": 0.8333333333333334,
+    "answerable_with_labeled_citation": 0.6666666666666666,
+    "correct_abstention": 1.0,
+    "unsupported_questions_answered": 0,
+    "claims": 15,
+    "quote_match_rate": 1.0,
+    "labeled_citation_rate": 0.4,
+    "link_coverage": 1.0
+  },
+  "provider_ms": {
+    "n": 7,
+    "mean": 6936.801542857471,
+    "p50": 3141.8068000002677,
+    "p95": 31025.92999999979,
+    "max": 31025.92999999979
+  },
+  "generation_path_http_ms": {
+    "n": 7,
+    "mean": 7332.885528571361,
+    "p50": 3398.7520999999106,
+    "p95": 31307.488499998726,
+    "max": 31307.488499998726
+  },
+  "tokens": {
+    "candidatesTokenCount": 1575,
+    "promptTokenCount": 5232,
+    "totalTokenCount": 6807
+  }
+}

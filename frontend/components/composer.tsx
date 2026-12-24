@@ -43,7 +43,7 @@ export function Composer({
           rows={1}
           value={value}
           aria-label="Ask a question"
-          placeholder="Ask about an NBC regulation…"
+          placeholder="Ask about NBC regulations in English…"
           onChange={(e) => update(e.target.value)}
           onKeyDown={(e) => {
             if (
@@ -56,7 +56,7 @@ export function Composer({
             }
           }}
         />
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-2">
           <label className="limit">
             <Layers size={15} />
             Up to {limit} {limit === 1 ? "passage" : "passages"}
@@ -93,10 +93,10 @@ export function Composer({
           </Button>
         </div>
       </form>
-      <p className="notice">
-        {sample
-          ? "Sample excerpts only. Check the original documents before relying on them."
-          : "Retrieved passages only. Check the original documents for context."}
+      <p className="notice" id="search-notice">
+        {sample && "Sample collection. "}
+        Gemini receives your question and selected passages. Use public information only.
+        Check answers against the linked sources.
       </p>
     </div>
   );

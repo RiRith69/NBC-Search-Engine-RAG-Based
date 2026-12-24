@@ -11,9 +11,20 @@ Open [the interactive API](http://127.0.0.1:8000/docs) while FastAPI is running.
 }
 ```
 
-The query must contain a non-space character and may contain up to 2,000 characters. The web API accepts integer limits from 1 to 50. Five is the default. These are interface limits. Confirm them against the original retrieval workflow before using hybrid mode. They do not specify internal candidate counts, model settings or fusion parameters.
+Ask in English. The query must contain a letter or number and may contain up to 2,000 characters. The API accepts integer limits from 1 to 50. Five is the default. The optional booleans `include_context` and `generate_answer` both default to false.
 
-The response contains the original `query`, `mode`, ordered `results` and `total_results`, the count returned in this response. A zero count is a valid result.
+The response retains the original `query`, `mode`, ordered `results` and `total_results`, the count returned in this response. The `intent` field distinguishes the following cases.
+
+| Intent | Response |
+| --- | --- |
+| `greeting`, `gratitude`, `acknowledgment`, `farewell`, `out_of_scope` | Preset `message`, empty `results` and zero count. No retrieval runs. |
+| `unsupported_language` | English-only notice, empty results and zero count. No retrieval runs. |
+| `search` with matches | Ranked passages and citations. The response omits `message`. |
+| `search` without matches | A `message` suggesting a different keyword, empty `results` and zero count. |
+
+For example, “Hi, what is Bakong?” runs a search. “Hi hello” receives a greeting. The same endpoint handles both. Empty or whitespace-only queries still return HTTP 422.
+
+The language check rejects non-Latin letters, including mixed-script input, and recognizes a limited set of non-English openings in Latin script. English acronyms, accented names and document numbers remain searchable. Other Latin-script languages can pass this heuristic.
 
 | Result field | Meaning |
 | --- | --- |
@@ -26,7 +37,39 @@ The response contains the original `query`, `mode`, ordered `results` and `total
 
 Each source needs a title, ID or filename. Optional missing fields are omitted. Only the NBC root, www and web hosts are accepted for links. Use public document URLs without access tokens. Never supply file paths or connection details as citation labels. In hybrid mode, a stored PDF filename is linked using NBC's current English Prakas download path (`/files/legislation/prakas/latest/en/`). This uses the filename on the retrieved chunk; it is not an authoritative `document_id` mapping. Reconcile database IDs and filenames before relying on ID labels. URLs from the old `/download_files/legislation/prakas_eng/` path are rewritten to the current path. Stored current URLs take precedence. The official catalog is [NBC Prakas](https://www.nbc.gov.kh/en/legislation/prakas-new).
 
-Hybrid dense retrieval drops chunks whose cosine distance exceeds `0.65`, then limits BM25 contributions to the remaining dense-qualified chunks. This is a conservative starting cutoff, not a calibrated relevance guarantee; validate it against judged queries before production use. Hybrid mode also preloads BGE-M3 during API startup; the first startup may take longer while the model is downloaded and initialized, but that cost no longer blocks the first search request.
+Hybrid mode preloads BGE-M3 during API startup. The first startup may take longer while the model is downloaded and initialized.
+
+### Relevance checks
+
+The handler removes question words and checks each passage and its source metadata for at least half of the distinct topic terms. It uses word stems and selected abbreviations such as LCR. Generic words like “bank” and “loan” are insufficient when more specific terms are present. Direct Bakong and KHQR lookups require a matching product name. With no supporting matches the response keeps `intent: search` and returns the no-match message.
+
+When any passage passes the check, the browser receives the original result list. The evidence subset is used for prepared context. Shared terms can still describe different subjects. Synonyms and OCR errors can hide good matches. See the [evaluation results](09-Tests.md#retrieval-evaluation).
+
+Sample and local BM25 return positive-scoring term matches. The existing hybrid adapter drops chunks whose cosine distance exceeds `0.65`, then limits BM25 contributions to the remaining candidates. A nonempty result can still be irrelevant. RRF depends on the ranks in each candidate list. With the current weights and `k=60`, a first-place dense-only hit scores `1/61` regardless of its distance.
+
+### Prepared context
+
+To inspect evidence, run the following in PowerShell with the API running.
+
+```powershell
+$result = Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/api/v1/search -ContentType application/json -Body '{"query":"What is the liquidity coverage ratio?","top_k":5,"include_context":true}'
+$result.context
+$result.results | Where-Object { $_.rank -in $result.context.source_ranks }
+```
+
+`context.text` contains verbatim passages labeled by rank. For example, `[3]` refers to the result with `rank` equal to 3, whose metadata provides the original citation. `context.source_ranks` lists the included references. The builder ignores case and whitespace when detecting duplicate text and keeps the first copy that fits. The 12,000-character budget counts labels and separators. A passage that would overflow the budget is skipped intact. The API omits context for preset replies, no matches or when no complete passage fits.
+
+### Optional Gemini answer
+
+Set `generate_answer` to true to send the question and selected passages to Gemini. Use public information only. Set `include_context` independently to inspect the evidence. [See the full example](10-Future-LLM.md). A request with matches retains the original ranked results in all three cases.
+
+| `answer_status` | Meaning |
+| --- | --- |
+| `answered` | `answer` contains up to five objects. Each has `text`, a numeric `source_rank` matching a result, and a supporting `quote`. |
+| `insufficient_evidence` | No whole passage fits the budget or the model declined to answer. |
+| `unavailable` | Missing configuration, provider failure or invalid output. |
+
+Only `answered` includes `answer`. Requests without generation, preset replies and searches with no relevant results omit both fields. A generation failure preserves a successful search with HTTP 200.
 
 **Errors.** HTTP 422 indicates invalid input. HTTP 503 means a required resource is unavailable. HTTP 502 indicates a retrieval failure or invalid result contract. Raw exceptions stay out of responses.
 

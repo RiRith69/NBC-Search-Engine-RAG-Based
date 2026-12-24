@@ -20,7 +20,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     api = FastAPI(
         title="NBC Search Engine",
         version="1.0.0",
-        description="Retrieval only. Check /api/v1/health for the active collection.",
+        description="English NBC document search with optional cited Gemini answers.",
         lifespan=lifespan,
     )
     api.state.retrieval = RetrievalService(config)

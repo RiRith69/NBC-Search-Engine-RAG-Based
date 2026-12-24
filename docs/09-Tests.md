@@ -1,27 +1,64 @@
 # 09 · Test results and reproduction
 
-The earlier release baseline was checked on Linux with Python 3.12 and Node.js 24. Current changes were tested in the Windows workspace. Automated tests use TestClient fixtures and mocked browser responses; one manual search used the configured read-only hybrid API.
+Intent routing was checked on Windows with Python 3.13 and Node.js 22. The automated backend suite uses isolated collections and mocks. The browser suite includes a sample API integration. A separate read-only check used the configured hybrid collection.
 
 | Check | Result | What was tested |
 | --- | --- | --- |
-| Backend pytest | 35 passed | Includes startup warmup, greeting-only input, current/legacy PDF URLs, dense cutoff and the existing API tests |
+| Backend pytest | 151 passed | English replies, retrieval, answer scoring, evidence selection, prompt contents, citations, quotes, numeric checks, abstention, missing key, malformed responses, timeouts and quota errors |
 | Frontend typecheck | Passed | Strict TypeScript check |
-| Playwright with mocked REST responses | 7 passed, 1 skipped | Includes history persistence across reloads, citation links, loading, retry, settings and mobile layout |
-| Production build | Not run | Reused the already-running workspace Next.js server for browser tests |
-| Live hybrid API check | Before the fix, `hello` returned five unrelated, unreadable passages in 652 ms | Confirms the greeting false-positive and existing OCR corruption; restart the backend to verify the updated behavior |
+| Playwright | 12 passed | Eleven mocked tests including direct page links, duplicate citations, hidden text, saved chats and failures, plus one real sample API test |
+| Production build | Passed | Next.js production build with webpack |
+| Hybrid evaluation | 46 queries | Development, validation and test sets evaluated against the local read-only collection |
 | OCR corpus rebuild | Pending | Existing extracted JSON and database chunks need re-OCR and re-indexing; no local Tesseract executable is installed |
 | Document ID/source reconciliation | Pending | The tested operational-risk PDF has different IDs across extracted, cleaned, renamed, and database records; the filename link is safer than treating its current ID as authoritative |
-| Original PostgreSQL, BGE-M3 and RRF | Pending | Original project files and database access required |
+| Exact notebook parity | Pending | Requires a reviewed baseline export for comparison |
 | Windows batch launcher | Pending | The launcher itself was not tested |
 
-Backend tests emitted one deprecation warning for Starlette's HTTPX test client. Chromium was run via an externally installed executable using `CHROMIUM_PATH`. No browser binary is bundled.
+The backend suite emitted a pytest-asyncio deprecation warning. Playwright used the installed Chrome executable via `CHROMIUM_PATH`.
+
+## Live Gemini checks
+
+The automated suites use mocks for Google. Separate manual checks used the configured key, `gemini-3.1-flash-lite` and public NBC documents. Follow the [prompt walkthrough](10-Future-LLM.md) to repeat them.
+
+- Sample search for “What is the basis for loan classification?” produced an answer about repayment capacity with a matching quote from `43.pdf`, page 3.
+- A live Chrome check asked “What are the requirements for commercial bank licensing in Cambodia?” The hybrid backend returned five hits. The UI showed two generated statements and two direct NBC PDF links matching the cited results. No passage cards appeared. This verifies presentation and link mapping only.
+- The public sample exposed inconsistent behavior on “What is the minimum liquidity coverage ratio required for banks?” After adding the numeric check, the browser showed insufficient evidence. A regression test confirms that this sample question skips Gemini.
+- Hybrid search for “What is the definition of operational risk?” cited rank 2, `NBC069_p2_c6` on page 2, including the legal risk inclusion and the strategic and reputational risk exclusions. All five ranked results were identical with generation on and off. One warm, in-process FastAPI request including retrieval and Gemini took 2.91 seconds.
+
+These are functional checks. See the [paired test report](post-llm/README.md) for latency, resource use and the provisional answer-quality review. The retrieval metrics below do not measure the accuracy of generated answers.
+
+## Retrieval evaluation
+
+From `backend`, run the sample check without a database. The three hybrid commands use the configured adapter, BGE-M3 and a read-only connection. Each run retrieves once per question and compares the raw results, the API's decision to show results and the prepared context.
+
+```powershell
+python -m app.evaluate --mode sample
+python -m app.evaluate --mode hybrid
+python -m app.evaluate --mode hybrid --split validation
+python -m app.evaluate --mode hybrid --split test
+```
+
+The [datasets](../backend/evaluation) label known supporting chunk IDs or sample filenames. An empty list means no supporting passage was identified in this collection. These are small project-specific judgments based on the indexed text. Other passages could also be relevant. Recheck labels after re-indexing or changing the collection.
+
+| Set | Questions | Answerable with a labeled hit in context | False matches before → after | Precision@5 | Recall@5 | MRR@5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sample | 9 | 4/4 | 1 → 0 of 5 | 0.2000 | 1.0000 | 1.0000 |
+| Hybrid development | 22 | 12/12 | 10 → 0 of 10 | 0.3333 | 0.9583 | 0.8611 |
+| Hybrid validation | 12 | 6/6 | 6 → 0 of 6 | 0.2000 | 1.0000 | 0.9167 |
+| Hybrid test | 12 | 5/6 | 6 → 1 of 6 | 0.1667 | 0.8333 | 0.8333 |
+
+The three ranking metrics average over answerable questions only. Precision divides the number of distinct labeled matches by five, including unused slots. Recall divides it by the number of labeled passages. MRR uses the reciprocal of the first labeled match's position, or zero on a miss. The table reports prepared context. These ranking metrics were unchanged from raw search in this run. False matches count unanswerable questions that produced any result.
+
+**How the rule was chosen.** In the 2,386-chunk hybrid collection, “What is Bakong?” and the nonsense query `zyxwvutsrqp` both scored 0.016393 at rank one despite having no supporting text. The existing dense filter and RRF were left alone. A single shared word admitted four of six unsupported validation questions. After removing extra filler words we compared coverage of one third, half, two thirds and all topic terms. Half retained all 12 development hits and rejected all six unsupported validation questions. Two thirds lost two development hits. This setting should be re-evaluated on a larger independent collection.
+
+**What still fails.** The held-out test asked what a trading book includes. The desired definition (`NBC051_p2_c6`) was absent from the raw top five. The other failure involved a hotel discount on a credit card. A passage mentioned credit cards without establishing a discount. Keyword overlap helps screen results but cannot establish that a passage answers a question.
 
 ## Backend
 
-In `backend` use the same Python environment as the app. The Windows commands below use the local interpreter. On Unix use `.venv/bin/python` instead.
+In `backend` use the same Python environment as the app. The existing hybrid tests also import NumPy, pgvector and scikit-learn. Include them when preparing a fresh test environment. The Windows commands below use the local interpreter. On Unix use `.venv/bin/python` instead.
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt numpy pgvector scikit-learn
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 

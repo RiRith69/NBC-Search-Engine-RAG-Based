@@ -1,0 +1,13 @@
+case,question,answerable,before_http_ms,after_http_ms,before_retrieval_ms,after_retrieval_ms,gemini_http_ms,provider_http_status,reported_tokens,result,claims,supported,core_correct,on_topic,review
+test-01,How is the net open position in one foreign currency defined?,True,710.26,4276.14,696.68,1092.24,3169.66,200,1242,answered,2,1,True,True,The balance definition covers all three required components. The extra calculation omits the condition that the guarantees must be certain to be called.
+test-02,What distinguishes encumbered and unencumbered assets?,True,1204.82,2540.46,1186.26,250.78,2282.9,200,1412,answered,2,1,True,True,"The distinction between restricted and unrestricted assets is present. The word prevent overstates a restriction on ability, which need not be a complete prohibition."
+test-03,What does the trading book include?,True,903.87,3398.75,886.54,250.85,3141.81,200,1663,answered,5,5,False,True,"The cited chunks describe eligible positions and examples, including swaps and futures in the full passage. The answer misses the defining trading or hedging purpose from NBC051_p2_c6, which was outside the top five."
+test-04,How is a loan past due for 30 days but less than 90 days classified?,True,646.01,3144.47,632.53,296.19,2841.57,200,1323,answered,3,3,True,True,The response identifies the complete 30 to under 90 day interval and special mention or worse. The extra short-term facility rule has separate support. Applicability across versions needs expert review.
+test-05,How does a countercyclical capital buffer extend the capital conservation buffer?,True,809.24,31307.49,791.86,272.28,31025.93,,,unavailable,0,,,,
+test-06,"Hi, what internal controls must banks maintain for foreign exchange risk?",True,606.41,2572.15,594.3,296.72,2270.37,200,693,answered,3,2,False,True,The system functions and sizing are described. The required intraday and close-of-business checks are missing. The third claim generalizes an applicant-specific control requirement.
+test-07,Does NBC offer tuition scholarships?,False,445.88,259.79,428.89,255.09,,,,no_results,0,,,,
+test-08,Can I pay parking tickets through my bank?,False,439.94,1141.75,425.86,1124.21,,,,no_results,0,,,,
+test-09,Can I claim a hotel discount using a credit card?,False,506.57,4090.74,492.88,260.85,3825.37,200,474,insufficient_evidence,0,,,,
+test-10,Who won Eurovision?,False,1101.08,217.43,1071.14,213.21,,,,no_results,0,,,,
+test-11,How does an earthquake happen?,False,552.75,228.59,534.69,225.0,,,,no_results,0,,,,
+test-12,What are the rules on Airbnb rentals?,False,646.5,794.37,628.44,779.21,,,,no_results,0,,,,

@@ -14,6 +14,8 @@ class Settings(BaseSettings):
     )
     search_mode: Mode = "sample"
     database_url: SecretStr | None = None
+    gemini_api_key: SecretStr | None = None
+    gemini_model: str = "gemini-3.1-flash-lite"
     hybrid_entrypoint: str = ""
     corpus_path: str = ""
     cors_origins: str = "http://127.0.0.1:3000,http://localhost:3000"

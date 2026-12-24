@@ -13,16 +13,23 @@ from pydantic import (
 
 from .core.config import Mode
 
+Intent = Literal[
+    "greeting", "gratitude", "acknowledgment", "farewell", "out_of_scope",
+    "unsupported_language", "search",
+]
+
 
 class SearchRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
     query: str = Field(min_length=1, max_length=2000)
     top_k: StrictInt = Field(default=5, ge=1, le=50)
+    include_context: bool = Field(default=False, strict=True)
+    generate_answer: bool = Field(default=False, strict=True)
 
     @field_validator("query")
     @classmethod
     def non_blank(cls, value: str) -> str:
-        if not value.strip():
+        if not any(char.isalnum() for char in value):
             raise ValueError("A question is required.")
         return value
 
@@ -75,11 +82,28 @@ class Result(Passage):
     rank: StrictInt = Field(ge=1)
 
 
+class PreparedContext(BaseModel):
+    text: str
+    source_ranks: list[int]
+
+
+class AnswerClaim(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True, str_strip_whitespace=True)
+    text: str = Field(min_length=1, max_length=800)
+    source_rank: int = Field(ge=1)
+    quote: str = Field(min_length=1, max_length=800)
+
+
 class SearchResponse(BaseModel):
     query: str
     mode: Mode
     results: list[Result]
     total_results: int
+    intent: Intent = "search"
+    message: str | None = None
+    context: PreparedContext | None = None
+    answer: list[AnswerClaim] | None = None
+    answer_status: Literal["answered", "insufficient_evidence", "unavailable"] | None = None
 
 
 class Health(BaseModel):
