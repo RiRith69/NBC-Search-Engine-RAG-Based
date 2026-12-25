@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-25T03:35:23.582250+00:00",
+  "reviewer": "Codex reading the reference passages and citations before the final OCR prefix fix. Provisional.",
+  "judgments": {
+    "test-01": {"core_correct":true,"on_topic":true,"supported":[true,true],"reason":"The definition and the calculation preserve the guarantee conditions."},
+    "test-02": {"core_correct":true,"on_topic":true,"supported":[true],"reason":"Identifies restrictions on disposal and lists the affected actions."},
+    "test-03": {"core_correct":true,"on_topic":true,"supported":[false,true,true],"reason":"Recovers trading and hedging purposes, but the first paragraph repeats a corrupted identifier and includes a statement about banking-book allocation that requires another citation."},
+    "test-04": {"core_correct":true,"on_topic":true,"supported":[true],"reason":"Identifies the interval, classification and interest-payment condition."},
+    "test-06": {"core_correct":true,"on_topic":true,"supported":[true,true,true],"reason":"Includes both checks, scale and scope. The extra paragraph explicitly limits its scope to applicants."}
+  }
+}

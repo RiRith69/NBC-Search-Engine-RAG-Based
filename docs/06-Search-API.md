@@ -57,7 +57,7 @@ $result.context
 $result.results | Where-Object { $_.rank -in $result.context.source_ranks }
 ```
 
-`context.text` contains verbatim passages labeled by rank. For example, `[3]` refers to the result with `rank` equal to 3, whose metadata provides the original citation. `context.source_ranks` lists the included references. The builder ignores case and whitespace when detecting duplicate text and keeps the first copy that fits. The 12,000-character budget counts labels and separators. A passage that would overflow the budget is skipped intact. The API omits context for preset replies, no matches or when no complete passage fits.
+`context.text` contains the selected evidence labeled by rank. Generated hybrid requests can use [reviewed OCR corrections](../backend/app/services/reviewed_sources.json) and reranked articles from the evidence selection step. Direct retrieval retains the original text and ordering. For example, `[3]` refers to the result with `rank` equal to 3, whose metadata provides the original citation. `context.source_ranks` lists the included references. The builder ignores case and whitespace when detecting duplicate text and keeps the first copy that fits. The 12,000-character budget counts labels and separators. A passage that would overflow the budget is skipped intact. The API omits context for preset replies, no matches or when no complete passage fits.
 
 ### Optional Gemini answer
 
@@ -65,7 +65,7 @@ Set `generate_answer` to true to send the question and selected passages to Gemi
 
 | `answer_status` | Meaning |
 | --- | --- |
-| `answered` | `answer` contains up to five objects. Each has `text`, a numeric `source_rank` matching a result, and a supporting `quote`. |
+| `answered` | `answer` contains up to ten objects with optional `section` headings. Each has `text`, a numeric `source_rank` matching a result, and a supporting `quote`. |
 | `insufficient_evidence` | No whole passage fits the budget or the model declined to answer. |
 | `unavailable` | Missing configuration, provider failure or invalid output. |
 

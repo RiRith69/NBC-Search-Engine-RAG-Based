@@ -408,9 +408,38 @@ time {
   font-weight: 650;
   margin-bottom: 12px;
 }
-.answer p {
+.answer-part {
   line-height: 1.75;
-  margin-bottom: 10px;
+  margin: 0 0 14px;
+}
+.answer-part h4 {
+  font-weight: 650;
+  margin: 18px 0 5px;
+}
+.answer-part p:last-of-type {
+  display: inline;
+}
+.answer-part ul, .answer-part ol {
+  list-style: revert;
+  padding-left: 1.5em;
+  margin: 8px 0;
+}
+.answer-table, .answer-part .katex-display, .answer-part pre {
+  overflow-x: auto;
+  margin: 10px 0;
+}
+.answer-table table {
+  width: 100%;
+  font-size: 0.94rem;
+}
+.answer-table th, .answer-table td {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  text-align: left;
+}
+.answer-table th {
+  background: var(--soft);
+  font-weight: 650;
 }
 .answer a {
   color: var(--green);
@@ -420,6 +449,7 @@ time {
   text-decoration: underline;
 }
 .answer .citation {
+  margin-left: 4px;
   font-size: 13px;
   white-space: nowrap;
 }
@@ -430,18 +460,18 @@ time {
   font-size: 14px;
   font-weight: 650;
 }
-.answer li {
+.answer-sources li {
   color: var(--muted);
   font-size: 14px;
   margin-top: 8px;
 }
-.answer li a {
+.answer-sources li a {
   display: inline-flex;
   align-items: baseline;
   gap: 5px;
   max-width: 100%;
 }
-.answer li a span {
+.answer-sources li a span {
   min-width: 0;
 }
 .feedback {

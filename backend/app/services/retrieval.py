@@ -113,8 +113,11 @@ class RetrievalService:
                 if not vector_enabled(conn):
                     raise Unavailable()
                 # The existing implementation owns embedding, candidate selection, fusion and limits.
+                options = {}
+                if request.generate_answer and self.settings.hybrid_entrypoint == "app.services.hybrid:search":
+                    options["for_answer"] = True
                 rows = self.hybrid(
-                    query=request.query, top_k=request.top_k, connection=conn
+                    query=request.query, top_k=request.top_k, connection=conn, **options
                 )
                 hits = []
                 for position, row in enumerate(rows, start=1):

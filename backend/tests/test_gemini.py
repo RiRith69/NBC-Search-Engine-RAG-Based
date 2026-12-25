@@ -95,6 +95,17 @@ def test_prompt_separates_data_and_uses_only_selected_original_ranks(api, provid
     }
 
 
+def test_metadata_and_sections_preserve_page_citations(api, provider):
+    provider.return_value = reply([CLAIM | {"section": "Answer"}])
+    data = ask(api)
+    assert data["answer"][0]["section"] == "Answer"
+    body = provider.call_args.kwargs["json"]
+    evidence = json.loads(body["contents"][0]["parts"][0]["text"])["passages"][0]
+    assert evidence["page_number"] == 3
+    assert evidence["document_title"] == data["results"][0]["document_title"]
+    assert "source_url" not in evidence and "source_filename" not in evidence
+
+
 @pytest.mark.parametrize("query", ["Hi", "Thank you", "Who is Messi?", "សួស្តី"])
 def test_intent_skips_retrieval_and_model(api, provider, query):
     with patch.object(api.app.state.retrieval, "search") as search:
@@ -124,6 +135,30 @@ def test_model_abstention_keeps_source(api, provider):
     data = ask(api)
     assert data["answer_status"] == "insufficient_evidence"
     assert data["results"] and "answer" not in data
+
+
+def test_prose_refusal_is_not_counted_as_an_answer(api, provider):
+    text = "The provided regulatory documents do not state the requested figure."
+    provider.return_value = reply([CLAIM | {"text": text}])
+    assert ask(api)["answer_status"] == "insufficient_evidence"
+    provider.assert_called_once()
+
+
+def test_exact_source_text_is_recovered_after_one_citation_retry(api, provider):
+    provider.side_effect = [
+        reply([CLAIM | {"quote": "invented quotation"}]),
+        reply([CLAIM | {"quote": CLAIM["quote"].upper()}]),
+    ]
+    data = ask(api)
+    assert data["answer"][0]["quote"] == CLAIM["quote"]
+    assert provider.call_count == 2
+    assert "invented quotation" not in str(provider.call_args)
+
+
+def test_retry_cannot_bypass_grounding(api, provider):
+    provider.return_value = reply([CLAIM | {"quote": "unknown"}])
+    assert ask(api)["answer_status"] == "unavailable"
+    assert provider.call_count == 2
 
 
 def test_ratio_reference_without_value_keeps_sources_and_skips_model(api, provider):

@@ -93,6 +93,7 @@ def run(split):
     from .benchmark_resources import monitor, storage
     from .main import app
     from .services import hybrid
+    from .services.gemini import SYSTEM_PROMPT
 
     service = app.state.retrieval
     settings = service.settings
@@ -108,6 +109,7 @@ def run(split):
     report = {
         "utc": datetime.now(timezone.utc).isoformat(), "split": split, "k": K,
         "embedding_model": hybrid.EMBED_MODEL_NAME, "model": settings.gemini_model,
+        "system_prompt": SYSTEM_PROMPT,
     }
     # Observe only Gemini HTTP calls in this isolated, single-client process.
     post = httpx.post
@@ -115,15 +117,20 @@ def run(split):
 
     def track(*args, **kwargs):
         start = perf_counter()
+        usage["attempts"] = usage.get("attempts", 0) + 1
+        usage.pop("http_status", None)
         try:
             response = post(*args, **kwargs)
         finally:
-            usage["provider_ms"] = (perf_counter() - start) * 1000
+            usage["provider_ms"] = usage.get("provider_ms", 0) + (perf_counter() - start) * 1000
         usage["http_status"] = response.status_code
         if response.is_success:
             payload = response.json()
             fields = ("promptTokenCount", "candidatesTokenCount", "thoughtsTokenCount", "totalTokenCount")
-            usage["tokens"] = {k: v for k, v in payload.get("usageMetadata", {}).items() if k in fields}
+            counts = usage.setdefault("tokens", {})
+            for k, v in payload.get("usageMetadata", {}).items():
+                if k in fields:
+                    counts[k] = counts.get(k, 0) + v
         return response
 
     with local_api(app) as (client, startup), instrument(service) as capture:

@@ -1,0 +1,39 @@
+{
+  "5759prakas-liquidity-coverage-ratio-english.pdf": {
+    "document_title": "Prakas on Liquidity Coverage Ratio",
+    "prakas_no": "B7-015-349 Prokor",
+    "corrections": {
+      "NBC054_p1_c1": {
+        "page": 1, "prefix": "number p. o1s 349",
+        "text": "Number B7-015-349 Prokor. Prakas on Liquidity Coverage Ratio."
+      }
+    }
+  },
+  "2024_04_12_PrakasonMarketRisk_Eng.pdf": {
+    "document_title": "Prakas on Market Risk for Capital Adequacy Ratios in Deposit-Taking Banks and Financial Institutions",
+    "prakas_no": "B7-024-299 Prokor",
+    "corrections": {}
+  },
+  "B7_024_745_PROKOR_Prakas_on_capital_adequacy_ratios_in_Deposit_taking_Eng.pdf": {
+    "document_title": "Prakas on Capital Adequacy Ratios in Deposit-Taking Banks and Financial Institutions",
+    "prakas_no": "B7-024-745 Prokor",
+    "corrections": {
+      "NBC062_p1_c1": {
+        "page": 1, "prefix": "number 4.oal. 445 prakor",
+        "text": "Number B7-024-745 Prokor. Prakas on Capital Adequacy Ratios in Deposit-Taking Banks and Financial Institutions."
+      },
+      "NBC062_p1_c4": {
+        "page": 1, "prefix": "article 2. scope",
+        "text": "Article 2.- Scope. This Prakas is applicable to deposit-taking banks and financial institutions, hereinafter collectively referred to as Institutions or singularly as Institution, under the National Bank of Cambodia (NBC)'s supervisory authority."
+      },
+      "NBC062_p2_c5": {
+        "page": 2, "prefix": "article 3. required minimum cars",
+        "text": "The Institutions shall calculate CARs both on solo basis and on a consolidated basis where relevant. Article 3.- Required Minimum CARs. The Institutions shall monitor and maintain at all times the minimum CARs as stated in the table below. Capital Adequacy Ratios: Total Capital Ratio 15%, Tier 1 Capital Ratio 11%, CET1 Capital Ratio 8%."
+      },
+      "NBC062_p2_c6": {
+        "page": 2, "prefix": "article 4. formula",
+        "text": "Article 4.- Formula. Total Capital Ratio = Total Regulatory Capital / Total Risk-Weighted Assets. Tier 1 Capital Ratio = Tier 1 Capital / Total Risk-Weighted Assets. CET1 Capital Ratio = CET1 Capital / Total Risk-Weighted Assets. The term Total Capital Ratio used in this Prakas shall be equivalent to Solvency Ratio used in other Prakas of the NBC. The denominator of the above CARs, Total Risk-Weighted Assets, is the sum of risk-weighted assets for credit risk, market risk and operational risk."
+      }
+    }
+  }
+}

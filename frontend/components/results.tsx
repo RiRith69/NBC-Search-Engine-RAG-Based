@@ -1,4 +1,8 @@
 import { AlertCircle, ArrowUpRight, LoaderCircle, RotateCcw } from "lucide-react";
+import Markdown from "react-markdown";
+import remarkGfm from "remark-gfm";
+import remarkMath from "remark-math";
+import rehypeKatex from "rehype-katex";
 import { type Passage, type SearchResult, type Turn } from "@/lib/api";
 import { Button } from "./ui/button";
 
@@ -43,25 +47,39 @@ function Answer({ response }: { response: SearchResult }) {
       source.href ? item.href === source.href : !item.href && item.label === source.label,
     );
     if (index < 0) index = sources.push(source) - 1;
-    return { text: claim.text, number: index + 1, ...source };
+    return { text: claim.text, section: claim.section, number: index + 1, ...source };
   });
 
   return (
     <div className="answer">
       <h2>AI-generated answer</h2>
-      {statements.map(({ text, number, href, label }, i) => (
-        <p key={i}>
-          {text}{" "}
+      {statements.map(({ text, section, number, href, label }, i) => (
+        <div key={i} className="answer-part">
+          {section && section !== "Answer" && section !== statements[i-1]?.section && (
+            <h4>{section}</h4>
+          )}
+          <Markdown
+            skipHtml
+            remarkPlugins={[remarkGfm, remarkMath]}
+            rehypePlugins={[[rehypeKatex, { trust: false, maxExpand: 200, maxSize: 8 }]]}
+            disallowedElements={["img", "a", "input", "script", "iframe"]}
+            unwrapDisallowed
+            components={{
+              table: ({ children }) => (
+                <div className="answer-table"><table>{children}</table></div>
+              ),
+            }}
+          >{text}</Markdown>
           {href && (
             <a href={href} target="_blank" rel="noopener noreferrer"
               aria-label={`Source ${number}, ${label}`} className="citation">
               [{number}]
             </a>
           )}
-        </p>
+        </div>
       ))}
       <h3>Sources</h3>
-      <ol>
+      <ol className="answer-sources">
         {sources.map(({ href, label }, i) => (
           <li key={href ?? label}>
             {href ? (

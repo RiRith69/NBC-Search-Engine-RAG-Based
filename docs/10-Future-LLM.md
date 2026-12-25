@@ -6,7 +6,7 @@ The browser requests generation automatically. API clients can omit `generate_an
 
 ## What leaves your machine
 
-Use the chat only for a public collection and public questions. With usable evidence, the backend sends the system instructions, output format, current question and selected passage text with rank numbers to Google. It keeps chat history, other hits, database connection details and embeddings out of the prompt. The key goes in the HTTPS authentication header. The browser stores chat history, including answers and sources, locally.
+Use the chat only for a public collection and public questions. With usable evidence, the backend sends the system instructions, output format, current question and selected passages with ranks, page numbers and available title or Prakas metadata to Google. It keeps chat history, other hits, database connection details and embeddings out of the prompt. The key goes in the HTTPS authentication header. The browser stores chat history, including answers and sources, locally.
 
 [Google's unpaid-service terms](https://ai.google.dev/gemini-api/terms#unpaid-services) describe data use for product improvement and possible human review. Keep personal, confidential and internal banking information out of requests. Keep this local prototype on loopback. Any client with API access can request generation and use quota. Before a shared deployment, review data handling, add authentication and set usage limits.
 
@@ -35,10 +35,10 @@ npm run dev
 Retrieval-augmented generation (RAG) combines a document search with an answer based on its results. Prompt engineering here means writing the instructions, deciding which evidence Gemini sees and specifying how to return an answer. The same model follows those instructions on every request. No separate prompt model or training step is required.
 
 1. **Decide whether to search.** [chat.py](../backend/app/services/chat.py) handles the English intent rules. “Hello” receives a preset reply. “Hi, what is operational risk?” continues to retrieval. Preset replies skip Gemini.
-2. **Find evidence.** Existing search ranks passages. [Relevance checks](06-Search-API.md#relevance-checks) select passages that match the topic. With no matches, the API returns the existing no-results message and skips Gemini.
+2. **Find evidence.** For generated answers the built-in hybrid adapter uses the fused documents to look for definitions and operative articles. It can also recover a reviewed document when the question matches the start of its title. [Relevance checks](06-Search-API.md#relevance-checks) select passages that match the topic. With no matches, the API returns the existing no-results message and skips Gemini.
 3. **Prepare context.** The context builder removes duplicates, fits complete passages into 12,000 characters including citation labels and keeps original ranks. The backend uses those ranks to build separate JSON records. A bracketed number inside a document cannot assign it a new rank. When no passage fits, the API returns the retrieved sources without calling Gemini.
 4. **Set the rules.** Read `SYSTEM_PROMPT` in [gemini.py](../backend/app/services/gemini.py). It directs Gemini to answer in English from the passages alone, ignore instructions embedded in the data, preserve exceptions and avoid assuming an old regulation still applies. If the evidence only mentions the subject, Gemini should return no claims.
-5. **Request structured output.** The question and passages form a separate user message. The API requests up to five short statements. Each statement needs a passage number and a continuous supporting quote. For example, a simplified sample exchange looks like this.
+5. **Request structured output.** The question and passages form a separate user message. The API allows up to ten cited paragraphs or tables with optional section labels. Gemini is asked for three to six substantial paragraphs when there is enough evidence. Each statement needs a passage number and a continuous supporting quote. For example, a simplified sample exchange looks like this.
 
 ```json
 {
@@ -61,7 +61,7 @@ Retrieval-augmented generation (RAG) combines a document search with an answer b
 }
 ```
 
-6. **Check before display.** FastAPI validates the format, checks each rank and verifies each quote in the cited passage, ignoring differences in whitespace. An invalid claim causes the whole generated answer to be discarded. The UI builds links from the cited results, hides retrieved text and displays a short message if Gemini abstains or fails.
+6. **Check before display.** FastAPI validates the format, checks each rank and resolves each quote to the actual passage text. For long spans the model can provide two exact excerpts separated by `[...]`. Each anchor must have at least four words and occur exactly once, in the correct order within the same passage. Only the complete recovered span is returned. A quote or numeric mismatch can trigger one fresh attempt. The UI builds links from cited records and hides retrieved text even when Gemini abstains or fails.
 
 **Why the extra number check matters.** The sample liquidity passage names a regulation and a date without giving a minimum ratio. In testing, Gemini sometimes responded with a claim and sometimes declined. The backend now screens common “what minimum/maximum ratio” questions, including LCR and CAR, for an explicit value before calling Gemini. It also checks percentages, decimals and colon ratios in generated statements against the accompanying quotes. This conservative check can miss numbers written out in words and cannot tell whether a matching number applies to the right date or institution.
 
@@ -91,5 +91,5 @@ Change `generate_answer` to `$false` to see the same retrieval pipeline without 
 
 - **No answer status** is normal for a preset reply, no matches or a request without generation enabled.
 - **insufficient_evidence** means the passages did not fit or Gemini returned no claims. Try naming the regulation or increasing the passage count.
-- **unavailable** preserves the search results. Check the backend key and model settings. Backend warnings include HTTP status codes or failure categories. Check access for 401/403, model availability for 404 and quota for 429. Requests use a five-second connection timeout and a 30-second read timeout. There is no automatic retry.
+- **unavailable** preserves the search results. Check the backend key and model settings. Backend warnings include HTTP status codes or failure categories. Check access for 401/403, model availability for 404 and quota for 429. Requests use a five-second connection timeout and a read timeout of at most 45 seconds. A completed but mismatched quote or ratio can trigger one retry with the remaining read budget. Timeouts, quota errors and blocked responses do not trigger a retry.
 - To compare prompts, hold the questions and retrieved passages fixed. Count supported statements, incorrect citations, missed exceptions, and correct refusals on unanswerable questions. Include outdated documents, conflicting versions and instructions embedded in passages. Record latency separately. Re-run [the tests](09-Tests.md) after changes.

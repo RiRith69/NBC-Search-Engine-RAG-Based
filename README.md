@@ -1,6 +1,6 @@
 # NBC Search Engine
 
-Ask an English question about National Bank of Cambodia documents. The chat displays a Gemini answer with links to the cited NBC pages. See [Gemini setup](docs/10-Future-LLM.md) and [measured results before and after generation](docs/post-llm/README.md).
+Ask an English question about National Bank of Cambodia documents. The chat displays a structured Gemini answer with direct citations. See [Gemini setup](docs/10-Future-LLM.md), [the original generation benchmark](docs/post-llm/README.md) and [the answer optimization comparison](docs/optimized/README.md).
 
 **Start in sample mode.** The included BM25 engine searches four historical excerpts. Chat answers require `GEMINI_API_KEY` in `backend/.env`. The retrieval-only API works without a key. Chat sends the question and selected evidence to Google. Use only public questions and public collections. Verify answers against current regulations.
 

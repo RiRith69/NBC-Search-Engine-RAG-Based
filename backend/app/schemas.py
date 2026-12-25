@@ -89,9 +89,13 @@ class PreparedContext(BaseModel):
 
 class AnswerClaim(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True, str_strip_whitespace=True)
-    text: str = Field(min_length=1, max_length=800)
+    section: Literal[
+        "Answer", "Scope", "Definition", "Requirements", "Explanation",
+        "Calculation", "Conditions", "Exceptions", "Comparison", "Limitations",
+    ] | None = None
+    text: str = Field(min_length=1, max_length=1400)
     source_rank: int = Field(ge=1)
-    quote: str = Field(min_length=1, max_length=800)
+    quote: str = Field(min_length=1, max_length=1800)
 
 
 class SearchResponse(BaseModel):

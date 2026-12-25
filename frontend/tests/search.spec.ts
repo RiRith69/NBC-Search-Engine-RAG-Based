@@ -258,6 +258,34 @@ test("only cited pages are listed, with duplicates merged and ranks mapped corre
   await expect(page.locator(".turn")).not.toContainText(/Uncited|Quoted source/);
 });
 
+test("detailed answers render tables, lists and math with only trusted links", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.route("**/api/v1/search", (route) => route.fulfill({
+    json: {
+      ...answered,
+      answer: [
+        { ...answered.answer[0], section: "Answer", text: "**Fixture rule** applies." },
+        { ...answered.answer[0], section: "Requirements", text: "| Measure | Value |\n|---|---|\n| Example | 15% |" },
+        { ...answered.answer[0], section: "Requirements", text: "- First\n- Second" },
+        { ...answered.answer[0], section: "Calculation", text: "Use $a/b$ [bad](https://example.org) ![x](https://example.org/image) <img src=x>" },
+      ],
+    },
+  }));
+  await open(page);
+  await ask(page).fill("loan");
+  await send(page).click();
+  const answer = page.locator(".answer");
+  await expect(answer.locator("strong")).toHaveText("Fixture rule");
+  await expect(answer.locator("h4")).toHaveText(["Requirements", "Calculation"]);
+  await expect(answer.locator("td")).toHaveText(["Example", "15%"]);
+  await expect(answer.locator("ul li")).toHaveCount(2);
+  await expect(answer.locator(".katex")).toBeVisible();
+  await expect(answer.locator("img, a[href*='example.org']")).toHaveCount(0);
+  await expect(answer.locator(".citation")).toHaveCount(4);
+  await expect(answer.locator(".answer-sources a")).toHaveCount(1);
+  expect(await answer.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+});
+
 test("unsafe source URLs cannot turn into clickable citations", async ({ page }) => {
   await page.route("**/api/v1/search", (route) => route.fulfill({
     json: { ...answered, results: [{ ...mock, source_url: "https://nbc.gov.kh.example.org/" }] },

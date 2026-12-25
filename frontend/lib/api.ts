@@ -35,7 +35,7 @@ export type SearchResult = {
     | "search";
   context?: { text: string; source_ranks: number[] };
   answer_status?: "answered" | "insufficient_evidence" | "unavailable";
-  answer?: { text: string; source_rank: number; quote: string }[];
+  answer?: { section?: string; text: string; source_rank: number; quote: string }[];
   message?: string;
 };
 export type Turn = {
@@ -71,6 +71,7 @@ export function isSearchResult(value: unknown): value is SearchResult {
         data.answer.every(
           (claim) =>
             typeof claim?.text === "string" &&
+            (claim.section === undefined || typeof claim.section === "string") &&
             typeof claim.quote === "string" &&
             data.results?.some((hit) => hit.rank === claim.source_rank),
         )

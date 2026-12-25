@@ -340,7 +340,7 @@ def rrf_fuse(
     return ranked[:top_k]
 
 
-def search(*, query: str, top_k: int, connection) -> list[dict[str, Any]]:
+def search(*, query: str, top_k: int, connection, for_answer=False) -> list[dict[str, Any]]:
     """Entrypoint called by app.services.retrieval via HYBRID_ENTRYPOINT."""
     if not isinstance(query, str) or not query.strip():
         raise ValueError("Query must be a non-empty string.")
@@ -374,6 +374,10 @@ def search(*, query: str, top_k: int, connection) -> list[dict[str, Any]]:
         result for result in keyword_results if result["id"] in dense_candidate_ids
     ]
     fused = rrf_fuse(dense_results, keyword_results, k=RRF_K, top_k=int(top_k))
+    if for_answer:
+        from .evidence import enrich
+
+        fused = enrich(query, fused, connection)
 
     output: list[dict[str, Any]] = []
     for rank, item in enumerate(fused, start=1):
@@ -396,7 +400,8 @@ def search(*, query: str, top_k: int, connection) -> list[dict[str, Any]]:
             "page_number": page_number,
             "source_filename": source_filename,
             "source_url": source_url,
-            "rrf_score": float(item["rrf_score"]),
+            "rrf_score": item.get("rrf_score"),
+            "document_title": item.get("document_title"),
         }
         output.append(record)
     return output

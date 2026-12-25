@@ -20,10 +20,13 @@ loan loans commercial
 """.split())
 
 # Recognize a few common NBC abbreviations even when a passage spells them out.
-_ALIASES = {
-    "national bank of cambodia": "nbc",
+RATIO_ALIASES = {
     "liquidity coverage ratio": "lcr",
     "capital adequacy ratio": "car",
+}
+_ALIASES = {
+    **RATIO_ALIASES,
+    "national bank of cambodia": "nbc",
     "high quality liquid assets": "hqla",
     "kh qr": "khqr",
 }

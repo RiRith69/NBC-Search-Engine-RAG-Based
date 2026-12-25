@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-25T03:47:57.504324+00:00",
+  "reviewer": "Codex reading generated paragraphs against the labeled core facts and full cited passages. Provisional, no independent domain review.",
+  "judgments": {
+    "test-01": {
+      "core_correct": true, "on_topic": true, "supported": [true, true],
+      "reason": "The definition includes all three types of balances. The calculation preserves the two guarantee conditions and excludes swap principals already in the spot position."
+    },
+    "test-02": {
+      "core_correct": true, "on_topic": true, "supported": [true, false],
+      "reason": "The core distinction concerns restrictions on free disposal. The added example broadens one reporting item into a general eligibility condition and narrows its issuer restriction to the bank itself."
+    },
+    "test-03": {
+      "core_correct": true, "on_topic": true, "supported": [true, true, true, true],
+      "reason": "The retrieved definition covers both trading and hedging intent. The instrument criteria, reporting categories and derivative examples appear in the full cited passages. Parts of paragraphs 2 and 4 require reading beyond the quoted substring. This is a passage-level score."
+    },
+    "test-04": {
+      "core_correct": true, "on_topic": true, "supported": [false],
+      "reason": "The question's classification, interval and interest-payment condition are present. The word generally weakens the mandatory classification in the reference, so the paragraph fails the stricter qualification check."
+    },
+    "test-06": {
+      "core_correct": true, "on_topic": true, "supported": [true, true, true],
+      "reason": "Covers both forms of risk, required controls, timing and sizing. The third paragraph now scopes the additional duties to applicants."
+    }
+  }
+}

@@ -4,9 +4,9 @@ Intent routing was checked on Windows with Python 3.13 and Node.js 22. The autom
 
 | Check | Result | What was tested |
 | --- | --- | --- |
-| Backend pytest | 151 passed | English replies, retrieval, answer scoring, evidence selection, prompt contents, citations, quotes, numeric checks, abstention, missing key, malformed responses, timeouts and quota errors |
+| Backend pytest | 167 passed | English replies, retrieval, answer scoring, evidence selection, corrected OCR, structured paragraphs, citation anchors, numeric checks, failures and run comparison |
 | Frontend typecheck | Passed | Strict TypeScript check |
-| Playwright | 12 passed | Eleven mocked tests including direct page links, duplicate citations, hidden text, saved chats and failures, plus one real sample API test |
+| Playwright | 13 passed | Twelve mocked tests including headings, tables, math, direct links, duplicate citations, hidden text, saved chats and failures, plus one real sample API test |
 | Production build | Passed | Next.js production build with webpack |
 | Hybrid evaluation | 46 queries | Development, validation and test sets evaluated against the local read-only collection |
 | OCR corpus rebuild | Pending | Existing extracted JSON and database chunks need re-OCR and re-indexing; no local Tesseract executable is installed |
@@ -22,7 +22,8 @@ The automated suites use mocks for Google. Separate manual checks used the confi
 
 - Sample search for “What is the basis for loan classification?” produced an answer about repayment capacity with a matching quote from `43.pdf`, page 3.
 - A live Chrome check asked “What are the requirements for commercial bank licensing in Cambodia?” The hybrid backend returned five hits. The UI showed two generated statements and two direct NBC PDF links matching the cited results. No passage cards appeared. This verifies presentation and link mapping only.
-- The public sample exposed inconsistent behavior on “What is the minimum liquidity coverage ratio required for banks?” After adding the numeric check, the browser showed insufficient evidence. A regression test confirms that this sample question skips Gemini.
+- The public sample lacks a ratio value for “What is the minimum liquidity coverage ratio required for banks?” A regression test confirms that the sample still skips Gemini when evidence is missing.
+- In hybrid mode, the same question previously missed Article 4 because the passage uses “at least”. After the change, a live Chrome check with five passages ranked `NBC054_p2_c7` first. The browser showed 100% from 1 January 2020 with an inline citation and a source link to page 2. The live API also answered “What is the minimum LCR?” with one passage. The automated tests use different percentages to check that the value comes from the passage.
 - Hybrid search for “What is the definition of operational risk?” cited rank 2, `NBC069_p2_c6` on page 2, including the legal risk inclusion and the strategic and reputational risk exclusions. All five ranked results were identical with generation on and off. One warm, in-process FastAPI request including retrieval and Gemini took 2.91 seconds.
 
 These are functional checks. See the [paired test report](post-llm/README.md) for latency, resource use and the provisional answer-quality review. The retrieval metrics below do not measure the accuracy of generated answers.

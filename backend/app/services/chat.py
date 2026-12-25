@@ -34,13 +34,19 @@ def handle_query(
         checked.answer_status = "insufficient_evidence"
         return checked
 
-    # Preserve original ranks and keep unrelated results and metadata out of the prompt.
-    passages = {
-        hit.rank: hit.chunk_text
-        for hit in checked.results
-        if hit.rank in context.source_ranks
-    }
-    claims = generate_answer(retrieval_service.settings, request.query, passages)
+    # Only pass public citation fields. Keep filenames, URLs and search scores local.
+    selected = [hit for hit in checked.results if hit.rank in context.source_ranks]
+    passages = {hit.rank: hit.chunk_text for hit in selected}
+    metadata = {}
+    for hit in selected:
+        fields = hit.model_dump(include={"document_title", "page_number"}, exclude_none=True)
+        # Hybrid OCR numbers are unreliable unless the source was reviewed.
+        if hit.prakas_no and (hit.document_title or checked.mode != "hybrid"):
+            fields["prakas_no"] = hit.prakas_no
+        metadata[hit.rank] = fields
+    claims = generate_answer(
+        retrieval_service.settings, request.query, passages, metadata=metadata
+    )
     if claims is None:
         checked.answer_status = "unavailable"
     elif not claims:
