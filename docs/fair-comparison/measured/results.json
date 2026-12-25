@@ -1,0 +1,1777 @@
+{
+  "utc": "2026-12-25T06:06:25.007865+00:00",
+  "k": 5,
+  "storage": {
+    "chunks": 2386,
+    "documents": 77,
+    "dimensions": 1024,
+    "database_bytes": 24605155,
+    "table_bytes": 16515072,
+    "index_bytes": 131072,
+    "total_relation_bytes": 16646144,
+    "index_methods": [
+      "btree"
+    ]
+  },
+  "queries": {
+    "development-01": {
+      "query": "What does business day mean for check clearing?",
+      "relevant": [
+        "NBC013_p3_c10",
+        "NBC014_p2_c10"
+      ]
+    },
+    "development-02": {
+      "query": "Why create a clearing house for US dollar checks?",
+      "relevant": [
+        "NBC013_p1_c2"
+      ]
+    },
+    "development-03": {
+      "query": "What is foreign exchange risk?",
+      "relevant": [
+        "NBC031_p7_c25"
+      ]
+    },
+    "development-04": {
+      "query": "What is the purpose of the Prakas on foreign exchange risk?",
+      "relevant": [
+        "NBC031_p7_c24"
+      ]
+    },
+    "development-05": {
+      "query": "What is the denominator of the liquidity coverage ratio?",
+      "relevant": [
+        "NBC054_p2_c8"
+      ]
+    },
+    "development-06": {
+      "query": "How do reserve requirements support monetary policy and supervision?",
+      "relevant": [
+        "NBC040_p3_c10",
+        "NBC056_p2_c9",
+        "NBC064_p2_c10",
+        "NBC066_p2_c9"
+      ]
+    },
+    "development-07": {
+      "query": "When does the reserve maintenance period start?",
+      "relevant": [
+        "NBC040_p4_c16",
+        "NBC056_p3_c15",
+        "NBC064_p3_c16",
+        "NBC066_p3_c15"
+      ]
+    },
+    "development-08": {
+      "query": "How are total net cash outflows calculated?",
+      "relevant": [
+        "NBC054_p3_c12",
+        "NBC054_p10_c31"
+      ]
+    },
+    "development-09": {
+      "query": "What is the definition of operational risk?",
+      "relevant": [
+        "NBC069_p2_c6"
+      ]
+    },
+    "development-10": {
+      "query": "What minimum LCR applies from January 2020?",
+      "relevant": [
+        "NBC054_p2_c7"
+      ]
+    },
+    "development-11": {
+      "query": "How often must an institution submit the LCR report?",
+      "relevant": [
+        "NBC054_p4_c18"
+      ]
+    },
+    "development-12": {
+      "query": "How are loans past due by 360 days or more classified?",
+      "relevant": [
+        "NBC039_p5_c18",
+        "NBC002_p7_c30"
+      ]
+    },
+    "development-13": {
+      "query": "What is Bakong?",
+      "relevant": []
+    },
+    "development-14": {
+      "query": "What is KHQR?",
+      "relevant": []
+    },
+    "development-15": {
+      "query": "Bitcoin mining",
+      "relevant": []
+    },
+    "development-16": {
+      "query": "zyxwvutsrqp",
+      "relevant": []
+    },
+    "development-17": {
+      "query": "What is photosynthesis?",
+      "relevant": []
+    },
+    "development-18": {
+      "query": "Who wrote Hamlet?",
+      "relevant": []
+    },
+    "development-19": {
+      "query": "How does student loan forgiveness work?",
+      "relevant": []
+    },
+    "development-20": {
+      "query": "What is Ethereum?",
+      "relevant": []
+    },
+    "development-21": {
+      "query": "How do volcanoes erupt?",
+      "relevant": []
+    },
+    "development-22": {
+      "query": "What cashback does NBC offer?",
+      "relevant": []
+    },
+    "validation-01": {
+      "query": "How does NBC define cryptoassets?",
+      "relevant": [
+        "NBC057_p2_c7"
+      ]
+    },
+    "validation-02": {
+      "query": "What is the purpose of the cryptoasset activity regulation?",
+      "relevant": [
+        "NBC057_p1_c3"
+      ]
+    },
+    "validation-03": {
+      "query": "Explain market risk.",
+      "relevant": [
+        "NBC051_p2_c6"
+      ]
+    },
+    "validation-04": {
+      "query": "What is the classification of an overdraft after 360 days of account inactivity?",
+      "relevant": [
+        "NBC039_p1_c17"
+      ]
+    },
+    "validation-05": {
+      "query": "How is the internal loss multiplier used to calculate the operational risk capital requirement?",
+      "relevant": [
+        "NBC069_p3_c13"
+      ]
+    },
+    "validation-06": {
+      "query": "What is the risk-weighted asset formula for operational risk?",
+      "relevant": [
+        "NBC069_p3_c12"
+      ]
+    },
+    "validation-07": {
+      "query": "Do NBC credit cards earn airline miles?",
+      "relevant": []
+    },
+    "validation-08": {
+      "query": "How do I report a phishing email?",
+      "relevant": []
+    },
+    "validation-09": {
+      "query": "What is Dogecoin?",
+      "relevant": []
+    },
+    "validation-10": {
+      "query": "How far away is the moon?",
+      "relevant": []
+    },
+    "validation-11": {
+      "query": "How do I install Slack?",
+      "relevant": []
+    },
+    "validation-12": {
+      "query": "How does a telescope work?",
+      "relevant": []
+    },
+    "test-01": {
+      "query": "How is the net open position in one foreign currency defined?",
+      "relevant": [
+        "NBC031_p7_c25"
+      ]
+    },
+    "test-02": {
+      "query": "What distinguishes encumbered and unencumbered assets?",
+      "relevant": [
+        "NBC047_p2_c9"
+      ]
+    },
+    "test-03": {
+      "query": "What does the trading book include?",
+      "relevant": [
+        "NBC051_p2_c6"
+      ]
+    },
+    "test-04": {
+      "query": "How is a loan past due for 30 days but less than 90 days classified?",
+      "relevant": [
+        "NBC039_p4_c13"
+      ]
+    },
+    "test-05": {
+      "query": "How does a countercyclical capital buffer extend the capital conservation buffer?",
+      "relevant": [
+        "NBC006_p6_c32"
+      ]
+    },
+    "test-06": {
+      "query": "Hi, what internal controls must banks maintain for foreign exchange risk?",
+      "relevant": [
+        "NBC031_p8_c26"
+      ]
+    },
+    "test-07": {
+      "query": "Does NBC offer tuition scholarships?",
+      "relevant": []
+    },
+    "test-08": {
+      "query": "Can I pay parking tickets through my bank?",
+      "relevant": []
+    },
+    "test-09": {
+      "query": "Can I claim a hotel discount using a credit card?",
+      "relevant": []
+    },
+    "test-10": {
+      "query": "Who won Eurovision?",
+      "relevant": []
+    },
+    "test-11": {
+      "query": "How does an earthquake happen?",
+      "relevant": []
+    },
+    "test-12": {
+      "query": "What are the rules on Airbnb rentals?",
+      "relevant": []
+    }
+  },
+  "rounds": 3,
+  "device": "cpu",
+  "cached_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "model_files": {
+    "pytorch_model.bin": 2271145830
+  },
+  "column_bytes": {
+    "vectors": 9782600,
+    "keyword": 1540296
+  },
+  "rankings": {
+    "test-07": {
+      "dense": [
+        "NBC038_p5_c22",
+        "NBC038_p6_c24",
+        "NBC038_p5_c19",
+        "NBC077_p1_c9",
+        "NBC026_p2_c5"
+      ],
+      "rules": [
+        "NBC002_p23_c133",
+        "NBC038_p5_c22",
+        "NBC038_p6_c24",
+        "NBC038_p5_c19",
+        "NBC077_p1_c9"
+      ],
+      "rrf": [
+        "NBC002_p23_c133",
+        "NBC038_p5_c22",
+        "NBC038_p6_c24",
+        "NBC038_p5_c19",
+        "NBC077_p1_c9"
+      ],
+      "bm25": [
+        "NBC057_p6_c32",
+        "NBC037_p1_c2",
+        "NBC043_p8_c24",
+        "NBC045_p2_c8",
+        "NBC029_p1_c3"
+      ]
+    },
+    "development-18": {
+      "bm25": [],
+      "dense": [
+        "NBC050_p1_c65",
+        "NBC069_p6_c30"
+      ],
+      "rrf": [
+        "NBC050_p1_c65",
+        "NBC069_p6_c30"
+      ],
+      "rules": [
+        "NBC050_p1_c65",
+        "NBC069_p6_c30"
+      ]
+    },
+    "development-15": {
+      "rules": [
+        "NBC057_p3_c13",
+        "NBC057_p6_c38",
+        "NBC057_p5_c26",
+        "NBC057_p4_c22",
+        "NBC057_p1_c14"
+      ],
+      "bm25": [
+        "NBC009_p1_c51"
+      ],
+      "rrf": [
+        "NBC057_p3_c13",
+        "NBC057_p6_c38",
+        "NBC057_p5_c26",
+        "NBC057_p4_c22",
+        "NBC057_p1_c14"
+      ],
+      "dense": [
+        "NBC057_p3_c13",
+        "NBC057_p6_c38",
+        "NBC057_p5_c26",
+        "NBC057_p4_c22",
+        "NBC057_p1_c14"
+      ]
+    },
+    "development-19": {
+      "bm25": [
+        "NBC035_p24_c90",
+        "NBC035_p1_c89",
+        "NBC016_p1_c2",
+        "NBC076_p4_c13",
+        "NBC016_p2_c5"
+      ],
+      "rules": [
+        "NBC039_p7_c30",
+        "NBC039_p3_c8",
+        "NBC039_p6_c27",
+        "NBC046_p4_c15",
+        "NBC073_p11_c45"
+      ],
+      "rrf": [
+        "NBC039_p7_c30",
+        "NBC039_p3_c8",
+        "NBC039_p6_c27",
+        "NBC046_p4_c15",
+        "NBC073_p11_c45"
+      ],
+      "dense": [
+        "NBC039_p4_c13",
+        "NBC039_p4_c10",
+        "NBC039_p7_c30",
+        "NBC034_p5_c26",
+        "NBC039_p3_c9"
+      ]
+    },
+    "validation-03": {
+      "bm25": [
+        "NBC002_p9_c44",
+        "NBC051_p5_c21",
+        "NBC051_p4_c20",
+        "NBC051_p3_c14",
+        "NBC050_p1_c51"
+      ],
+      "dense": [
+        "NBC051_p5_c21",
+        "NBC051_p2_c6",
+        "NBC050_p22_c79",
+        "NBC051_p3_c15",
+        "NBC050_p16_c66"
+      ],
+      "rules": [
+        "NBC051_p1_c1",
+        "NBC051_p6_c25",
+        "NBC051_p7_c31",
+        "NBC051_p7_c32",
+        "NBC051_p7_c36"
+      ],
+      "rrf": [
+        "NBC051_p5_c21",
+        "NBC051_p2_c6",
+        "NBC051_p3_c15",
+        "NBC051_p1_c7",
+        "NBC051_p4_c20"
+      ]
+    },
+    "validation-10": {
+      "bm25": [
+        "NBC042_p2_c4",
+        "NBC050_p26_c90"
+      ],
+      "rules": [
+        "NBC050_p26_c90",
+        "NBC069_p15_c54",
+        "NBC069_p7_c32",
+        "NBC069_p6_c30",
+        "NBC050_p21_c75"
+      ],
+      "dense": [
+        "NBC069_p15_c54",
+        "NBC069_p7_c32",
+        "NBC069_p6_c30",
+        "NBC050_p21_c75",
+        "NBC050_p1_c63"
+      ],
+      "rrf": [
+        "NBC050_p26_c90",
+        "NBC069_p15_c54",
+        "NBC069_p7_c32",
+        "NBC069_p6_c30",
+        "NBC050_p21_c75"
+      ]
+    },
+    "development-16": {
+      "rrf": [
+        "NBC050_p20_c73",
+        "NBC078_p5_c11",
+        "NBC069_p22_c68",
+        "NBC069_p15_c54",
+        "NBC050_p14_c60"
+      ],
+      "dense": [
+        "NBC050_p20_c73",
+        "NBC078_p5_c11",
+        "NBC069_p22_c68",
+        "NBC069_p15_c54",
+        "NBC050_p14_c60"
+      ],
+      "rules": [
+        "NBC050_p20_c73",
+        "NBC078_p5_c11",
+        "NBC069_p22_c68",
+        "NBC069_p15_c54",
+        "NBC050_p14_c60"
+      ],
+      "bm25": []
+    },
+    "development-01": {
+      "rrf": [
+        "NBC013_p3_c10",
+        "NBC014_p2_c10",
+        "NBC014_p3_c14",
+        "NBC013_p4_c12",
+        "NBC014_p3_c12"
+      ],
+      "bm25": [
+        "NBC014_p2_c10",
+        "NBC013_p3_c10",
+        "NBC013_p4_c12",
+        "NBC014_p3_c14",
+        "NBC014_p3_c12"
+      ],
+      "dense": [
+        "NBC013_p3_c10",
+        "NBC014_p2_c10",
+        "NBC013_p1_c2",
+        "NBC014_p3_c14",
+        "NBC014_p1_c23"
+      ],
+      "rules": [
+        "NBC013_p3_c10",
+        "NBC014_p2_c10",
+        "NBC014_p3_c14",
+        "NBC013_p4_c12",
+        "NBC014_p3_c12"
+      ]
+    },
+    "validation-05": {
+      "bm25": [
+        "NBC069_p3_c13",
+        "NBC050_p10_c55",
+        "NBC050_p5_c27",
+        "NBC050_p4_c21",
+        "NBC050_p5_c25"
+      ],
+      "dense": [
+        "NBC069_p3_c13",
+        "NBC051_p8_c38",
+        "NBC069_p3_c12",
+        "NBC051_p7_c30",
+        "NBC050_p2_c7"
+      ],
+      "rrf": [
+        "NBC069_p3_c13",
+        "NBC050_p4_c21",
+        "NBC069_p3_c12",
+        "NBC050_p10_c55",
+        "NBC069_p3_c14"
+      ],
+      "rules": [
+        "NBC069_p3_c13",
+        "NBC050_p4_c21",
+        "NBC069_p3_c12",
+        "NBC050_p10_c55",
+        "NBC069_p3_c14"
+      ]
+    },
+    "development-02": {
+      "dense": [
+        "NBC013_p1_c2",
+        "NBC013_p11_c42",
+        "NBC014_p1_c2",
+        "NBC013_p1_c1",
+        "NBC013_p13_c44"
+      ],
+      "rules": [
+        "NBC013_p1_c2",
+        "NBC013_p11_c42",
+        "NBC013_p1_c1",
+        "NBC013_p1_c45",
+        "NBC013_p13_c44"
+      ],
+      "bm25": [
+        "NBC013_p1_c2",
+        "NBC013_p11_c42",
+        "NBC013_p1_c1",
+        "NBC013_p1_c3",
+        "NBC013_p1_c47"
+      ],
+      "rrf": [
+        "NBC013_p1_c2",
+        "NBC013_p11_c42",
+        "NBC013_p1_c1",
+        "NBC013_p1_c45",
+        "NBC013_p13_c44"
+      ]
+    },
+    "development-03": {
+      "dense": [
+        "NBC031_p7_c25",
+        "NBC050_p10_c53",
+        "NBC050_p10_c52",
+        "NBC050_p10_c55",
+        "NBC050_p30_c101"
+      ],
+      "rules": [
+        "NBC050_p10_c52",
+        "NBC031_p7_c25",
+        "NBC051_p8_c42",
+        "NBC050_p10_c55",
+        "NBC050_p1_c3"
+      ],
+      "bm25": [
+        "NBC050_p10_c52",
+        "NBC031_p8_c26",
+        "NBC051_p8_c42",
+        "NBC050_p1_c3",
+        "NBC050_p10_c55"
+      ],
+      "rrf": [
+        "NBC050_p10_c52",
+        "NBC031_p7_c25",
+        "NBC051_p8_c42",
+        "NBC050_p10_c55",
+        "NBC050_p1_c3"
+      ]
+    },
+    "test-05": {
+      "dense": [
+        "NBC006_p6_c32",
+        "NBC052_p4_c17",
+        "NBC058_p5_c24",
+        "NBC006_p12_c58",
+        "NBC006_p5_c29"
+      ],
+      "bm25": [
+        "NBC006_p6_c32",
+        "NBC052_p14_c50",
+        "NBC058_p5_c24",
+        "NBC052_p4_c17",
+        "NBC006_p2_c4"
+      ],
+      "rules": [
+        "NBC006_p6_c32",
+        "NBC052_p4_c17",
+        "NBC058_p5_c24",
+        "NBC052_p14_c50",
+        "NBC006_p12_c58"
+      ],
+      "rrf": [
+        "NBC006_p6_c32",
+        "NBC052_p4_c17",
+        "NBC058_p5_c24",
+        "NBC052_p14_c50",
+        "NBC006_p12_c58"
+      ]
+    },
+    "validation-09": {
+      "dense": [
+        "NBC057_p2_c9",
+        "NBC057_p2_c7",
+        "NBC057_p2_c11",
+        "NBC066_p1_c37",
+        "NBC057_p1_c3"
+      ],
+      "rules": [
+        "NBC057_p2_c9",
+        "NBC057_p2_c7",
+        "NBC057_p2_c11",
+        "NBC066_p1_c37",
+        "NBC057_p1_c3"
+      ],
+      "rrf": [
+        "NBC057_p2_c9",
+        "NBC057_p2_c7",
+        "NBC057_p2_c11",
+        "NBC066_p1_c37",
+        "NBC057_p1_c3"
+      ],
+      "bm25": []
+    },
+    "development-09": {
+      "dense": [
+        "NBC069_p2_c6",
+        "NBC069_p3_c12",
+        "NBC069_p3_c13",
+        "NBC051_p2_c6",
+        "NBC069_p11_c43"
+      ],
+      "bm25": [
+        "NBC013_p3_c9",
+        "NBC014_p2_c9",
+        "NBC068_p1_c8",
+        "NBC009_p4_c22",
+        "NBC069_p3_c12"
+      ],
+      "rules": [
+        "NBC069_p2_c6",
+        "NBC069_p3_c12",
+        "NBC051_p2_c6",
+        "NBC069_p3_c13",
+        "NBC069_p11_c43"
+      ],
+      "rrf": [
+        "NBC069_p3_c12",
+        "NBC069_p2_c6",
+        "NBC051_p2_c6",
+        "NBC069_p3_c13",
+        "NBC069_p11_c43"
+      ]
+    },
+    "test-08": {
+      "bm25": [
+        "NBC077_p3_c10",
+        "NBC075_p4_c12",
+        "NBC074_p6_c23",
+        "NBC053_p4_c15",
+        "NBC046_p3_c11"
+      ],
+      "rules": [
+        "NBC070_p1_c3",
+        "NBC070_p1_c4",
+        "NBC075_p3_c9",
+        "NBC070_p1_c5",
+        "NBC012_p1_c7"
+      ],
+      "dense": [
+        "NBC043_p3_c10",
+        "NBC070_p1_c3",
+        "NBC070_p1_c4",
+        "NBC062_p1_c4",
+        "NBC043_p1_c3"
+      ],
+      "rrf": [
+        "NBC070_p1_c3",
+        "NBC070_p1_c4",
+        "NBC075_p3_c9",
+        "NBC070_p1_c5",
+        "NBC012_p1_c7"
+      ]
+    },
+    "development-13": {
+      "dense": [
+        "NBC014_p2_c10",
+        "NBC013_p1_c2"
+      ],
+      "rules": [
+        "NBC014_p2_c10",
+        "NBC013_p1_c2"
+      ],
+      "rrf": [
+        "NBC014_p2_c10",
+        "NBC013_p1_c2"
+      ],
+      "bm25": []
+    },
+    "validation-07": {
+      "dense": [
+        "NBC035_p1_c85",
+        "NBC034_p6_c37",
+        "NBC027_p2_c9",
+        "NBC060_p5_c31",
+        "NBC029_p1_c8"
+      ],
+      "rrf": [
+        "NBC060_p5_c31",
+        "NBC060_p1_c33",
+        "NBC029_p4_c15",
+        "NBC027_p1_c5",
+        "NBC046_p2_c6"
+      ],
+      "bm25": [
+        "NBC027_p1_c5",
+        "NBC073_p1_c70",
+        "NBC058_p2_c6",
+        "NBC076_p1_c32",
+        "NBC004_p1_c7"
+      ],
+      "rules": [
+        "NBC060_p5_c31",
+        "NBC060_p1_c33",
+        "NBC029_p4_c15",
+        "NBC027_p1_c5",
+        "NBC046_p2_c6"
+      ]
+    },
+    "development-14": {
+      "rrf": [
+        "NBC064_p4_c21",
+        "NBC064_p1_c2",
+        "NBC064_p3_c19",
+        "NBC040_p5_c21",
+        "NBC066_p3_c14"
+      ],
+      "rules": [
+        "NBC064_p4_c21",
+        "NBC064_p1_c2",
+        "NBC064_p3_c19",
+        "NBC040_p5_c21",
+        "NBC066_p3_c14"
+      ],
+      "bm25": [],
+      "dense": [
+        "NBC064_p4_c21",
+        "NBC064_p1_c2",
+        "NBC064_p3_c19",
+        "NBC040_p5_c21",
+        "NBC066_p3_c14"
+      ]
+    },
+    "development-20": {
+      "rrf": [
+        "NBC057_p2_c9",
+        "NBC057_p2_c7",
+        "NBC057_p2_c11",
+        "NBC064_p2_c8",
+        "NBC040_p1_c48"
+      ],
+      "rules": [
+        "NBC057_p2_c9",
+        "NBC057_p2_c7",
+        "NBC057_p2_c11",
+        "NBC064_p2_c8",
+        "NBC040_p1_c48"
+      ],
+      "dense": [
+        "NBC057_p2_c9",
+        "NBC057_p2_c7",
+        "NBC057_p2_c11",
+        "NBC064_p2_c8",
+        "NBC040_p1_c48"
+      ],
+      "bm25": []
+    },
+    "test-09": {
+      "dense": [
+        "NBC073_p11_c46",
+        "NBC009_p11_c59",
+        "NBC009_p1_c5",
+        "NBC034_p4_c23",
+        "NBC034_p6_c36"
+      ],
+      "bm25": [
+        "NBC031_p12_c41",
+        "NBC031_p5_c16",
+        "NBC027_p1_c5",
+        "NBC009_p18_c97",
+        "NBC039_p2_c4"
+      ],
+      "rrf": [
+        "NBC073_p1_c70",
+        "NBC027_p1_c5",
+        "NBC073_p21_c74",
+        "NBC073_p20_c72",
+        "NBC035_p4_c10"
+      ],
+      "rules": [
+        "NBC073_p1_c70",
+        "NBC027_p1_c5",
+        "NBC073_p21_c74",
+        "NBC073_p20_c72",
+        "NBC035_p4_c10"
+      ]
+    },
+    "validation-02": {
+      "dense": [
+        "NBC057_p1_c3",
+        "NBC057_p2_c7",
+        "NBC057_p4_c19",
+        "NBC057_p4_c18",
+        "NBC057_p2_c8"
+      ],
+      "rrf": [
+        "NBC057_p1_c3",
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p4_c19",
+        "NBC057_p4_c21"
+      ],
+      "bm25": [
+        "NBC057_p1_c3",
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p4_c21",
+        "NBC057_p6_c31"
+      ],
+      "rules": [
+        "NBC057_p1_c3",
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p4_c19",
+        "NBC057_p4_c21"
+      ]
+    },
+    "development-05": {
+      "dense": [
+        "NBC054_p10_c31",
+        "NBC054_p13_c37",
+        "NBC054_p2_c8",
+        "NBC054_p2_c7",
+        "NBC054_p1_c4"
+      ],
+      "rrf": [
+        "NBC054_p2_c8",
+        "NBC054_p1_c4",
+        "NBC054_p12_c32",
+        "NBC054_p2_c7",
+        "NBC054_p1_c1"
+      ],
+      "bm25": [
+        "NBC054_p2_c8",
+        "NBC054_p12_c33",
+        "NBC054_p12_c32",
+        "NBC054_p3_c10",
+        "NBC054_p21_c76"
+      ],
+      "rules": [
+        "NBC054_p2_c8",
+        "NBC054_p1_c4",
+        "NBC054_p12_c32",
+        "NBC054_p2_c7",
+        "NBC054_p1_c1"
+      ]
+    },
+    "test-03": {
+      "rules": [
+        "NBC051_p2_c6",
+        "NBC051_p4_c19",
+        "NBC009_p2_c10",
+        "NBC051_p12_c60",
+        "NBC051_p5_c23"
+      ],
+      "rrf": [
+        "NBC051_p4_c19",
+        "NBC009_p2_c10",
+        "NBC051_p12_c60",
+        "NBC051_p5_c23",
+        "NBC051_p5_c21"
+      ],
+      "bm25": [
+        "NBC051_p4_c19",
+        "NBC009_p2_c10",
+        "NBC051_p10_c48",
+        "NBC051_p5_c23",
+        "NBC050_p2_c4"
+      ],
+      "dense": [
+        "NBC051_p4_c19",
+        "NBC051_p12_c60",
+        "NBC050_p25_c86",
+        "NBC009_p2_c10",
+        "NBC069_p9_c39"
+      ]
+    },
+    "test-06": {
+      "dense": [
+        "NBC031_p8_c26",
+        "NBC037_p1_c6",
+        "NBC051_p9_c45",
+        "NBC031_p7_c24",
+        "NBC031_p8_c27"
+      ],
+      "rrf": [
+        "NBC031_p8_c26",
+        "NBC037_p1_c6",
+        "NBC051_p9_c45",
+        "NBC031_p7_c24",
+        "NBC035_p14_c50"
+      ],
+      "rules": [
+        "NBC031_p8_c26",
+        "NBC037_p1_c6",
+        "NBC051_p9_c45",
+        "NBC031_p7_c24",
+        "NBC035_p14_c50"
+      ],
+      "bm25": [
+        "NBC031_p8_c26",
+        "NBC031_p8_c28",
+        "NBC037_p1_c6",
+        "NBC047_p4_c15",
+        "NBC050_p10_c52"
+      ]
+    },
+    "test-12": {
+      "rrf": [
+        "NBC027_p1_c12",
+        "NBC026_p5_c17",
+        "NBC073_p8_c33",
+        "NBC073_p10_c42",
+        "NBC027_p2_c9"
+      ],
+      "dense": [
+        "NBC027_p2_c9",
+        "NBC027_p1_c12",
+        "NBC009_p13_c71",
+        "NBC026_p1_c32",
+        "NBC073_p10_c42"
+      ],
+      "rules": [
+        "NBC027_p1_c12",
+        "NBC026_p5_c17",
+        "NBC073_p8_c33",
+        "NBC073_p10_c42",
+        "NBC027_p2_c9"
+      ],
+      "bm25": [
+        "NBC027_p1_c15",
+        "NBC026_p5_c17",
+        "NBC027_p4_c18",
+        "NBC069_p19_c62",
+        "NBC027_p4_c16"
+      ]
+    },
+    "test-02": {
+      "rules": [
+        "NBC047_p2_c9",
+        "NBC060_p4_c25",
+        "NBC054_p14_c42",
+        "NBC054_p14_c43",
+        "NBC054_p7_c24"
+      ],
+      "dense": [
+        "NBC047_p2_c9",
+        "NBC060_p4_c25",
+        "NBC054_p14_c43",
+        "NBC054_p14_c42",
+        "NBC035_p19_c72"
+      ],
+      "rrf": [
+        "NBC047_p2_c9",
+        "NBC060_p4_c25",
+        "NBC054_p14_c42",
+        "NBC054_p14_c43",
+        "NBC054_p7_c24"
+      ],
+      "bm25": [
+        "NBC047_p2_c9",
+        "NBC047_p7_c29",
+        "NBC060_p1_c35",
+        "NBC054_p14_c42",
+        "NBC054_p7_c24"
+      ]
+    },
+    "development-11": {
+      "rules": [
+        "NBC054_p4_c18",
+        "NBC004_p9_c47",
+        "NBC060_p3_c14",
+        "NBC046_p4_c14",
+        "NBC064_p4_c24"
+      ],
+      "dense": [
+        "NBC054_p4_c18",
+        "NBC064_p4_c24",
+        "NBC042_p4_c13",
+        "NBC046_p4_c14",
+        "NBC004_p9_c47"
+      ],
+      "rrf": [
+        "NBC054_p4_c18",
+        "NBC004_p9_c47",
+        "NBC060_p3_c14",
+        "NBC046_p4_c14",
+        "NBC064_p4_c24"
+      ],
+      "bm25": [
+        "NBC054_p4_c18",
+        "NBC022_p1_c2",
+        "NBC030_p12_c31",
+        "NBC023_p1_c2",
+        "NBC030_p9_c22"
+      ]
+    },
+    "development-07": {
+      "bm25": [
+        "NBC040_p19_c56",
+        "NBC056_p3_c15",
+        "NBC064_p3_c16",
+        "NBC040_p4_c16",
+        "NBC056_p7_c39"
+      ],
+      "rrf": [
+        "NBC064_p3_c16",
+        "NBC056_p3_c15",
+        "NBC040_p4_c16",
+        "NBC066_p3_c15",
+        "NBC040_p19_c56"
+      ],
+      "dense": [
+        "NBC064_p3_c16",
+        "NBC056_p3_c15",
+        "NBC040_p4_c16",
+        "NBC056_p27_c65",
+        "NBC066_p3_c15"
+      ],
+      "rules": [
+        "NBC064_p3_c16",
+        "NBC056_p3_c15",
+        "NBC040_p4_c16",
+        "NBC066_p3_c15",
+        "NBC040_p19_c56"
+      ]
+    },
+    "development-21": {
+      "dense": [
+        "NBC050_p1_c72",
+        "NBC050_p15_c64",
+        "NBC050_p12_c58",
+        "NBC050_p17_c68",
+        "NBC050_p26_c90"
+      ],
+      "bm25": [],
+      "rrf": [
+        "NBC050_p1_c72",
+        "NBC050_p15_c64",
+        "NBC050_p12_c58",
+        "NBC050_p17_c68",
+        "NBC050_p26_c90"
+      ],
+      "rules": [
+        "NBC050_p1_c72",
+        "NBC050_p15_c64",
+        "NBC050_p12_c58",
+        "NBC050_p17_c68",
+        "NBC050_p26_c90"
+      ]
+    },
+    "validation-12": {
+      "rules": [
+        "NBC035_p13_c44",
+        "NBC039_p6_c24",
+        "NBC069_p6_c30",
+        "NBC043_p7_c22",
+        "NBC069_p22_c68"
+      ],
+      "bm25": [
+        "NBC076_p4_c13",
+        "NBC016_p2_c5",
+        "NBC069_p2_c11",
+        "NBC002_p14_c78",
+        "NBC016_p2_c7"
+      ],
+      "dense": [
+        "NBC069_p6_c30",
+        "NBC043_p7_c22",
+        "NBC069_p22_c68",
+        "NBC069_p22_c69",
+        "NBC057_p1_c3"
+      ],
+      "rrf": [
+        "NBC035_p13_c44",
+        "NBC039_p6_c24",
+        "NBC069_p6_c30",
+        "NBC043_p7_c22",
+        "NBC069_p22_c68"
+      ]
+    },
+    "development-22": {
+      "rrf": [
+        "NBC054_p1_c41",
+        "NBC038_p5_c22",
+        "NBC058_p2_c6",
+        "NBC060_p1_c29",
+        "NBC060_p1_c33"
+      ],
+      "bm25": [
+        "NBC057_p6_c32",
+        "NBC037_p1_c2",
+        "NBC043_p8_c24",
+        "NBC045_p2_c8",
+        "NBC029_p1_c3"
+      ],
+      "rules": [
+        "NBC054_p1_c41",
+        "NBC038_p5_c22",
+        "NBC058_p2_c6",
+        "NBC060_p1_c29",
+        "NBC060_p1_c33"
+      ],
+      "dense": [
+        "NBC038_p5_c22",
+        "NBC058_p2_c6",
+        "NBC060_p1_c29",
+        "NBC054_p1_c41",
+        "NBC060_p1_c33"
+      ]
+    },
+    "development-04": {
+      "bm25": [
+        "NBC031_p7_c24",
+        "NBC031_p7_c25",
+        "NBC051_p8_c42",
+        "NBC050_p10_c52",
+        "NBC031_p8_c26"
+      ],
+      "rules": [
+        "NBC031_p7_c24",
+        "NBC051_p9_c45",
+        "NBC031_p7_c25",
+        "NBC051_p8_c41",
+        "NBC051_p1_c5"
+      ],
+      "dense": [
+        "NBC031_p7_c24",
+        "NBC051_p9_c45",
+        "NBC049_p1_c4",
+        "NBC051_p8_c41",
+        "NBC031_p7_c25"
+      ],
+      "rrf": [
+        "NBC031_p7_c24",
+        "NBC051_p9_c45",
+        "NBC031_p7_c25",
+        "NBC051_p8_c41",
+        "NBC051_p1_c5"
+      ]
+    },
+    "development-17": {
+      "dense": [
+        "NBC069_p6_c30",
+        "NBC069_p22_c68",
+        "NBC069_p1_c31",
+        "NBC069_p22_c69",
+        "NBC006_p9_c48"
+      ],
+      "rrf": [
+        "NBC069_p6_c30",
+        "NBC069_p22_c68",
+        "NBC069_p1_c31",
+        "NBC069_p22_c69",
+        "NBC006_p9_c48"
+      ],
+      "rules": [
+        "NBC069_p6_c30",
+        "NBC069_p22_c68",
+        "NBC069_p1_c31",
+        "NBC069_p22_c69",
+        "NBC006_p9_c48"
+      ],
+      "bm25": []
+    },
+    "test-10": {
+      "rules": [
+        "NBC050_p1_c65",
+        "NBC069_p1_c70",
+        "NBC069_p6_c30",
+        "NBC069_p1_c31",
+        "NBC069_p15_c54"
+      ],
+      "rrf": [
+        "NBC050_p1_c65",
+        "NBC069_p1_c70",
+        "NBC069_p6_c30",
+        "NBC069_p1_c31",
+        "NBC069_p15_c54"
+      ],
+      "dense": [
+        "NBC050_p1_c65",
+        "NBC069_p1_c70",
+        "NBC069_p6_c30",
+        "NBC069_p1_c31",
+        "NBC069_p15_c54"
+      ],
+      "bm25": [
+        "NBC050_p23_c81"
+      ]
+    },
+    "development-06": {
+      "rules": [
+        "NBC040_p3_c10",
+        "NBC064_p2_c10",
+        "NBC056_p2_c9",
+        "NBC066_p2_c9",
+        "NBC040_p1_c2"
+      ],
+      "rrf": [
+        "NBC040_p3_c10",
+        "NBC064_p2_c10",
+        "NBC056_p2_c9",
+        "NBC066_p2_c9",
+        "NBC040_p1_c2"
+      ],
+      "dense": [
+        "NBC064_p2_c10",
+        "NBC040_p3_c10",
+        "NBC056_p2_c9",
+        "NBC066_p2_c9",
+        "NBC040_p1_c2"
+      ],
+      "bm25": [
+        "NBC040_p3_c10",
+        "NBC056_p2_c9",
+        "NBC064_p2_c10",
+        "NBC066_p1_c2",
+        "NBC066_p2_c9"
+      ]
+    },
+    "test-04": {
+      "rrf": [
+        "NBC039_p4_c13",
+        "NBC039_p1_c14",
+        "NBC039_p5_c18",
+        "NBC002_p1_c29",
+        "NBC002_p1_c31"
+      ],
+      "dense": [
+        "NBC039_p4_c13",
+        "NBC039_p5_c18",
+        "NBC039_p1_c14",
+        "NBC002_p1_c29",
+        "NBC002_p7_c30"
+      ],
+      "rules": [
+        "NBC039_p4_c13",
+        "NBC039_p1_c14",
+        "NBC039_p5_c18",
+        "NBC002_p1_c29",
+        "NBC002_p1_c31"
+      ],
+      "bm25": [
+        "NBC039_p1_c14",
+        "NBC039_p4_c13",
+        "NBC002_p1_c31",
+        "NBC002_p1_c29",
+        "NBC039_p5_c18"
+      ]
+    },
+    "test-01": {
+      "rrf": [
+        "NBC031_p7_c25",
+        "NBC051_p9_c44",
+        "NBC031_p8_c27",
+        "NBC050_p10_c54",
+        "NBC051_p8_c43"
+      ],
+      "bm25": [
+        "NBC031_p7_c25",
+        "NBC051_p8_c43",
+        "NBC031_p8_c27",
+        "NBC050_p10_c53",
+        "NBC051_p9_c44"
+      ],
+      "rules": [
+        "NBC031_p7_c25",
+        "NBC051_p9_c44",
+        "NBC031_p8_c27",
+        "NBC050_p10_c54",
+        "NBC051_p8_c43"
+      ],
+      "dense": [
+        "NBC051_p9_c44",
+        "NBC050_p10_c54",
+        "NBC031_p7_c25",
+        "NBC031_p8_c27",
+        "NBC051_p9_c46"
+      ]
+    },
+    "development-08": {
+      "rrf": [
+        "NBC054_p3_c12",
+        "NBC054_p2_c8",
+        "NBC054_p16_c54",
+        "NBC060_p6_c34",
+        "NBC068_p5_c18"
+      ],
+      "dense": [
+        "NBC054_p3_c12",
+        "NBC060_p6_c34",
+        "NBC068_p5_c18",
+        "NBC054_p2_c8",
+        "NBC054_p16_c54"
+      ],
+      "rules": [
+        "NBC054_p3_c12",
+        "NBC054_p2_c8",
+        "NBC054_p16_c54",
+        "NBC060_p6_c34",
+        "NBC068_p5_c18"
+      ],
+      "bm25": [
+        "NBC054_p3_c12",
+        "NBC054_p2_c8",
+        "NBC054_p3_c13",
+        "NBC060_p2_c7",
+        "NBC054_p4_c14"
+      ]
+    },
+    "validation-11": {
+      "rrf": [
+        "NBC050_p26_c89",
+        "NBC050_p15_c64",
+        "NBC050_p1_c63",
+        "NBC050_p26_c90",
+        "NBC050_p22_c79"
+      ],
+      "dense": [
+        "NBC050_p26_c89",
+        "NBC050_p15_c64",
+        "NBC050_p1_c63",
+        "NBC050_p26_c90",
+        "NBC050_p22_c79"
+      ],
+      "rules": [
+        "NBC050_p26_c89",
+        "NBC050_p15_c64",
+        "NBC050_p1_c63",
+        "NBC050_p26_c90",
+        "NBC050_p22_c79"
+      ],
+      "bm25": [
+        "NBC009_p1_c51",
+        "NBC002_p1_c77",
+        "NBC039_p6_c25",
+        "NBC025_p2_c8",
+        "NBC002_p21_c122"
+      ]
+    },
+    "validation-06": {
+      "bm25": [
+        "NBC069_p3_c12",
+        "NBC062_p2_c6",
+        "NBC060_p2_c7",
+        "NBC069_p1_c4",
+        "NBC069_p1_c67"
+      ],
+      "dense": [
+        "NBC069_p3_c12",
+        "NBC051_p14_c61",
+        "NBC050_p1_c8",
+        "NBC050_p1_c95",
+        "NBC069_p1_c67"
+      ],
+      "rules": [
+        "NBC069_p3_c12",
+        "NBC069_p1_c67",
+        "NBC050_p1_c8",
+        "NBC062_p2_c6",
+        "NBC050_p4_c21"
+      ],
+      "rrf": [
+        "NBC069_p3_c12",
+        "NBC069_p1_c67",
+        "NBC050_p1_c8",
+        "NBC062_p2_c6",
+        "NBC050_p4_c21"
+      ]
+    },
+    "validation-01": {
+      "dense": [
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p2_c11",
+        "NBC057_p2_c9",
+        "NBC057_p2_c10"
+      ],
+      "rules": [
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p5_c26",
+        "NBC057_p6_c35",
+        "NBC057_p4_c21"
+      ],
+      "rrf": [
+        "NBC057_p2_c7",
+        "NBC057_p2_c8",
+        "NBC057_p5_c26",
+        "NBC057_p6_c35",
+        "NBC057_p4_c21"
+      ],
+      "bm25": [
+        "NBC057_p2_c7",
+        "NBC057_p4_c21",
+        "NBC057_p5_c26",
+        "NBC057_p3_c15",
+        "NBC057_p6_c35"
+      ]
+    },
+    "validation-04": {
+      "rrf": [
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC002_p7_c32",
+        "NBC039_p1_c14",
+        "NBC039_p4_c12"
+      ],
+      "dense": [
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC002_p7_c32",
+        "NBC039_p1_c14",
+        "NBC039_p4_c12"
+      ],
+      "rules": [
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC002_p7_c32",
+        "NBC039_p1_c14",
+        "NBC039_p4_c12"
+      ],
+      "bm25": [
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC002_p7_c32",
+        "NBC039_p1_c14",
+        "NBC039_p3_c7"
+      ]
+    },
+    "development-12": {
+      "rules": [
+        "NBC039_p5_c18",
+        "NBC002_p7_c30",
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC039_p4_c13"
+      ],
+      "rrf": [
+        "NBC039_p5_c18",
+        "NBC002_p7_c30",
+        "NBC039_p1_c17",
+        "NBC039_p5_c16",
+        "NBC039_p4_c13"
+      ],
+      "bm25": [
+        "NBC039_p5_c18",
+        "NBC039_p1_c17",
+        "NBC002_p7_c30",
+        "NBC039_p5_c16",
+        "NBC039_p1_c14"
+      ],
+      "dense": [
+        "NBC039_p5_c18",
+        "NBC039_p4_c13",
+        "NBC002_p7_c30",
+        "NBC039_p5_c16",
+        "NBC039_p1_c17"
+      ]
+    },
+    "test-11": {
+      "rules": [
+        "NBC069_p2_c11",
+        "NBC050_p4_c19",
+        "NBC031_p7_c25",
+        "NBC050_p5_c23",
+        "NBC050_p1_c72"
+      ],
+      "dense": [
+        "NBC050_p5_c23",
+        "NBC050_p1_c72",
+        "NBC050_p1_c20",
+        "NBC002_p15_c85",
+        "NBC069_p2_c11"
+      ],
+      "rrf": [
+        "NBC069_p2_c11",
+        "NBC050_p4_c19",
+        "NBC031_p7_c25",
+        "NBC050_p5_c23",
+        "NBC050_p1_c72"
+      ],
+      "bm25": [
+        "NBC055_p2_c7",
+        "NBC069_p4_c20",
+        "NBC069_p4_c19",
+        "NBC068_p1_c17",
+        "NBC026_p1_c8"
+      ]
+    },
+    "validation-08": {
+      "rrf": [
+        "NBC034_p7_c39",
+        "NBC035_p13_c44",
+        "NBC035_p12_c39",
+        "NBC076_p6_c20",
+        "NBC076_p8_c31"
+      ],
+      "dense": [
+        "NBC034_p7_c39",
+        "NBC076_p8_c31",
+        "NBC035_p1_c42",
+        "NBC034_p7_c38",
+        "NBC035_p13_c44"
+      ],
+      "bm25": [
+        "NBC076_p6_c20",
+        "NBC046_p4_c14",
+        "NBC053_p6_c24",
+        "NBC035_p13_c44",
+        "NBC040_p8_c35"
+      ],
+      "rules": [
+        "NBC034_p7_c39",
+        "NBC035_p13_c44",
+        "NBC035_p12_c39",
+        "NBC076_p6_c20",
+        "NBC076_p8_c31"
+      ]
+    },
+    "development-10": {
+      "bm25": [
+        "NBC054_p2_c9",
+        "NBC054_p2_c7",
+        "NBC006_p10_c51",
+        "NBC054_p3_c10",
+        "NBC006_p7_c41"
+      ],
+      "dense": [
+        "NBC006_p10_c51",
+        "NBC054_p2_c7",
+        "NBC054_p2_c9",
+        "NBC056_p2_c7",
+        "NBC006_p3_c11"
+      ],
+      "rrf": [
+        "NBC006_p10_c51",
+        "NBC054_p2_c9",
+        "NBC054_p2_c7",
+        "NBC058_p5_c18",
+        "NBC064_p27_c76"
+      ],
+      "rules": [
+        "NBC006_p10_c51",
+        "NBC054_p2_c9",
+        "NBC054_p2_c7",
+        "NBC058_p5_c18",
+        "NBC064_p27_c76"
+      ]
+    }
+  },
+  "changed_rankings": [],
+  "metrics": {
+    "bm25": {
+      "development": {
+        "answerable": 12,
+        "map5": 0.6885416666666666,
+        "ndcg5": 0.7296924806208075,
+        "ms": {
+          "n": 66,
+          "mean": 28.823745454605103,
+          "p50": 26.285800000550807,
+          "p95": 89.58419999908074,
+          "max": 102.5195000001986
+        }
+      },
+      "validation": {
+        "answerable": 6,
+        "map5": 0.8333333333333334,
+        "ndcg5": 0.8333333333333334,
+        "ms": {
+          "n": 36,
+          "mean": 33.65708333325933,
+          "p50": 30.757700000322075,
+          "p95": 79.31319999988773,
+          "max": 111.25699999865901
+        }
+      },
+      "test": {
+        "answerable": 6,
+        "map5": 0.75,
+        "ndcg5": 0.7718216255952429,
+        "ms": {
+          "n": 36,
+          "mean": 34.526505555681474,
+          "p50": 32.95020000041404,
+          "p95": 69.63739999991958,
+          "max": 82.73940000071889
+        }
+      },
+      "pooled": {
+        "answerable": 24,
+        "map5": 0.7401041666666667,
+        "ndcg5": 0.7661349800425478,
+        "ms": {
+          "n": 138,
+          "mean": 31.57229275366526,
+          "p50": 28.67800000058196,
+          "p95": 82.73940000071889,
+          "max": 111.25699999865901
+        }
+      }
+    },
+    "dense": {
+      "development": {
+        "answerable": 12,
+        "map5": 0.8430555555555556,
+        "ndcg5": 0.8872241514534827,
+        "ms": {
+          "n": 66,
+          "mean": 473.95580909095304,
+          "p50": 371.9062000000122,
+          "p95": 809.0857000006508,
+          "max": 3658.20580000036
+        }
+      },
+      "validation": {
+        "answerable": 6,
+        "map5": 0.9166666666666666,
+        "ndcg5": 0.9384882922619096,
+        "ms": {
+          "n": 36,
+          "mean": 418.5697111110029,
+          "p50": 389.8055999998178,
+          "p95": 753.4219000008306,
+          "max": 820.7731000002241
+        }
+      },
+      "test": {
+        "answerable": 6,
+        "map5": 0.7222222222222222,
+        "ndcg5": 0.75,
+        "ms": {
+          "n": 36,
+          "mean": 436.1807861110315,
+          "p50": 382.90630000119563,
+          "p95": 867.36270000074,
+          "max": 889.7307000006549
+        }
+      },
+      "pooled": {
+        "answerable": 24,
+        "map5": 0.83125,
+        "ndcg5": 0.8657341487922187,
+        "ms": {
+          "n": 138,
+          "mean": 449.6529079709865,
+          "p50": 378.76950000099896,
+          "p95": 809.0857000006508,
+          "max": 3658.20580000036
+        }
+      }
+    },
+    "rrf": {
+      "development": {
+        "answerable": 12,
+        "map5": 0.8194444444444444,
+        "ndcg5": 0.8645838916590312,
+        "ms": {
+          "n": 66,
+          "mean": 531.2057454545235,
+          "p50": 410.3510999993887,
+          "p95": 1227.3286000017833,
+          "max": 3279.7768999989785
+        }
+      },
+      "validation": {
+        "answerable": 6,
+        "map5": 0.9166666666666666,
+        "ndcg5": 0.9384882922619096,
+        "ms": {
+          "n": 36,
+          "mean": 531.9472166667462,
+          "p50": 459.7814000007929,
+          "p95": 894.8763999997027,
+          "max": 2430.0407000009727
+        }
+      },
+      "test": {
+        "answerable": 6,
+        "map5": 0.8333333333333334,
+        "ndcg5": 0.8333333333333334,
+        "ms": {
+          "n": 36,
+          "mean": 476.0573055556658,
+          "p50": 471.29820000009204,
+          "p95": 771.6693000002124,
+          "max": 907.9230000006646
+        }
+      },
+      "pooled": {
+        "answerable": 24,
+        "map5": 0.8472222222222222,
+        "ndcg5": 0.8752473522283263,
+        "ms": {
+          "n": 138,
+          "mean": 517.0126231884448,
+          "p50": 447.01940000049945,
+          "p95": 907.9230000006646,
+          "max": 3279.7768999989785
+        }
+      }
+    },
+    "rules": {
+      "development": {
+        "answerable": 12,
+        "map5": 0.8611111111111112,
+        "ndcg5": 0.8953397455280763,
+        "ms": {
+          "n": 66,
+          "mean": 543.5272787879127,
+          "p50": 458.6524999995163,
+          "p95": 1194.2229000014777,
+          "max": 2114.541500000996
+        }
+      },
+      "validation": {
+        "answerable": 6,
+        "map5": 0.8333333333333334,
+        "ndcg5": 0.8333333333333334,
+        "ms": {
+          "n": 36,
+          "mean": 494.1547555555796,
+          "p50": 458.6018000009062,
+          "p95": 895.1529999994818,
+          "max": 1189.7472000000562
+        }
+      },
+      "test": {
+        "answerable": 6,
+        "map5": 1.0,
+        "ndcg5": 1.0,
+        "ms": {
+          "n": 36,
+          "mean": 510.4121055555374,
+          "p50": 495.0896999998804,
+          "p95": 1070.376400000896,
+          "max": 1106.1349999999948
+        }
+      },
+      "pooled": {
+        "answerable": 24,
+        "map5": 0.8888888888888888,
+        "ndcg5": 0.9060032060973715,
+        "ms": {
+          "n": 138,
+          "mean": 522.0087492753801,
+          "p50": 473.00280000126804,
+          "p95": 1070.376400000896,
+          "max": 2114.541500000996
+        }
+      }
+    }
+  }
+}

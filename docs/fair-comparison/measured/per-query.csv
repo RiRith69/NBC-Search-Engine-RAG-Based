@@ -1,0 +1,185 @@
+case,question,labels,method,ap5,ndcg5,mean_ms,ranked_chunk_ids
+development-01,What does business day mean for check clearing?,NBC013_p3_c10 NBC014_p2_c10,bm25,1.0,1.0,38.138833334111645,NBC014_p2_c10 NBC013_p3_c10 NBC013_p4_c12 NBC014_p3_c14 NBC014_p3_c12
+development-02,Why create a clearing house for US dollar checks?,NBC013_p1_c2,bm25,1.0,1.0,30.309633333066206,NBC013_p1_c2 NBC013_p11_c42 NBC013_p1_c1 NBC013_p1_c3 NBC013_p1_c47
+development-03,What is foreign exchange risk?,NBC031_p7_c25,bm25,0.0,0.0,32.99586666677593,NBC050_p10_c52 NBC031_p8_c26 NBC051_p8_c42 NBC050_p1_c3 NBC050_p10_c55
+development-04,What is the purpose of the Prakas on foreign exchange risk?,NBC031_p7_c24,bm25,1.0,1.0,94.71973333347705,NBC031_p7_c24 NBC031_p7_c25 NBC051_p8_c42 NBC050_p10_c52 NBC031_p8_c26
+development-05,What is the denominator of the liquidity coverage ratio?,NBC054_p2_c8,bm25,1.0,1.0,47.40969999996499,NBC054_p2_c8 NBC054_p12_c33 NBC054_p12_c32 NBC054_p3_c10 NBC054_p21_c76
+development-06,How do reserve requirements support monetary policy and supervision?,NBC040_p3_c10 NBC056_p2_c9 NBC064_p2_c10 NBC066_p2_c9,bm25,0.95,0.9828920819566879,74.32176666649563,NBC040_p3_c10 NBC056_p2_c9 NBC064_p2_c10 NBC066_p1_c2 NBC066_p2_c9
+development-07,When does the reserve maintenance period start?,NBC040_p4_c16 NBC056_p3_c15 NBC064_p3_c16 NBC066_p3_c15,bm25,0.47916666666666663,0.6096199500078984,45.885133332679594,NBC040_p19_c56 NBC056_p3_c15 NBC064_p3_c16 NBC040_p4_c16 NBC056_p7_c39
+development-08,How are total net cash outflows calculated?,NBC054_p3_c12 NBC054_p10_c31,bm25,0.5,0.6131471927654584,46.71023333382133,NBC054_p3_c12 NBC054_p2_c8 NBC054_p3_c13 NBC060_p2_c7 NBC054_p4_c14
+development-09,What is the definition of operational risk?,NBC069_p2_c6,bm25,0.0,0.0,38.61303333299778,NBC013_p3_c9 NBC014_p2_c9 NBC068_p1_c8 NBC009_p4_c22 NBC069_p3_c12
+development-10,What minimum LCR applies from January 2020?,NBC054_p2_c7,bm25,0.5,0.6309297535714575,41.64986666667877,NBC054_p2_c9 NBC054_p2_c7 NBC006_p10_c51 NBC054_p3_c10 NBC006_p7_c41
+development-11,How often must an institution submit the LCR report?,NBC054_p4_c18,bm25,1.0,1.0,42.86443333270048,NBC054_p4_c18 NBC022_p1_c2 NBC030_p12_c31 NBC023_p1_c2 NBC030_p9_c22
+development-12,How are loans past due by 360 days or more classified?,NBC039_p5_c18 NBC002_p7_c30,bm25,0.8333333333333333,0.9197207891481876,39.353733333579534,NBC039_p5_c18 NBC039_p1_c17 NBC002_p7_c30 NBC039_p5_c16 NBC039_p1_c14
+development-13,What is Bakong?,,bm25,,,0.207800000377271,
+development-14,What is KHQR?,,bm25,,,0.2118666664803944,
+development-15,Bitcoin mining,,bm25,,,10.199833333293403,NBC009_p1_c51
+development-16,zyxwvutsrqp,,bm25,,,0.23833333337582494,
+development-17,What is photosynthesis?,,bm25,,,0.14786666724830866,
+development-18,Who wrote Hamlet?,,bm25,,,0.24723333323587818,
+development-19,How does student loan forgiveness work?,,bm25,,,23.54673333381167,NBC035_p24_c90 NBC035_p1_c89 NBC016_p1_c2 NBC076_p4_c13 NBC016_p2_c5
+development-20,What is Ethereum?,,bm25,,,0.2552666671059948,
+development-21,How do volcanoes erupt?,,bm25,,,0.26306666707872256,
+development-22,What cashback does NBC offer?,,bm25,,,25.83243333295589,NBC057_p6_c32 NBC037_p1_c2 NBC043_p8_c24 NBC045_p2_c8 NBC029_p1_c3
+validation-01,How does NBC define cryptoassets?,NBC057_p2_c7,bm25,1.0,1.0,42.44139999961286,NBC057_p2_c7 NBC057_p4_c21 NBC057_p5_c26 NBC057_p3_c15 NBC057_p6_c35
+validation-02,What is the purpose of the cryptoasset activity regulation?,NBC057_p1_c3,bm25,1.0,1.0,33.73006666636987,NBC057_p1_c3 NBC057_p2_c7 NBC057_p2_c8 NBC057_p4_c21 NBC057_p6_c31
+validation-03,Explain market risk.,NBC051_p2_c6,bm25,0.0,0.0,28.499766667058186,NBC002_p9_c44 NBC051_p5_c21 NBC051_p4_c20 NBC051_p3_c14 NBC050_p1_c51
+validation-04,What is the classification of an overdraft after 360 days of account inactivity?,NBC039_p1_c17,bm25,1.0,1.0,38.44243333332997,NBC039_p1_c17 NBC039_p5_c16 NBC002_p7_c32 NBC039_p1_c14 NBC039_p3_c7
+validation-05,How is the internal loss multiplier used to calculate the operational risk capital requirement?,NBC069_p3_c13,bm25,1.0,1.0,82.78289999968062,NBC069_p3_c13 NBC050_p10_c55 NBC050_p5_c27 NBC050_p4_c21 NBC050_p5_c25
+validation-06,What is the risk-weighted asset formula for operational risk?,NBC069_p3_c12,bm25,1.0,1.0,45.53146666694374,NBC069_p3_c12 NBC062_p2_c6 NBC060_p2_c7 NBC069_p1_c4 NBC069_p1_c67
+validation-07,Do NBC credit cards earn airline miles?,,bm25,,,47.080333333118084,NBC027_p1_c5 NBC073_p1_c70 NBC058_p2_c6 NBC076_p1_c32 NBC004_p1_c7
+validation-08,How do I report a phishing email?,,bm25,,,40.86503333322374,NBC076_p6_c20 NBC046_p4_c14 NBC053_p6_c24 NBC035_p13_c44 NBC040_p8_c35
+validation-09,What is Dogecoin?,,bm25,,,0.1635000001745842,
+validation-10,How far away is the moon?,,bm25,,,14.688433332897452,NBC042_p2_c4 NBC050_p26_c90
+validation-11,How do I install Slack?,,bm25,,,13.932933333004863,NBC009_p1_c51 NBC002_p1_c77 NBC039_p6_c25 NBC025_p2_c8 NBC002_p21_c122
+validation-12,How does a telescope work?,,bm25,,,15.72673333369797,NBC076_p4_c13 NBC016_p2_c5 NBC069_p2_c11 NBC002_p14_c78 NBC016_p2_c7
+test-01,How is the net open position in one foreign currency defined?,NBC031_p7_c25,bm25,1.0,1.0,53.03676666759808,NBC031_p7_c25 NBC051_p8_c43 NBC031_p8_c27 NBC050_p10_c53 NBC051_p9_c44
+test-02,What distinguishes encumbered and unencumbered assets?,NBC047_p2_c9,bm25,1.0,1.0,22.652466666234734,NBC047_p2_c9 NBC047_p7_c29 NBC060_p1_c35 NBC054_p14_c42 NBC054_p7_c24
+test-03,What does the trading book include?,NBC051_p2_c6,bm25,0.0,0.0,34.58040000017112,NBC051_p4_c19 NBC009_p2_c10 NBC051_p10_c48 NBC051_p5_c23 NBC050_p2_c4
+test-04,How is a loan past due for 30 days but less than 90 days classified?,NBC039_p4_c13,bm25,0.5,0.6309297535714575,46.465366667083195,NBC039_p1_c14 NBC039_p4_c13 NBC002_p1_c31 NBC002_p1_c29 NBC039_p5_c18
+test-05,How does a countercyclical capital buffer extend the capital conservation buffer?,NBC006_p6_c32,bm25,1.0,1.0,37.70026666582756,NBC006_p6_c32 NBC052_p14_c50 NBC058_p5_c24 NBC052_p4_c17 NBC006_p2_c4
+test-06,"Hi, what internal controls must banks maintain for foreign exchange risk?",NBC031_p8_c26,bm25,1.0,1.0,68.83210000038768,NBC031_p8_c26 NBC031_p8_c28 NBC037_p1_c6 NBC047_p4_c15 NBC050_p10_c52
+test-07,Does NBC offer tuition scholarships?,,bm25,,,34.543200000067976,NBC057_p6_c32 NBC037_p1_c2 NBC043_p8_c24 NBC045_p2_c8 NBC029_p1_c3
+test-08,Can I pay parking tickets through my bank?,,bm25,,,35.736566666552484,NBC077_p3_c10 NBC075_p4_c12 NBC074_p6_c23 NBC053_p4_c15 NBC046_p3_c11
+test-09,Can I claim a hotel discount using a credit card?,,bm25,,,35.49886666648187,NBC031_p12_c41 NBC031_p5_c16 NBC027_p1_c5 NBC009_p18_c97 NBC039_p2_c4
+test-10,Who won Eurovision?,,bm25,,,11.780966666871487,NBC050_p23_c81
+test-11,How does an earthquake happen?,,bm25,,,10.994700000689287,NBC055_p2_c7 NBC069_p4_c20 NBC069_p4_c19 NBC068_p1_c17 NBC026_p1_c8
+test-12,What are the rules on Airbnb rentals?,,bm25,,,22.49640000021221,NBC027_p1_c15 NBC026_p5_c17 NBC027_p4_c18 NBC069_p19_c62 NBC027_p4_c16
+development-01,What does business day mean for check clearing?,NBC013_p3_c10 NBC014_p2_c10,dense,1.0,1.0,354.85356666746765,NBC013_p3_c10 NBC014_p2_c10 NBC013_p1_c2 NBC014_p3_c14 NBC014_p1_c23
+development-02,Why create a clearing house for US dollar checks?,NBC013_p1_c2,dense,1.0,1.0,334.2443666667047,NBC013_p1_c2 NBC013_p11_c42 NBC014_p1_c2 NBC013_p1_c1 NBC013_p13_c44
+development-03,What is foreign exchange risk?,NBC031_p7_c25,dense,1.0,1.0,478.1631666670971,NBC031_p7_c25 NBC050_p10_c53 NBC050_p10_c52 NBC050_p10_c55 NBC050_p30_c101
+development-04,What is the purpose of the Prakas on foreign exchange risk?,NBC031_p7_c24,dense,1.0,1.0,457.9391666666197,NBC031_p7_c24 NBC051_p9_c45 NBC049_p1_c4 NBC051_p8_c41 NBC031_p7_c25
+development-05,What is the denominator of the liquidity coverage ratio?,NBC054_p2_c8,dense,0.3333333333333333,0.5,488.516199999746,NBC054_p10_c31 NBC054_p13_c37 NBC054_p2_c8 NBC054_p2_c7 NBC054_p1_c4
+development-06,How do reserve requirements support monetary policy and supervision?,NBC040_p3_c10 NBC056_p2_c9 NBC064_p2_c10 NBC066_p2_c9,dense,1.0,1.0,512.6679666664131,NBC064_p2_c10 NBC040_p3_c10 NBC056_p2_c9 NBC066_p2_c9 NBC040_p1_c2
+development-07,When does the reserve maintenance period start?,NBC040_p4_c16 NBC056_p3_c15 NBC064_p3_c16 NBC066_p3_c15,dense,0.95,0.9828920819566879,434.28613333405036,NBC064_p3_c16 NBC056_p3_c15 NBC040_p4_c16 NBC056_p27_c65 NBC066_p3_c15
+development-08,How are total net cash outflows calculated?,NBC054_p3_c12 NBC054_p10_c31,dense,0.5,0.6131471927654584,607.6778333335824,NBC054_p3_c12 NBC060_p6_c34 NBC068_p5_c18 NBC054_p2_c8 NBC054_p16_c54
+development-09,What is the definition of operational risk?,NBC069_p2_c6,dense,1.0,1.0,378.2518333337066,NBC069_p2_c6 NBC069_p3_c12 NBC069_p3_c13 NBC051_p2_c6 NBC069_p11_c43
+development-10,What minimum LCR applies from January 2020?,NBC054_p2_c7,dense,0.5,0.6309297535714575,382.922466667272,NBC006_p10_c51 NBC054_p2_c7 NBC054_p2_c9 NBC056_p2_c7 NBC006_p3_c11
+development-11,How often must an institution submit the LCR report?,NBC054_p4_c18,dense,1.0,1.0,368.89206666576985,NBC054_p4_c18 NBC064_p4_c24 NBC042_p4_c13 NBC046_p4_c14 NBC004_p9_c47
+development-12,How are loans past due by 360 days or more classified?,NBC039_p5_c18 NBC002_p7_c30,dense,0.8333333333333333,0.9197207891481876,1448.6414999998185,NBC039_p5_c18 NBC039_p4_c13 NBC002_p7_c30 NBC039_p5_c16 NBC039_p1_c17
+development-13,What is Bakong?,,dense,,,377.28446666672727,NBC014_p2_c10 NBC013_p1_c2
+development-14,What is KHQR?,,dense,,,388.21746666629525,NBC064_p4_c21 NBC064_p1_c2 NBC064_p3_c19 NBC040_p5_c21 NBC066_p3_c14
+development-15,Bitcoin mining,,dense,,,363.5876333331301,NBC057_p3_c13 NBC057_p6_c38 NBC057_p5_c26 NBC057_p4_c22 NBC057_p1_c14
+development-16,zyxwvutsrqp,,dense,,,591.624633333898,NBC050_p20_c73 NBC078_p5_c11 NBC069_p22_c68 NBC069_p15_c54 NBC050_p14_c60
+development-17,What is photosynthesis?,,dense,,,323.3679999999974,NBC069_p6_c30 NBC069_p22_c68 NBC069_p1_c31 NBC069_p22_c69 NBC006_p9_c48
+development-18,Who wrote Hamlet?,,dense,,,684.6595666665962,NBC050_p1_c65 NBC069_p6_c30
+development-19,How does student loan forgiveness work?,,dense,,,291.8214666660788,NBC039_p4_c13 NBC039_p4_c10 NBC039_p7_c30 NBC034_p5_c26 NBC039_p3_c9
+development-20,What is Ethereum?,,dense,,,468.93883333359554,NBC057_p2_c9 NBC057_p2_c7 NBC057_p2_c11 NBC064_p2_c8 NBC040_p1_c48
+development-21,How do volcanoes erupt?,,dense,,,359.30966666637687,NBC050_p1_c72 NBC050_p15_c64 NBC050_p12_c58 NBC050_p17_c68 NBC050_p26_c90
+development-22,What cashback does NBC offer?,,dense,,,331.1598000000231,NBC038_p5_c22 NBC058_p2_c6 NBC060_p1_c29 NBC054_p1_c41 NBC060_p1_c33
+validation-01,How does NBC define cryptoassets?,NBC057_p2_c7,dense,1.0,1.0,369.1640666669021,NBC057_p2_c7 NBC057_p2_c8 NBC057_p2_c11 NBC057_p2_c9 NBC057_p2_c10
+validation-02,What is the purpose of the cryptoasset activity regulation?,NBC057_p1_c3,dense,1.0,1.0,542.6641333336496,NBC057_p1_c3 NBC057_p2_c7 NBC057_p4_c19 NBC057_p4_c18 NBC057_p2_c8
+validation-03,Explain market risk.,NBC051_p2_c6,dense,0.5,0.6309297535714575,400.2961999995023,NBC051_p5_c21 NBC051_p2_c6 NBC050_p22_c79 NBC051_p3_c15 NBC050_p16_c66
+validation-04,What is the classification of an overdraft after 360 days of account inactivity?,NBC039_p1_c17,dense,1.0,1.0,425.83849999997864,NBC039_p1_c17 NBC039_p5_c16 NBC002_p7_c32 NBC039_p1_c14 NBC039_p4_c12
+validation-05,How is the internal loss multiplier used to calculate the operational risk capital requirement?,NBC069_p3_c13,dense,1.0,1.0,466.2616666670753,NBC069_p3_c13 NBC051_p8_c38 NBC069_p3_c12 NBC051_p7_c30 NBC050_p2_c7
+validation-06,What is the risk-weighted asset formula for operational risk?,NBC069_p3_c12,dense,1.0,1.0,393.54466666615434,NBC069_p3_c12 NBC051_p14_c61 NBC050_p1_c8 NBC050_p1_c95 NBC069_p1_c67
+validation-07,Do NBC credit cards earn airline miles?,,dense,,,377.7558666661207,NBC035_p1_c85 NBC034_p6_c37 NBC027_p2_c9 NBC060_p5_c31 NBC029_p1_c8
+validation-08,How do I report a phishing email?,,dense,,,502.38413333378656,NBC034_p7_c39 NBC076_p8_c31 NBC035_p1_c42 NBC034_p7_c38 NBC035_p13_c44
+validation-09,What is Dogecoin?,,dense,,,325.1915333330544,NBC057_p2_c9 NBC057_p2_c7 NBC057_p2_c11 NBC066_p1_c37 NBC057_p1_c3
+validation-10,How far away is the moon?,,dense,,,502.85026666642807,NBC069_p15_c54 NBC069_p7_c32 NBC069_p6_c30 NBC050_p21_c75 NBC050_p1_c63
+validation-11,How do I install Slack?,,dense,,,449.1989999999835,NBC050_p26_c89 NBC050_p15_c64 NBC050_p1_c63 NBC050_p26_c90 NBC050_p22_c79
+validation-12,How does a telescope work?,,dense,,,267.68649999939953,NBC069_p6_c30 NBC043_p7_c22 NBC069_p22_c68 NBC069_p22_c69 NBC057_p1_c3
+test-01,How is the net open position in one foreign currency defined?,NBC031_p7_c25,dense,0.3333333333333333,0.5,487.97939999955514,NBC051_p9_c44 NBC050_p10_c54 NBC031_p7_c25 NBC031_p8_c27 NBC051_p9_c46
+test-02,What distinguishes encumbered and unencumbered assets?,NBC047_p2_c9,dense,1.0,1.0,333.5105666659122,NBC047_p2_c9 NBC060_p4_c25 NBC054_p14_c43 NBC054_p14_c42 NBC035_p19_c72
+test-03,What does the trading book include?,NBC051_p2_c6,dense,0.0,0.0,397.8006333333421,NBC051_p4_c19 NBC051_p12_c60 NBC050_p25_c86 NBC009_p2_c10 NBC069_p9_c39
+test-04,How is a loan past due for 30 days but less than 90 days classified?,NBC039_p4_c13,dense,1.0,1.0,547.3550333335879,NBC039_p4_c13 NBC039_p5_c18 NBC039_p1_c14 NBC002_p1_c29 NBC002_p7_c30
+test-05,How does a countercyclical capital buffer extend the capital conservation buffer?,NBC006_p6_c32,dense,1.0,1.0,387.8720666665079,NBC006_p6_c32 NBC052_p4_c17 NBC058_p5_c24 NBC006_p12_c58 NBC006_p5_c29
+test-06,"Hi, what internal controls must banks maintain for foreign exchange risk?",NBC031_p8_c26,dense,1.0,1.0,407.11723333333794,NBC031_p8_c26 NBC037_p1_c6 NBC051_p9_c45 NBC031_p7_c24 NBC031_p8_c27
+test-07,Does NBC offer tuition scholarships?,,dense,,,345.8056333335359,NBC038_p5_c22 NBC038_p6_c24 NBC038_p5_c19 NBC077_p1_c9 NBC026_p2_c5
+test-08,Can I pay parking tickets through my bank?,,dense,,,542.9963333335763,NBC043_p3_c10 NBC070_p1_c3 NBC070_p1_c4 NBC062_p1_c4 NBC043_p1_c3
+test-09,Can I claim a hotel discount using a credit card?,,dense,,,439.69759999951447,NBC073_p11_c46 NBC009_p11_c59 NBC009_p1_c5 NBC034_p4_c23 NBC034_p6_c36
+test-10,Who won Eurovision?,,dense,,,479.88533333288314,NBC050_p1_c65 NBC069_p1_c70 NBC069_p6_c30 NBC069_p1_c31 NBC069_p15_c54
+test-11,How does an earthquake happen?,,dense,,,349.2429999999634,NBC050_p5_c23 NBC050_p1_c72 NBC050_p1_c20 NBC002_p15_c85 NBC069_p2_c11
+test-12,What are the rules on Airbnb rentals?,,dense,,,514.9066000006618,NBC027_p2_c9 NBC027_p1_c12 NBC009_p13_c71 NBC026_p1_c32 NBC073_p10_c42
+development-01,What does business day mean for check clearing?,NBC013_p3_c10 NBC014_p2_c10,rrf,1.0,1.0,354.4094000001981,NBC013_p3_c10 NBC014_p2_c10 NBC014_p3_c14 NBC013_p4_c12 NBC014_p3_c12
+development-02,Why create a clearing house for US dollar checks?,NBC013_p1_c2,rrf,1.0,1.0,373.4833666664296,NBC013_p1_c2 NBC013_p11_c42 NBC013_p1_c1 NBC013_p1_c45 NBC013_p13_c44
+development-03,What is foreign exchange risk?,NBC031_p7_c25,rrf,0.5,0.6309297535714575,464.7464333326449,NBC050_p10_c52 NBC031_p7_c25 NBC051_p8_c42 NBC050_p10_c55 NBC050_p1_c3
+development-04,What is the purpose of the Prakas on foreign exchange risk?,NBC031_p7_c24,rrf,1.0,1.0,713.5603666665702,NBC031_p7_c24 NBC051_p9_c45 NBC031_p7_c25 NBC051_p8_c41 NBC051_p1_c5
+development-05,What is the denominator of the liquidity coverage ratio?,NBC054_p2_c8,rrf,1.0,1.0,531.412066666841,NBC054_p2_c8 NBC054_p1_c4 NBC054_p12_c32 NBC054_p2_c7 NBC054_p1_c1
+development-06,How do reserve requirements support monetary policy and supervision?,NBC040_p3_c10 NBC056_p2_c9 NBC064_p2_c10 NBC066_p2_c9,rrf,1.0,1.0,1211.075600000792,NBC040_p3_c10 NBC064_p2_c10 NBC056_p2_c9 NBC066_p2_c9 NBC040_p1_c2
+development-07,When does the reserve maintenance period start?,NBC040_p4_c16 NBC056_p3_c15 NBC064_p3_c16 NBC066_p3_c15,rrf,1.0,1.0,470.984966666947,NBC064_p3_c16 NBC056_p3_c15 NBC040_p4_c16 NBC066_p3_c15 NBC040_p19_c56
+development-08,How are total net cash outflows calculated?,NBC054_p3_c12 NBC054_p10_c31,rrf,0.5,0.6131471927654584,503.6212333337365,NBC054_p3_c12 NBC054_p2_c8 NBC054_p16_c54 NBC060_p6_c34 NBC068_p5_c18
+development-09,What is the definition of operational risk?,NBC069_p2_c6,rrf,0.5,0.6309297535714575,671.6644333337172,NBC069_p3_c12 NBC069_p2_c6 NBC051_p2_c6 NBC069_p3_c13 NBC069_p11_c43
+development-10,What minimum LCR applies from January 2020?,NBC054_p2_c7,rrf,0.3333333333333333,0.5,407.98559999954404,NBC006_p10_c51 NBC054_p2_c9 NBC054_p2_c7 NBC058_p5_c18 NBC064_p27_c76
+development-11,How often must an institution submit the LCR report?,NBC054_p4_c18,rrf,1.0,1.0,445.6159333324952,NBC054_p4_c18 NBC004_p9_c47 NBC060_p3_c14 NBC046_p4_c14 NBC064_p4_c24
+development-12,How are loans past due by 360 days or more classified?,NBC039_p5_c18 NBC002_p7_c30,rrf,1.0,1.0,1391.0534999995434,NBC039_p5_c18 NBC002_p7_c30 NBC039_p1_c17 NBC039_p5_c16 NBC039_p4_c13
+development-13,What is Bakong?,,rrf,,,404.5583666659998,NBC014_p2_c10 NBC013_p1_c2
+development-14,What is KHQR?,,rrf,,,319.7475999998763,NBC064_p4_c21 NBC064_p1_c2 NBC064_p3_c19 NBC040_p5_c21 NBC066_p3_c14
+development-15,Bitcoin mining,,rrf,,,304.08553333412175,NBC057_p3_c13 NBC057_p6_c38 NBC057_p5_c26 NBC057_p4_c22 NBC057_p1_c14
+development-16,zyxwvutsrqp,,rrf,,,513.4776666661006,NBC050_p20_c73 NBC078_p5_c11 NBC069_p22_c68 NBC069_p15_c54 NBC050_p14_c60
+development-17,What is photosynthesis?,,rrf,,,328.2750333328295,NBC069_p6_c30 NBC069_p22_c68 NBC069_p1_c31 NBC069_p22_c69 NBC006_p9_c48
+development-18,Who wrote Hamlet?,,rrf,,,695.4300333339537,NBC050_p1_c65 NBC069_p6_c30
+development-19,How does student loan forgiveness work?,,rrf,,,335.5000666670094,NBC039_p7_c30 NBC039_p3_c8 NBC039_p6_c27 NBC046_p4_c15 NBC073_p11_c45
+development-20,What is Ethereum?,,rrf,,,466.86143333317887,NBC057_p2_c9 NBC057_p2_c7 NBC057_p2_c11 NBC064_p2_c8 NBC040_p1_c48
+development-21,How do volcanoes erupt?,,rrf,,,410.2074333331984,NBC050_p1_c72 NBC050_p15_c64 NBC050_p12_c58 NBC050_p17_c68 NBC050_p26_c90
+development-22,What cashback does NBC offer?,,rrf,,,368.7703333337898,NBC054_p1_c41 NBC038_p5_c22 NBC058_p2_c6 NBC060_p1_c29 NBC060_p1_c33
+validation-01,How does NBC define cryptoassets?,NBC057_p2_c7,rrf,1.0,1.0,424.2644666665001,NBC057_p2_c7 NBC057_p2_c8 NBC057_p5_c26 NBC057_p6_c35 NBC057_p4_c21
+validation-02,What is the purpose of the cryptoasset activity regulation?,NBC057_p1_c3,rrf,1.0,1.0,600.7948333329599,NBC057_p1_c3 NBC057_p2_c7 NBC057_p2_c8 NBC057_p4_c19 NBC057_p4_c21
+validation-03,Explain market risk.,NBC051_p2_c6,rrf,0.5,0.6309297535714575,1033.7373000002117,NBC051_p5_c21 NBC051_p2_c6 NBC051_p3_c15 NBC051_p1_c7 NBC051_p4_c20
+validation-04,What is the classification of an overdraft after 360 days of account inactivity?,NBC039_p1_c17,rrf,1.0,1.0,599.2230333334495,NBC039_p1_c17 NBC039_p5_c16 NBC002_p7_c32 NBC039_p1_c14 NBC039_p4_c12
+validation-05,How is the internal loss multiplier used to calculate the operational risk capital requirement?,NBC069_p3_c13,rrf,1.0,1.0,583.2374333337308,NBC069_p3_c13 NBC050_p4_c21 NBC069_p3_c12 NBC050_p10_c55 NBC069_p3_c14
+validation-06,What is the risk-weighted asset formula for operational risk?,NBC069_p3_c12,rrf,1.0,1.0,486.1721333339422,NBC069_p3_c12 NBC069_p1_c67 NBC050_p1_c8 NBC062_p2_c6 NBC050_p4_c21
+validation-07,Do NBC credit cards earn airline miles?,,rrf,,,351.61016666643263,NBC060_p5_c31 NBC060_p1_c33 NBC029_p4_c15 NBC027_p1_c5 NBC046_p2_c6
+validation-08,How do I report a phishing email?,,rrf,,,508.91726666668546,NBC034_p7_c39 NBC035_p13_c44 NBC035_p12_c39 NBC076_p6_c20 NBC076_p8_c31
+validation-09,What is Dogecoin?,,rrf,,,382.3326333337415,NBC057_p2_c9 NBC057_p2_c7 NBC057_p2_c11 NBC066_p1_c37 NBC057_p1_c3
+validation-10,How far away is the moon?,,rrf,,,633.4570666670819,NBC050_p26_c90 NBC069_p15_c54 NBC069_p7_c32 NBC069_p6_c30 NBC050_p21_c75
+validation-11,How do I install Slack?,,rrf,,,500.3608333330097,NBC050_p26_c89 NBC050_p15_c64 NBC050_p1_c63 NBC050_p26_c90 NBC050_p22_c79
+validation-12,How does a telescope work?,,rrf,,,279.259433333209,NBC035_p13_c44 NBC039_p6_c24 NBC069_p6_c30 NBC043_p7_c22 NBC069_p22_c68
+test-01,How is the net open position in one foreign currency defined?,NBC031_p7_c25,rrf,1.0,1.0,587.257466666415,NBC031_p7_c25 NBC051_p9_c44 NBC031_p8_c27 NBC050_p10_c54 NBC051_p8_c43
+test-02,What distinguishes encumbered and unencumbered assets?,NBC047_p2_c9,rrf,1.0,1.0,363.2747000004504,NBC047_p2_c9 NBC060_p4_c25 NBC054_p14_c42 NBC054_p14_c43 NBC054_p7_c24
+test-03,What does the trading book include?,NBC051_p2_c6,rrf,0.0,0.0,503.97000000036013,NBC051_p4_c19 NBC009_p2_c10 NBC051_p12_c60 NBC051_p5_c23 NBC051_p5_c21
+test-04,How is a loan past due for 30 days but less than 90 days classified?,NBC039_p4_c13,rrf,1.0,1.0,626.1232999998659,NBC039_p4_c13 NBC039_p1_c14 NBC039_p5_c18 NBC002_p1_c29 NBC002_p1_c31
+test-05,How does a countercyclical capital buffer extend the capital conservation buffer?,NBC006_p6_c32,rrf,1.0,1.0,441.4920333335128,NBC006_p6_c32 NBC052_p4_c17 NBC058_p5_c24 NBC052_p14_c50 NBC006_p12_c58
+test-06,"Hi, what internal controls must banks maintain for foreign exchange risk?",NBC031_p8_c26,rrf,1.0,1.0,595.0489333336009,NBC031_p8_c26 NBC037_p1_c6 NBC051_p9_c45 NBC031_p7_c24 NBC035_p14_c50
+test-07,Does NBC offer tuition scholarships?,,rrf,,,358.52680000001175,NBC002_p23_c133 NBC038_p5_c22 NBC038_p6_c24 NBC038_p5_c19 NBC077_p1_c9
+test-08,Can I pay parking tickets through my bank?,,rrf,,,502.002833332881,NBC070_p1_c3 NBC070_p1_c4 NBC075_p3_c9 NBC070_p1_c5 NBC012_p1_c7
+test-09,Can I claim a hotel discount using a credit card?,,rrf,,,545.7266666671785,NBC073_p1_c70 NBC027_p1_c5 NBC073_p21_c74 NBC073_p20_c72 NBC035_p4_c10
+test-10,Who won Eurovision?,,rrf,,,356.2485333332006,NBC050_p1_c65 NBC069_p1_c70 NBC069_p6_c30 NBC069_p1_c31 NBC069_p15_c54
+test-11,How does an earthquake happen?,,rrf,,,377.6626000005005,NBC069_p2_c11 NBC050_p4_c19 NBC031_p7_c25 NBC050_p5_c23 NBC050_p1_c72
+test-12,What are the rules on Airbnb rentals?,,rrf,,,455.3538000000117,NBC027_p1_c12 NBC026_p5_c17 NBC073_p8_c33 NBC073_p10_c42 NBC027_p2_c9
+development-01,What does business day mean for check clearing?,NBC013_p3_c10 NBC014_p2_c10,rules,1.0,1.0,401.57566666615213,NBC013_p3_c10 NBC014_p2_c10 NBC014_p3_c14 NBC013_p4_c12 NBC014_p3_c12
+development-02,Why create a clearing house for US dollar checks?,NBC013_p1_c2,rules,1.0,1.0,372.78030000076495,NBC013_p1_c2 NBC013_p11_c42 NBC013_p1_c1 NBC013_p1_c45 NBC013_p13_c44
+development-03,What is foreign exchange risk?,NBC031_p7_c25,rules,0.5,0.6309297535714575,510.30470000053657,NBC050_p10_c52 NBC031_p7_c25 NBC051_p8_c42 NBC050_p10_c55 NBC050_p1_c3
+development-04,What is the purpose of the Prakas on foreign exchange risk?,NBC031_p7_c24,rules,1.0,1.0,700.8760000001834,NBC031_p7_c24 NBC051_p9_c45 NBC031_p7_c25 NBC051_p8_c41 NBC051_p1_c5
+development-05,What is the denominator of the liquidity coverage ratio?,NBC054_p2_c8,rules,1.0,1.0,554.1589666675767,NBC054_p2_c8 NBC054_p1_c4 NBC054_p12_c32 NBC054_p2_c7 NBC054_p1_c1
+development-06,How do reserve requirements support monetary policy and supervision?,NBC040_p3_c10 NBC056_p2_c9 NBC064_p2_c10 NBC066_p2_c9,rules,1.0,1.0,969.5621666669467,NBC040_p3_c10 NBC064_p2_c10 NBC056_p2_c9 NBC066_p2_c9 NBC040_p1_c2
+development-07,When does the reserve maintenance period start?,NBC040_p4_c16 NBC056_p3_c15 NBC064_p3_c16 NBC066_p3_c15,rules,1.0,1.0,482.89539999920333,NBC064_p3_c16 NBC056_p3_c15 NBC040_p4_c16 NBC066_p3_c15 NBC040_p19_c56
+development-08,How are total net cash outflows calculated?,NBC054_p3_c12 NBC054_p10_c31,rules,0.5,0.6131471927654584,510.61196666705655,NBC054_p3_c12 NBC054_p2_c8 NBC054_p16_c54 NBC060_p6_c34 NBC068_p5_c18
+development-09,What is the definition of operational risk?,NBC069_p2_c6,rules,1.0,1.0,731.54596666609,NBC069_p2_c6 NBC069_p3_c12 NBC051_p2_c6 NBC069_p3_c13 NBC069_p11_c43
+development-10,What minimum LCR applies from January 2020?,NBC054_p2_c7,rules,0.3333333333333333,0.5,517.6848666663622,NBC006_p10_c51 NBC054_p2_c9 NBC054_p2_c7 NBC058_p5_c18 NBC064_p27_c76
+development-11,How often must an institution submit the LCR report?,NBC054_p4_c18,rules,1.0,1.0,458.83903333318204,NBC054_p4_c18 NBC004_p9_c47 NBC060_p3_c14 NBC046_p4_c14 NBC064_p4_c24
+development-12,How are loans past due by 360 days or more classified?,NBC039_p5_c18 NBC002_p7_c30,rules,1.0,1.0,819.0658333326913,NBC039_p5_c18 NBC002_p7_c30 NBC039_p1_c17 NBC039_p5_c16 NBC039_p4_c13
+development-13,What is Bakong?,,rules,,,408.1072999997559,NBC014_p2_c10 NBC013_p1_c2
+development-14,What is KHQR?,,rules,,,586.3208333327444,NBC064_p4_c21 NBC064_p1_c2 NBC064_p3_c19 NBC040_p5_c21 NBC066_p3_c14
+development-15,Bitcoin mining,,rules,,,310.9373333336407,NBC057_p3_c13 NBC057_p6_c38 NBC057_p5_c26 NBC057_p4_c22 NBC057_p1_c14
+development-16,zyxwvutsrqp,,rules,,,456.1089000004965,NBC050_p20_c73 NBC078_p5_c11 NBC069_p22_c68 NBC069_p15_c54 NBC050_p14_c60
+development-17,What is photosynthesis?,,rules,,,345.88306666652596,NBC069_p6_c30 NBC069_p22_c68 NBC069_p1_c31 NBC069_p22_c69 NBC006_p9_c48
+development-18,Who wrote Hamlet?,,rules,,,1103.5386999998689,NBC050_p1_c65 NBC069_p6_c30
+development-19,How does student loan forgiveness work?,,rules,,,352.6137333337829,NBC039_p7_c30 NBC039_p3_c8 NBC039_p6_c27 NBC046_p4_c15 NBC073_p11_c45
+development-20,What is Ethereum?,,rules,,,557.328166667503,NBC057_p2_c9 NBC057_p2_c7 NBC057_p2_c11 NBC064_p2_c8 NBC040_p1_c48
+development-21,How do volcanoes erupt?,,rules,,,330.6492333328303,NBC050_p1_c72 NBC050_p15_c64 NBC050_p12_c58 NBC050_p17_c68 NBC050_p26_c90
+development-22,What cashback does NBC offer?,,rules,,,476.2120000001839,NBC054_p1_c41 NBC038_p5_c22 NBC058_p2_c6 NBC060_p1_c29 NBC060_p1_c33
+validation-01,How does NBC define cryptoassets?,NBC057_p2_c7,rules,1.0,1.0,446.24963333383977,NBC057_p2_c7 NBC057_p2_c8 NBC057_p5_c26 NBC057_p6_c35 NBC057_p4_c21
+validation-02,What is the purpose of the cryptoasset activity regulation?,NBC057_p1_c3,rules,1.0,1.0,520.1566999997643,NBC057_p1_c3 NBC057_p2_c7 NBC057_p2_c8 NBC057_p4_c19 NBC057_p4_c21
+validation-03,Explain market risk.,NBC051_p2_c6,rules,0.0,0.0,512.582666666276,NBC051_p1_c1 NBC051_p6_c25 NBC051_p7_c31 NBC051_p7_c32 NBC051_p7_c36
+validation-04,What is the classification of an overdraft after 360 days of account inactivity?,NBC039_p1_c17,rules,1.0,1.0,541.2085000001147,NBC039_p1_c17 NBC039_p5_c16 NBC002_p7_c32 NBC039_p1_c14 NBC039_p4_c12
+validation-05,How is the internal loss multiplier used to calculate the operational risk capital requirement?,NBC069_p3_c13,rules,1.0,1.0,575.941233333045,NBC069_p3_c13 NBC050_p4_c21 NBC069_p3_c12 NBC050_p10_c55 NBC069_p3_c14
+validation-06,What is the risk-weighted asset formula for operational risk?,NBC069_p3_c12,rules,1.0,1.0,583.7472333326635,NBC069_p3_c12 NBC069_p1_c67 NBC050_p1_c8 NBC062_p2_c6 NBC050_p4_c21
+validation-07,Do NBC credit cards earn airline miles?,,rules,,,388.013266667258,NBC060_p5_c31 NBC060_p1_c33 NBC029_p4_c15 NBC027_p1_c5 NBC046_p2_c6
+validation-08,How do I report a phishing email?,,rules,,,725.0560333335064,NBC034_p7_c39 NBC035_p13_c44 NBC035_p12_c39 NBC076_p6_c20 NBC076_p8_c31
+validation-09,What is Dogecoin?,,rules,,,428.66923333349405,NBC057_p2_c9 NBC057_p2_c7 NBC057_p2_c11 NBC066_p1_c37 NBC057_p1_c3
+validation-10,How far away is the moon?,,rules,,,375.75226666679856,NBC050_p26_c90 NBC069_p15_c54 NBC069_p7_c32 NBC069_p6_c30 NBC050_p21_c75
+validation-11,How do I install Slack?,,rules,,,500.8205666666375,NBC050_p26_c89 NBC050_p15_c64 NBC050_p1_c63 NBC050_p26_c90 NBC050_p22_c79
+validation-12,How does a telescope work?,,rules,,,331.65973333355697,NBC035_p13_c44 NBC039_p6_c24 NBC069_p6_c30 NBC043_p7_c22 NBC069_p22_c68
+test-01,How is the net open position in one foreign currency defined?,NBC031_p7_c25,rules,1.0,1.0,459.8398333334141,NBC031_p7_c25 NBC051_p9_c44 NBC031_p8_c27 NBC050_p10_c54 NBC051_p8_c43
+test-02,What distinguishes encumbered and unencumbered assets?,NBC047_p2_c9,rules,1.0,1.0,528.3095333331099,NBC047_p2_c9 NBC060_p4_c25 NBC054_p14_c42 NBC054_p14_c43 NBC054_p7_c24
+test-03,What does the trading book include?,NBC051_p2_c6,rules,1.0,1.0,570.16066666741,NBC051_p2_c6 NBC051_p4_c19 NBC009_p2_c10 NBC051_p12_c60 NBC051_p5_c23
+test-04,How is a loan past due for 30 days but less than 90 days classified?,NBC039_p4_c13,rules,1.0,1.0,568.9888666662833,NBC039_p4_c13 NBC039_p1_c14 NBC039_p5_c18 NBC002_p1_c29 NBC002_p1_c31
+test-05,How does a countercyclical capital buffer extend the capital conservation buffer?,NBC006_p6_c32,rules,1.0,1.0,537.5160333339105,NBC006_p6_c32 NBC052_p4_c17 NBC058_p5_c24 NBC052_p14_c50 NBC006_p12_c58
+test-06,"Hi, what internal controls must banks maintain for foreign exchange risk?",NBC031_p8_c26,rules,1.0,1.0,571.573099999417,NBC031_p8_c26 NBC037_p1_c6 NBC051_p9_c45 NBC031_p7_c24 NBC035_p14_c50
+test-07,Does NBC offer tuition scholarships?,,rules,,,373.16226666613755,NBC002_p23_c133 NBC038_p5_c22 NBC038_p6_c24 NBC038_p5_c19 NBC077_p1_c9
+test-08,Can I pay parking tickets through my bank?,,rules,,,681.3578999996631,NBC070_p1_c3 NBC070_p1_c4 NBC075_p3_c9 NBC070_p1_c5 NBC012_p1_c7
+test-09,Can I claim a hotel discount using a credit card?,,rules,,,462.86976666669943,NBC073_p1_c70 NBC027_p1_c5 NBC073_p21_c74 NBC073_p20_c72 NBC035_p4_c10
+test-10,Who won Eurovision?,,rules,,,321.0345000000719,NBC050_p1_c65 NBC069_p1_c70 NBC069_p6_c30 NBC069_p1_c31 NBC069_p15_c54
+test-11,How does an earthquake happen?,,rules,,,344.5951000000302,NBC069_p2_c11 NBC050_p4_c19 NBC031_p7_c25 NBC050_p5_c23 NBC050_p1_c72
+test-12,What are the rules on Airbnb rentals?,,rules,,,705.5377000003015,NBC027_p1_c12 NBC026_p5_c17 NBC073_p8_c33 NBC073_p10_c42 NBC027_p2_c9
