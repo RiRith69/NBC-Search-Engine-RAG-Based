@@ -1,5 +1,7 @@
 # NBC Search Engine
 
+Start with the [step-by-step project walkthrough](docs/13-Project-process.md) to follow a question from PDF to citation. Use the [technology and setup guide](docs/14-Technology-guide.md) to find the responsible files, dependencies and settings. The [current evaluation](docs/evaluation-current/README.md) compares retrieval alone with the full answer workflow.
+
 Ask an English question about National Bank of Cambodia documents. The chat displays a structured Gemini answer with direct citations. See [Gemini setup](docs/10-Future-LLM.md), [the original generation benchmark](docs/post-llm/README.md) and [the answer optimization comparison](docs/optimized/README.md).
 
 **Start in sample mode.** The included BM25 engine searches four historical excerpts. Chat answers require `GEMINI_API_KEY` in `backend/.env`. The retrieval-only API works without a key. Chat sends the question and selected evidence to Google. Use only public questions and public collections. Verify answers against current regulations.
@@ -69,11 +71,12 @@ The hybrid adapter uses the configured read-only connection and local embedding 
 - `backend/app` holds FastAPI routes, validation, the BM25 functions, the adapter and a read-only database module.
 - `frontend` contains the Next.js App Router, TypeScript, React, Tailwind, shadcn/ui components, Lucide icons and fetch client.
 - `backend/tests` and `frontend/tests` contain automated tests. See [test instructions](docs/09-Tests.md).
+- `RAG` contains the document preparation notebooks, data exports, migration tools and the shared keyword preprocessing module used by hybrid search.
 - `originals` preserves the BM25 notebook and the two supplied prompt formats. No notebook execution is required.
 - `sample` contains the small demonstration corpus. See the [source register](docs/12-Delivery-and-sources.md).
 - `docs` covers the 12 numbered sections in your brief. Section 11 tracks its five development stages.
 
-## Guide to sections 01–12
+## Documentation
 
 | Section | Included work |
 | --- | --- |
@@ -89,3 +92,5 @@ The hybrid adapter uses the configured read-only connection and local embedding 
 | [10 · Gemini answers](docs/10-Future-LLM.md) | Setup, prompt, citation checks and troubleshooting |
 | [11 · Workflow](docs/11-Development-stages.md) | Status of the five requested stages |
 | [12 · Delivery](docs/12-Delivery-and-sources.md) | Original sources, remaining inputs and verification checklist |
+| [13 · Project process](docs/13-Project-process.md) | Document preparation, live queries, worked example and evaluation |
+| [14 · Technology guide](docs/14-Technology-guide.md) | Components, versions, data contracts, configuration, tests and troubleshooting |

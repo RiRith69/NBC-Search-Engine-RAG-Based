@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="821" viewBox="0 0 1280 821" role="img" aria-labelledby="title desc">
+  <title id="title">NBC Banking Regulation Search Engine | Hybrid RAG</title>
+  <desc id="desc">A. Offline English PDF ingestion, keyword and vector indexing and source metadata. B. Online intent routing, dense search, BM25 fusion, context, Gemini, verification and citations. C. Evaluation of retrieval, answers and local resource use.</desc>
+  <rect width="1280" height="821" fill="#FFFFFF" />
+  <text x="640" y="34" fill="#111827" font-size="22" font-weight="900" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">NBC BANKING REGULATIONS SEARCH ENGINE (HYBRID RETRIEVAL + GEMINI RAG)</text>
+  <text x="640" y="56" fill="#475466" font-size="13.8" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">System Architecture  •  Offline Document Indexing  •  Online Hybrid Search and Cited Answers  •  Evaluation Benchmarks</text>
+  <rect x="15" y="75" width="1250" height="264" rx="13" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.4" />
+  <text x="32" y="99" fill="#111827" font-size="14.2" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="start">A. DOCUMENT INGESTION, INDEXING &amp; SOURCE METADATA (OFFLINE)</text>
+  <rect x="15" y="358" width="1250" height="273" rx="13" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.4" />
+  <text x="32" y="382" fill="#111827" font-size="14.2" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="start">B. ENGLISH SEARCH &amp; CITED RAG ANSWERS (ONLINE)</text>
+  <rect x="15" y="651" width="1250" height="155" rx="13" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.4" />
+  <text x="32" y="675" fill="#111827" font-size="14.2" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="start">C. RETRIEVAL, ANSWER QUALITY &amp; RESOURCE EVALUATION (BENCHMARKS)</text>
+  <g id="pdf">
+    <rect x="30" y="162" width="192" height="94" rx="10" fill="#EFF6FF" stroke="#1D4EC4" stroke-width="1.95" />
+    <text x="126.0" y="185.79999999999998" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">1. NBC Documents</text>
+    <text x="126.0" y="207.79999999999998" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">English PDF collection</text>
+    <text x="126.0" y="225.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Banking regulations</text>
+    <text x="126.0" y="242.39999999999998" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">and Prakas</text>
+  </g>
+  <g id="extract">
+    <rect x="254" y="162" width="202" height="94" rx="10" fill="#EFF6FF" stroke="#1D4EC4" stroke-width="1.95" />
+    <text x="355.0" y="185.79999999999998" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">2. Extraction &amp; OCR</text>
+    <text x="355.0" y="207.79999999999998" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Extract PDF text</text>
+    <text x="355.0" y="225.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Run OCR on scanned pages</text>
+    <text x="355.0" y="242.39999999999998" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Clean and normalize text</text>
+  </g>
+  <g id="chunk">
+    <rect x="489" y="162" width="198" height="94" rx="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.95" />
+    <text x="588.0" y="185.79999999999998" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">3. Article-Based Chunks</text>
+    <text x="588.0" y="207.79999999999998" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Split text into passages</text>
+    <text x="588.0" y="225.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Keep page references</text>
+    <text x="588.0" y="242.39999999999998" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Assign unique chunk IDs</text>
+  </g>
+  <g id="tokens">
+    <rect x="738" y="111" width="222" height="64" rx="10" fill="#EFF6FF" stroke="#1D4EC4" stroke-width="1.95" />
+    <text x="849.0" y="137.1" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">4a. Keyword Processing</text>
+    <text x="849.0" y="159.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Tokenize, filter and stem terms</text>
+  </g>
+  <g id="terms">
+    <rect x="992" y="111" width="258" height="64" rx="10" fill="#EFF6FF" stroke="#1D4EC4" stroke-width="1.95" />
+    <text x="1121.0" y="137.1" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">PostgreSQL / BM25</text>
+    <text x="1121.0" y="159.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Term frequencies and chunk lengths</text>
+  </g>
+  <g id="emb">
+    <rect x="738" y="185" width="222" height="64" rx="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.95" />
+    <text x="849.0" y="211.1" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">4b. Dense Embeddings</text>
+    <text x="849.0" y="233.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Encode passages with BGE-M3</text>
+  </g>
+  <g id="vec">
+    <rect x="992" y="185" width="258" height="64" rx="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.95" />
+    <text x="1121.0" y="211.1" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">PostgreSQL / pgvector</text>
+    <text x="1121.0" y="233.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Vectors for cosine distance search</text>
+  </g>
+  <g id="meta">
+    <rect x="738" y="260" width="222" height="64" rx="10" fill="#EFF6FF" stroke="#1D4EC4" stroke-width="1.95" />
+    <text x="849.0" y="286.1" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">4c. Source Metadata</text>
+    <text x="849.0" y="308.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Document ID, filename and page</text>
+  </g>
+  <g id="source">
+    <rect x="992" y="260" width="258" height="64" rx="10" fill="#EFF6FF" stroke="#1D4EC4" stroke-width="1.95" />
+    <text x="1121.0" y="286.1" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Citation Records</text>
+    <text x="1121.0" y="308.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Page references and reviewed titles</text>
+  </g>
+  <polyline points="222,209 244,209" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="242,204.5 254,209 242,213.5" fill="#1F2937" />
+  <polyline points="456,209 479,209" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="477,204.5 489,209 477,213.5" fill="#1F2937" />
+  <polyline points="687,209 712,209 712,143 728,143" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="726,138.5 738,143 726,147.5" fill="#1F2937" />
+  <polyline points="960,143 982,143" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="980,138.5 992,143 980,147.5" fill="#1F2937" />
+  <polyline points="687,209 712,209 712,217 728,217" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="726,212.5 738,217 726,221.5" fill="#1F2937" />
+  <polyline points="960,217 982,217" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="980,212.5 992,217 980,221.5" fill="#1F2937" />
+  <polyline points="687,209 712,209 712,292 728,292" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="726,287.5 738,292 726,296.5" fill="#1F2937" />
+  <polyline points="960,292 982,292" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="980,287.5 992,292 980,296.5" fill="#1F2937" />
+  <g id="question">
+    <rect x="30" y="459" width="158" height="90" rx="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.95" />
+    <text x="109.0" y="480.8" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">User Question</text>
+    <text x="109.0" y="502.8" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Next.js web chat</text>
+    <text x="109.0" y="520.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">English query</text>
+    <text x="109.0" y="537.4" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Passage limit K</text>
+  </g>
+  <g id="intent">
+    <rect x="216" y="459" width="182" height="90" rx="10" fill="#EFF6FF" stroke="#1D4EC4" stroke-width="1.95" />
+    <text x="307.0" y="480.8" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">FastAPI &amp; Intent Rules</text>
+    <text x="307.0" y="502.8" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Validate the request</text>
+    <text x="307.0" y="520.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Normalize the query</text>
+    <text x="307.0" y="537.4" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Classify intent</text>
+  </g>
+  <g id="preset">
+    <rect x="435" y="397" width="263" height="81" rx="10" fill="#EFF6FF" stroke="#1D4EC4" stroke-width="1.95" />
+    <text x="566.5" y="422.95000000000005" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Predefined Responses</text>
+    <text x="566.5" y="444.95000000000005" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Social or off-topic messages</text>
+    <text x="566.5" y="462.25000000000006" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Unsupported languages</text>
+  </g>
+  <g id="chat">
+    <rect x="1013" y="397" width="237" height="88" rx="10" fill="#EFF6FF" stroke="#1D4EC4" stroke-width="1.95" />
+    <text x="1131.5" y="417.8" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Chat Response</text>
+    <text x="1131.5" y="439.8" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Answer with clickable links</text>
+    <text x="1131.5" y="457.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">to NBC pages, a preset reply</text>
+    <text x="1131.5" y="474.40000000000003" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">or a fallback message</text>
+  </g>
+  <g id="dense">
+    <rect x="435" y="518" width="162" height="88" rx="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.95" />
+    <text x="516.0" y="538.8000000000001" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Dense Search</text>
+    <text x="516.0" y="560.8000000000001" fill="#475466" font-size="12.7" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">BGE-M3 query vector</text>
+    <text x="516.0" y="578.1" fill="#475466" font-size="12.7" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">pgvector cosine search</text>
+    <text x="516.0" y="595.4000000000001" fill="#475466" font-size="12.7" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Up to 50 candidates</text>
+  </g>
+  <g id="rrf">
+    <rect x="625" y="518" width="173" height="88" rx="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.95" />
+    <text x="711.5" y="538.8000000000001" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">BM25 + RRF</text>
+    <text x="711.5" y="560.8000000000001" fill="#475466" font-size="12.8" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Boost dense hits that</text>
+    <text x="711.5" y="578.1" fill="#475466" font-size="12.8" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">also match keywords</text>
+    <text x="711.5" y="595.4000000000001" fill="#475466" font-size="12.8" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Keep top K (default 5)</text>
+  </g>
+  <g id="evidence">
+    <rect x="824" y="518" width="161" height="88" rx="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.95" />
+    <text x="904.5" y="538.8000000000001" fill="#111827" font-size="14.1" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Evidence &amp; Context</text>
+    <text x="904.5" y="560.8000000000001" fill="#475466" font-size="12.6" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Promote key articles</text>
+    <text x="904.5" y="578.1" fill="#475466" font-size="12.6" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Check topic relevance</text>
+    <text x="904.5" y="595.4000000000001" fill="#475466" font-size="12.6" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Select whole passages</text>
+  </g>
+  <g id="llm">
+    <rect x="1013" y="518" width="237" height="88" rx="10" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.95" />
+    <text x="1131.5" y="538.8000000000001" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Gemini 3.1 Flash-Lite</text>
+    <text x="1131.5" y="560.8000000000001" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Prompt with selected passages</text>
+    <text x="1131.5" y="578.1" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Gemini generates cited claims</text>
+    <text x="1131.5" y="595.4000000000001" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">API checks quotes, ranks and ratios</text>
+  </g>
+  <polyline points="188,504 206,504" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="204,499.5 216,504 204,508.5" fill="#1F2937" />
+  <polyline points="398,504 416,504 416,437.5 425,437.5" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="423,433 435,437.5 423,442" fill="#1F2937" />
+  <polyline points="398,504 416,504 416,562 425,562" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="423,557.5 435,562 423,566.5" fill="#1F2937" />
+  <polyline points="698,437.5 1003,437.5" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="1001,433 1013,437.5 1001,442" fill="#1F2937" />
+  <text x="855" y="427" fill="#475466" font-size="12.9" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Direct reply without retrieval or Gemini</text>
+  <polyline points="597,562 615,562" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="613,557.5 625,562 613,566.5" fill="#1F2937" />
+  <polyline points="798,562 814,562" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="812,557.5 824,562 812,566.5" fill="#1F2937" />
+  <polyline points="985,562 1003,562" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="1001,557.5 1013,562 1001,566.5" fill="#1F2937" />
+  <polyline points="1131.5,518 1131.5,495" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="1127,497 1131.5,485 1136,497" fill="#1F2937" />
+  <polyline points="904.5,518 904.5,469 1003,469" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="1001,464.5 1013,469 1001,473.5" fill="#1F2937" />
+  <text x="894" y="461" fill="#475466" font-size="12.5" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">No usable evidence</text>
+  <text x="1190" y="505" fill="#475466" font-size="12.3" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">After checks</text>
+  <g id="qrels">
+    <rect x="30" y="693" width="275" height="90" rx="10" fill="#F0FDF4" stroke="#187D43" stroke-width="1.95" />
+    <text x="167.5" y="723.45" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">1. Test Queries &amp; Labels</text>
+    <text x="167.5" y="745.45" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Answerable and unsupported queries</text>
+    <text x="167.5" y="762.75" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Known relevant passage IDs</text>
+  </g>
+  <g id="paired">
+    <rect x="337" y="693" width="284" height="90" rx="10" fill="#F0FDF4" stroke="#187D43" stroke-width="1.95" />
+    <text x="479.0" y="723.45" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">2. Paired Comparisons</text>
+    <text x="479.0" y="745.45" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Retrieval only vs. retrieval + Gemini</text>
+    <text x="479.0" y="762.75" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Original vs. revised RAG answers</text>
+  </g>
+  <g id="metrics">
+    <rect x="653" y="693" width="284" height="90" rx="10" fill="#F0FDF4" stroke="#187D43" stroke-width="1.95" />
+    <text x="795.0" y="723.45" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">3. Retrieval &amp; Answer Quality</text>
+    <text x="795.0" y="745.45" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Precision@K, Recall@K, Hit@K, MRR@K</text>
+    <text x="795.0" y="762.75" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Fact coverage, citations and refusals</text>
+  </g>
+  <g id="resources">
+    <rect x="969" y="693" width="281" height="90" rx="10" fill="#F0FDF4" stroke="#187D43" stroke-width="1.95" />
+    <text x="1109.5" y="723.45" fill="#111827" font-size="14.4" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">4. Speed &amp; Resource Use</text>
+    <text x="1109.5" y="745.45" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Retrieval and end-to-end latency</text>
+    <text x="1109.5" y="762.75" fill="#475466" font-size="13" font-weight="400" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Local CPU, RAM and database size</text>
+  </g>
+  <polyline points="305,738 327,738" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="325,733.5 337,738 325,742.5" fill="#1F2937" />
+  <polyline points="621,738 643,738" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="641,733.5 653,738 641,742.5" fill="#1F2937" />
+  <polyline points="937,738 959,738" stroke="#1F2937" fill="none" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="957,733.5 969,738 957,742.5" fill="#1F2937" />
+</svg>

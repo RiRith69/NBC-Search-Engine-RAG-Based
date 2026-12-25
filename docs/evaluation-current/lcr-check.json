@@ -1,0 +1,51 @@
+[
+  {
+    "query": "What is the minimum liquidity coverage ratio required for banks?",
+    "generate_answer": false,
+    "http_ms": 406.9453000001886,
+    "context": [
+      "NBC054_p1_c4",
+      "NBC054_p12_c32",
+      "NBC054_p2_c5",
+      "NBC060_p1_c2",
+      "NBC054_p1_c1"
+    ],
+    "answer_status": null,
+    "page_2_quote_and_value": null,
+    "claims": []
+  },
+  {
+    "query": "What is the minimum liquidity coverage ratio required for banks?",
+    "generate_answer": true,
+    "http_ms": 5618.114500000047,
+    "context": [
+      "NBC054_p2_c7",
+      "NBC054_p1_c1",
+      "NBC054_p1_c4",
+      "NBC054_p12_c32",
+      "NBC054_p5_c21"
+    ],
+    "answer_status": "answered",
+    "page_2_quote_and_value": true,
+    "claims": [
+      {
+        "section": "Answer",
+        "text": "Under the Prakas on Liquidity Coverage Ratio (B7-015-349 Prokor), banking institutions are required to maintain a Liquidity Coverage Ratio (LCR) of at least 100%. This requirement became effective on January 1, 2020.",
+        "source_rank": 1,
+        "quote": "article 4. the institution shall, at all time, maintain its lcr of at least 100% (one hundred percent) from the 1 january 2020."
+      },
+      {
+        "section": "Scope",
+        "text": "The minimum LCR requirement applies to all deposit-taking banks and financial institutions, referred to collectively as institutions under this regulation.",
+        "source_rank": 3,
+        "quote": "article 1. the purpose of this prakas is to set criteria for the calculation of the liquidity coverage ratio (lcr) and to set minimum lcr requirements for deposit-taking banks and financial institutions, hereinafter referred to as institution."
+      },
+      {
+        "section": "Explanation",
+        "text": "The purpose of the LCR is to ensure institutions maintain enough liquid assets to cover the net cash outflows expected to occur within a 30-day period during potential stress conditions.",
+        "source_rank": 4,
+        "quote": "building on these heightened standards, the purpose of lcr is to compare the liquid assets owned by each institution with the net outflows that are expected to arise within 30 days under potential stress conditions."
+      }
+    ]
+  }
+]

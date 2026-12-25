@@ -1,0 +1,103 @@
+{
+  "paired_answer_count": 5,
+  "baseline": {
+    "answered": 5,
+    "unavailable": 1,
+    "answerable_coverage": 0.8333333333333334,
+    "answerable_with_labeled_citation": 0.8333333333333334,
+    "correct_abstention": 1.0,
+    "unsupported_questions_answered": 0,
+    "claims": 12,
+    "quote_match_rate": 1.0,
+    "labeled_citation_rate": 0.5,
+    "link_coverage": 1.0,
+    "faithfulness": 0.8333333333333334,
+    "unsupported_claim_rate": 0.16666666666666666,
+    "answer_relevance": 1,
+    "core_correctness": 0.8333333333333334,
+    "mean_words": 155.2,
+    "paired_mean_words": 155.2,
+    "attempts": 9,
+    "reported_tokens": 17779,
+    "http_ms": {
+      "n": 12,
+      "mean": 3422.147974999954,
+      "p50": 3583.4736000001612,
+      "p95": 9909.82159999976,
+      "max": 9909.82159999976
+    },
+    "context": {
+      "answerable": 6,
+      "hits": 6,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "MRR@5": 1.0,
+      "unanswerable": 6,
+      "false_matches": 1,
+      "hit_rate": 1.0,
+      "rejection_rate": 0.8333333333333334,
+      "missed_cases": [],
+      "false_match_cases": [
+        "test-09"
+      ]
+    },
+    "process_cpu_pct": 6.677111955582206,
+    "cpu_seconds": 32.90625,
+    "rss_mib": {
+      "n": 194,
+      "mean": 1984.3369039948454,
+      "peak": 1987.05859375
+    },
+    "db_bytes": 24605155
+  },
+  "optimized": {
+    "answered": 6,
+    "unavailable": 1,
+    "answerable_coverage": 0.8333333333333334,
+    "answerable_with_labeled_citation": 0.8333333333333334,
+    "correct_abstention": 0.8333333333333334,
+    "unsupported_questions_answered": 1,
+    "claims": 11,
+    "quote_match_rate": 1.0,
+    "labeled_citation_rate": 0.45454545454545453,
+    "link_coverage": 1.0,
+    "faithfulness": 0.8181818181818182,
+    "unsupported_claim_rate": 0.18181818181818182,
+    "answer_relevance": 1,
+    "core_correctness": 0.8333333333333334,
+    "mean_words": 133.33333333333334,
+    "paired_mean_words": 149,
+    "attempts": 9,
+    "reported_tokens": 17619,
+    "http_ms": {
+      "n": 12,
+      "mean": 4653.253616666841,
+      "p50": 3110.0424999995084,
+      "p95": 23355.818,
+      "max": 23355.818
+    },
+    "context": {
+      "answerable": 6,
+      "hits": 6,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "MRR@5": 1.0,
+      "unanswerable": 6,
+      "false_matches": 1,
+      "hit_rate": 1.0,
+      "rejection_rate": 0.8333333333333334,
+      "missed_cases": [],
+      "false_match_cases": [
+        "test-09"
+      ]
+    },
+    "process_cpu_pct": 5.2907378650382855,
+    "cpu_seconds": 35.453125,
+    "rss_mib": {
+      "n": 263,
+      "mean": 1984.7472671102662,
+      "peak": 1988.34765625
+    },
+    "db_bytes": 24605155
+  }
+}

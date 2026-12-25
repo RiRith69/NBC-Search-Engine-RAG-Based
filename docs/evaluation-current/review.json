@@ -1,0 +1,63 @@
+{
+  "utc": "2026-12-25T04:58:30.486479+00:00",
+  "reviewer": "Codex, provisional review against indexed text and reviewed source metadata. No independent expert verification. Support requires every material assertion in a paragraph to follow from its own cited passage. Core correctness measures whether the main reference fact is given. Topic relevance includes an on-topic explanation of missing evidence.",
+  "judgments": {
+    "test-01": {
+      "core_correct": true,
+      "on_topic": true,
+      "supported": [
+        true,
+        true
+      ],
+      "reason": "The definition covers all three balances, both directions and the currency. The calculation preserves the conditions on guarantees and the scope of the swap exclusion."
+    },
+    "test-02": {
+      "core_correct": true,
+      "on_topic": true,
+      "supported": [
+        false
+      ],
+      "reason": "The broad distinction is present. The definition narrows the reference by omitting other restrictions and using prevention where a restriction on ability suffices."
+    },
+    "test-03": {
+      "core_correct": true,
+      "on_topic": true,
+      "supported": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "reason": "The definition includes trading and hedging. The first paragraph also gives a timing rule found in NBC051_p4_c19, outside its own citation NBC051_p2_c6. The other passages give the assignment criteria, reporting categories and interest-rate examples."
+    },
+    "test-04": {
+      "core_correct": true,
+      "on_topic": true,
+      "supported": [
+        true
+      ],
+      "reason": "The answer preserves both interval endpoints, the mandatory language, or-worse qualification and the separate condition on interest payments."
+    },
+    "test-06": {
+      "core_correct": true,
+      "on_topic": true,
+      "supported": [
+        true,
+        true
+      ],
+      "reason": "The answer includes controls during trading and at close and ties the system to transaction and position size. The additional requirements are limited to applicants."
+    },
+    "test-09": {
+      "core_correct": false,
+      "on_topic": true,
+      "supported": [
+        true
+      ],
+      "reason": "The only selected text defines payment cards and says nothing about hotel discounts. The reply acknowledges this gap and makes no discount promise. The API marked it answered, so it receives no strict abstention credit."
+    }
+  },
+  "non_answers": {
+    "test-05": "The labeled passage was first. Two Gemini attempts ended with an unavailable answer after verification failed. This counts as a missed answer.",
+    "test-07,08,10,11,12": "No evidence and no provider request. Each is a correct rejection."
+  }
+}

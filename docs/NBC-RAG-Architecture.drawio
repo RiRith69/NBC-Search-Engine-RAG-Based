@@ -1,0 +1,196 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="nbc" name="NBC RAG">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1280" pageHeight="821" grid="1" gridSize="5" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="headline" value="NBC BANKING REGULATIONS SEARCH ENGINE (HYBRID RETRIEVAL + GEMINI RAG)" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111827;fontSize=22;fontStyle=1;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="25.0" y="10.68" width="1230" height="30.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Architecture  •  Offline Document Indexing  •  Online Hybrid Search and Cited Answers  •  Evaluation Benchmarks" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#475466;fontSize=13.8;fontStyle=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="25.0" y="41.372" width="1230" height="19.32" as="geometry" />
+        </mxCell>
+        <mxCell id="A" value="" style="rounded=1;absoluteArcSize=1;arcSize=26;fillColor=#F9FAFB;strokeColor=#D1D5DB;strokeWidth=1.4;locked=1;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="15" y="75" width="1250" height="264" as="geometry" />
+        </mxCell>
+        <mxCell id="A-heading" value="A. DOCUMENT INGESTION, INDEXING &amp;amp; SOURCE METADATA (OFFLINE)" style="text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111827;fontSize=14.2;fontStyle=1;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="32" y="83.94800000000001" width="1200" height="19.88" as="geometry" />
+        </mxCell>
+        <mxCell id="B" value="" style="rounded=1;absoluteArcSize=1;arcSize=26;fillColor=#F9FAFB;strokeColor=#D1D5DB;strokeWidth=1.4;locked=1;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="15" y="358" width="1250" height="273" as="geometry" />
+        </mxCell>
+        <mxCell id="B-heading" value="B. ENGLISH SEARCH &amp;amp; CITED RAG ANSWERS (ONLINE)" style="text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111827;fontSize=14.2;fontStyle=1;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="32" y="366.948" width="1200" height="19.88" as="geometry" />
+        </mxCell>
+        <mxCell id="C" value="" style="rounded=1;absoluteArcSize=1;arcSize=26;fillColor=#F9FAFB;strokeColor=#D1D5DB;strokeWidth=1.4;locked=1;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="15" y="651" width="1250" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="C-heading" value="C. RETRIEVAL, ANSWER QUALITY &amp;amp; RESOURCE EVALUATION (BENCHMARKS)" style="text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111827;fontSize=14.2;fontStyle=1;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="32" y="659.948" width="1200" height="19.88" as="geometry" />
+        </mxCell>
+        <mxCell id="pdf" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;1. NBC Documents&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;English PDF collection&lt;br/&gt;Banking regulations&lt;br/&gt;and Prakas&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4EC4;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="30" y="162" width="192" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="extract" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;2. Extraction &amp;amp; OCR&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Extract PDF text&lt;br/&gt;Run OCR on scanned pages&lt;br/&gt;Clean and normalize text&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4EC4;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="254" y="162" width="202" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="chunk" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;3. Article-Based Chunks&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Split text into passages&lt;br/&gt;Keep page references&lt;br/&gt;Assign unique chunk IDs&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#1F2937;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="489" y="162" width="198" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="tokens" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;4a. Keyword Processing&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Tokenize, filter and stem terms&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4EC4;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="738" y="111" width="222" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="terms" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;PostgreSQL / BM25&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Term frequencies and chunk lengths&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4EC4;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="992" y="111" width="258" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="emb" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;4b. Dense Embeddings&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Encode passages with BGE-M3&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#1F2937;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="738" y="185" width="222" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="vec" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;PostgreSQL / pgvector&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Vectors for cosine distance search&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#1F2937;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="992" y="185" width="258" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="meta" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;4c. Source Metadata&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Document ID, filename and page&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4EC4;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="738" y="260" width="222" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="source" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;Citation Records&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Page references and reviewed titles&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4EC4;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="992" y="260" width="258" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="pdf-extract" edge="1" parent="1" source="pdf" target="extract" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="extract-chunk" edge="1" parent="1" source="extract" target="chunk" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="chunk-tokens" edge="1" parent="1" source="chunk" target="tokens" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="712" y="209" />
+              <mxPoint x="712" y="143" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tokens-terms" edge="1" parent="1" source="tokens" target="terms" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="chunk-emb" edge="1" parent="1" source="chunk" target="emb" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="712" y="209" />
+              <mxPoint x="712" y="217" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emb-vec" edge="1" parent="1" source="emb" target="vec" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="chunk-meta" edge="1" parent="1" source="chunk" target="meta" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="712" y="209" />
+              <mxPoint x="712" y="292" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="meta-source" edge="1" parent="1" source="meta" target="source" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="question" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;User Question&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Next.js web chat&lt;br/&gt;English query&lt;br/&gt;Passage limit K&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#1F2937;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="30" y="459" width="158" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="intent" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;FastAPI &amp;amp; Intent Rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Validate the request&lt;br/&gt;Normalize the query&lt;br/&gt;Classify intent&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4EC4;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="216" y="459" width="182" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="preset" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;Predefined Responses&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Social or off-topic messages&lt;br/&gt;Unsupported languages&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4EC4;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="435" y="397" width="263" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="chat" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;Chat Response&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Answer with clickable links&lt;br/&gt;to NBC pages, a preset reply&lt;br/&gt;or a fallback message&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#EFF6FF;strokeColor=#1D4EC4;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1013" y="397" width="237" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="dense" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;Dense Search&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:12.7px;color:#475466;line-height:1.32&quot;&gt;BGE-M3 query vector&lt;br/&gt;pgvector cosine search&lt;br/&gt;Up to 50 candidates&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#1F2937;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="435" y="518" width="162" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="rrf" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;BM25 + RRF&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:12.8px;color:#475466;line-height:1.32&quot;&gt;Boost dense hits that&lt;br/&gt;also match keywords&lt;br/&gt;Keep top K (default 5)&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#1F2937;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="625" y="518" width="173" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="evidence" value="&lt;div style=&quot;font-size:14.1px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;Evidence &amp;amp; Context&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:12.6px;color:#475466;line-height:1.32&quot;&gt;Promote key articles&lt;br/&gt;Check topic relevance&lt;br/&gt;Select whole passages&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#1F2937;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="824" y="518" width="161" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;Gemini 3.1 Flash-Lite&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Prompt with selected passages&lt;br/&gt;Gemini generates cited claims&lt;br/&gt;API checks quotes, ranks and ratios&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#1F2937;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1013" y="518" width="237" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="question-intent" edge="1" parent="1" source="question" target="intent" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="intent-preset" edge="1" parent="1" source="intent" target="preset" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="416" y="504" />
+              <mxPoint x="416" y="437.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="intent-dense" edge="1" parent="1" source="intent" target="dense" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="416" y="504" />
+              <mxPoint x="416" y="562" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="preset-chat" edge="1" parent="1" source="preset" target="chat" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.4602272727272727;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="direct" value="Direct reply without retrieval or Gemini" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#475466;fontSize=12.9;fontStyle=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="702.5" y="413.326" width="305" height="18.06" as="geometry" />
+        </mxCell>
+        <mxCell id="dense-rrf" edge="1" parent="1" source="dense" target="rrf" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rrf-evidence" edge="1" parent="1" source="rrf" target="evidence" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="evidence-llm" edge="1" parent="1" source="evidence" target="llm" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="llm-chat" edge="1" parent="1" source="llm" target="chat" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="evidence-chat" edge="1" parent="1" source="evidence" target="chat" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=0.5;exitY=0;entryX=0;entryY=0.8181818181818182;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="904.5" y="469" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="noanswer" value="No usable evidence" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#475466;fontSize=12.5;fontStyle=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="794.5" y="447.75" width="199" height="17.5" as="geometry" />
+        </mxCell>
+        <mxCell id="checked" value="After checks" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#475466;fontSize=12.3;fontStyle=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1132.5" y="491.962" width="115" height="17.22" as="geometry" />
+        </mxCell>
+        <mxCell id="qrels" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;1. Test Queries &amp;amp; Labels&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Answerable and unsupported queries&lt;br/&gt;Known relevant passage IDs&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F0FDF4;strokeColor=#187D43;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="30" y="693" width="275" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="paired" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;2. Paired Comparisons&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Retrieval only vs. retrieval + Gemini&lt;br/&gt;Original vs. revised RAG answers&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F0FDF4;strokeColor=#187D43;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="337" y="693" width="284" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="metrics" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;3. Retrieval &amp;amp; Answer Quality&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Precision@K, Recall@K, Hit@K, MRR@K&lt;br/&gt;Fact coverage, citations and refusals&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F0FDF4;strokeColor=#187D43;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="653" y="693" width="284" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="resources" value="&lt;div style=&quot;font-size:14.4px;color:#111827;margin-bottom:5px&quot;&gt;&lt;b&gt;4. Speed &amp;amp; Resource Use&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#475466;line-height:1.32&quot;&gt;Retrieval and end-to-end latency&lt;br/&gt;Local CPU, RAM and database size&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#F0FDF4;strokeColor=#187D43;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="969" y="693" width="281" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="qrels-paired" edge="1" parent="1" source="qrels" target="paired" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paired-metrics" edge="1" parent="1" source="paired" target="metrics" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="metrics-resources" edge="1" parent="1" source="metrics" target="resources" style="endArrow=block;endSize=8;strokeWidth=1.8;strokeColor=#1F2937;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

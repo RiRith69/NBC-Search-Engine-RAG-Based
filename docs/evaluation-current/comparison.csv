@@ -1,0 +1,13 @@
+case,question,baseline_status,baseline_ms,baseline_words,baseline_claims,baseline_supported,baseline_core_correct,optimized_status,optimized_ms,optimized_words,optimized_claims,optimized_supported,optimized_core_correct
+test-01,How is the net open position in one foreign currency defined?,answered,3733.8,149,2,2,True,answered,3816.5,192,2,2,True
+test-02,What distinguishes encumbered and unencumbered assets?,answered,3969.3,162,2,1,True,answered,3110.0,77,1,0,True
+test-03,What does the trading book include?,answered,9909.8,265,4,4,True,answered,7355.5,275,4,3,True
+test-04,How is a loan past due for 30 days but less than 90 days classified?,answered,3583.5,57,1,0,True,answered,3912.8,55,1,1,True
+test-05,How does a countercyclical capital buffer extend the capital conservation buffer?,unavailable,9350.8,0,0,,,unavailable,8266.9,0,0,,
+test-06,"Hi, what internal controls must banks maintain for foreign exchange risk?",answered,3913.9,143,3,3,True,answered,4381.0,146,2,2,True
+test-07,Does NBC offer tuition scholarships?,no_results,312.4,0,0,,,no_results,340.7,0,0,,
+test-08,Can I pay parking tickets through my bank?,no_results,350.2,0,0,,,no_results,257.8,0,0,,
+test-09,Can I claim a hotel discount using a credit card?,insufficient_evidence,5004.7,0,0,,,answered,23355.8,55,1,1,False
+test-10,Who won Eurovision?,no_results,409.1,0,0,,,no_results,399.7,0,0,,
+test-11,How does an earthquake happen?,no_results,237.5,0,0,,,no_results,296.9,0,0,,
+test-12,What are the rules on Airbnb rentals?,no_results,290.7,0,0,,,no_results,345.4,0,0,,
